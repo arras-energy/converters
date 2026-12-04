@@ -1,0 +1,46 @@
+name: Validate converters.arras
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "src/converters/arras/**"
+      - "pyproject.toml"
+      - "requirements.txt"
+      - ".github/workflows/validate-arras.yaml"
+  pull_request:
+    branches: [master]
+    paths:
+      - "src/converters/arras/**"
+      - "pyproject.toml"
+      - "requirements.txt"
+      - ".github/workflows/validate-arras.yaml"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            pyproject.toml
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install ".[arras,test]" pylint
+          python -m pip install git+https://github.com/arras-energy/arras-pypower
+      - name: Lint (informational)
+        run: pylint --fail-under 0 src/converters/arras
+      - name: Test
+        # run from outside the source tree so the installed package is tested
+        run: pytest --durations=10 src/converters/arras/_test

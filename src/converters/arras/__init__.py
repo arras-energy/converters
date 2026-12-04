@@ -1,0 +1,187 @@
+# pylint: disable=line-too-long
+# (the markdown table in the docstring is kept one row per line)
+"""Arras model converters
+
+The `converters.arras` package reads files into, and writes files from, an
+Arras Energy model, the `arras.model.Model` class of
+[`arras-energy/arras`](https://github.com/arras-energy/arras). Every
+converter takes the model as its first argument.
+
+Syntax
+------
+
+    from arras.model import Model
+    import converters.arras as ca
+    m = Model()
+    ca.read(m, FILE, [format])          # the extension of FILE gives the format
+    ca.write(m, FILE, [format])         # returns the text written
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, ppc
+    ca.FORMAT.write(m, [FILE])
+
+Arguments
+---------
+- `m`: the model (`arras.model.Model`)
+- `FILE`: file name (`read()` also takes a URL of a GLM or JSON file)
+- `format`: one of the keys of `FORMATS` (default: from the extension of
+  `FILE`)
+
+Formats
+-------
+
+| Format | Extension | Module | Read | Write | Content |
+| ------ | --------- | ------ | :--: | :---: | ------- |
+| `glm` | `.glm` | `converters.arras.glm` | ✔ | ✔ | Arras Energy (HiPAS GridLAB-D) GLM |
+| `json` | `.json` | `converters.arras.gldjson` | ✔ | ✔ | gridlabd JSON (`GldJsonWriter`, `gridlabd -o FILE.json`) |
+| `raw` | `.raw` | `converters.arras.psse` | ✔ | — | PSS/E RAW power flow case, revisions 23–35, as `module pypower` objects |
+| `py` | `.py` | `converters.arras.ppc` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
+
+Description
+-----------
+
+Given a model and a file, `read()` and `write()` are expected to satisfy:
+
+1. The format is `format` when given, else the one whose extension the
+   file name (or URL) ends with; any other extension raises
+   `arras.model.ModelError`.
+2. `read()` adds to the model; it does not clear it first. Each format's
+   `read()` either adds every object of the file or, when it raises,
+   leaves the objects of the model as they were (globals, modules, and
+   classes set before the error stay set).
+3. `write()` writes the file when one is given and always returns the text.
+4. Errors are raised as `arras.model.ModelError`, the exception the
+   `Model` methods raise, so callers of `Model.read()` and `Model.write()`
+   catch the same exception.
+5. `read()` returns `None` for GLM and JSON, and the list of notes on data
+   that was not converted for RAW and PY files.
+
+What is not promised
+--------------------
+
+- The GLM and JSON converters were copied from `arras.model.Model`
+  (`arras-energy/arras` 26.0.0) and use private `Model` methods; they
+  follow that version until `arras` settles which of those methods are
+  public (arras-energy/converters#5).
+- PSS/E RAW files are read only.
+- RAW and PY files need `module pypower`, which the `arras-pypower`
+  distribution provides; `Model.load_module()` installs it when no
+  installed package provides it and `Model.module_installer` is set.
+
+Installation
+------------
+
+    pip install "converters[arras] @ git+https://github.com/arras-energy/converters"
+
+The `arras` extra installs `arras-energy/arras`; the other converters of
+this distribution do not need it.
+
+Data flow
+---------
+
+```mermaid
+flowchart LR
+    GLM[".glm"] <--> glm[converters.arras.glm] <--> M[(arras.model.Model)]
+    JSON[".json"] <--> gldjson[converters.arras.gldjson] <--> M
+    RAW[".raw"] --> psse[converters.arras.psse] --> P[ppc dict] --> M
+    PY[".py"] <--> ppc[converters.arras.ppc] <--> P
+```
+
+Examples
+--------
+
+    >>> import os, tempfile
+    >>> from arras.oclass import Class
+    >>> from arras.model import Model
+    >>> import converters.arras as ca
+    >>> Class.reset()
+    >>> m = Model()
+    >>> ca.glm.read(m, "class meter { double power[kW]; } object meter { name m1; power 2 kW; }")
+    >>> path = os.path.join(tempfile.mkdtemp(), "meter.json")
+    >>> _ = ca.write(m, path)
+    >>> n = Model()
+    >>> ca.read(n, path)
+    >>> n.get_property("m1", "power")
+    '2 kW'
+    >>> ca.format_of("case14.py"), ca.format_of("https://example.com/model.glm")
+    ('py', 'glm')
+"""
+
+import os
+
+from arras.model import Model, ModelError
+import arras.urls
+
+from converters.arras import glm, gldjson, psse, ppc
+
+FORMATS = {
+    "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
+    "json": {"extension": ".json", "module": gldjson, "read": gldjson.read, "write": gldjson.write},
+    "raw": {"extension": ".raw", "module": psse, "read": psse.read, "write": None},
+    "py": {"extension": ".py", "module": ppc, "read": ppc.read, "write": ppc.write},
+}
+"""Formats: file extension, module, and the `read` and `write` functions
+(`None` when the format cannot be written)"""
+
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "ppc", "ModelError"]
+
+def format_of(file:str) -> str:
+    """The format of a file name or URL, from its extension
+
+    Exceptions
+    ----------
+    - `arras.model.ModelError`: the extension is not one of `FORMATS`
+    """
+    ext = arras.urls.extension(file) if arras.urls.is_url(file) else os.path.splitext(file)[1].lower()
+    for name, spec in FORMATS.items():
+        if spec["extension"] == ext:
+            return name
+    raise ModelError(f"file type '{ext}' is not supported (use {', '.join(x['extension'] for x in FORMATS.values())})")
+
+def _spec(file:str, fmt:str|None) -> tuple[str,dict]:
+    if fmt is None:
+        fmt = format_of(file)
+    if fmt not in FORMATS:
+        raise ModelError(f"format '{fmt}' is not supported (use {', '.join(FORMATS)})")
+    return fmt, FORMATS[fmt]
+
+def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylint: disable=redefined-builtin
+    """Read a file into a model
+
+    Arguments
+    ---------
+    - `model`: the model to read into (`arras.model.Model`)
+    - `file`: file name, or URL of a GLM or JSON file
+    - `format`: format name (`FORMATS`; default: from the extension)
+
+    Returns
+    -------
+    - `list[str]|None`: notes on data not converted (RAW and PY), else `None`
+
+    Exceptions
+    ----------
+    - `arras.model.ModelError`: the format is not supported, or the file
+      cannot be read or is not valid
+    """
+    return _spec(file, format)[1]["read"](model, file)
+
+def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable=redefined-builtin
+    """Write a model to a file
+
+    Arguments
+    ---------
+    - `model`: the model to write (`arras.model.Model`)
+    - `file`: file name
+    - `format`: format name (`FORMATS`; default: from the extension)
+
+    Returns
+    -------
+    - `str`: the text written
+
+    Exceptions
+    ----------
+    - `arras.model.ModelError`: the format is not supported or cannot be
+      written (`raw`)
+    """
+    fmt, spec = _spec(file, format)
+    if spec["write"] is None:
+        raise ModelError(f"format '{fmt}' cannot be written")
+    return spec["write"](model, file)
