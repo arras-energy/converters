@@ -1,6 +1,4 @@
-# pylint: disable=too-many-lines,line-too-long,protected-access
-# (protected-access: the reader uses private arras.model.Model methods, see
-# "What is not promised" and arras-energy/converters#5)
+# pylint: disable=too-many-lines,line-too-long
 """GLM import and export for `arras.model.Model`
 
 `read(model, source)` reads GLM into a model, as `gridlabd` loads it in
@@ -40,11 +38,11 @@ filters, and objects with their ids, in that order.
 What is not promised
 --------------------
 
-- The reader uses private `Model` methods (`_new_object()`, `_validate()`,
-  `_insert()`, `_check_refs()`, `_use_class()`, `_get()`, `_object()`,
-  `_ptype()`, `_ids()`) and the private `Model._processes` list, so it
-  follows the `arras` version it was copied from (see
-  arras-energy/converters#5).
+- The reader builds objects with the `Model` builder API (`new_object()`,
+  `validate()`, `check_references()`, `insert_object()`, `object_ids()`,
+  `use_class()`, `get_object()`, `get_value()`, `property_type()`, and
+  the `processes` list; arras decision 6.21, arras-energy/arras#136), so
+  it needs an `arras` that has it.
 - Macros that run commands (`#exec`, `#system`, `#start`, `#include
   (COMMAND)`) run them, as gridlabd does: read only trusted GLM.
 
@@ -624,10 +622,10 @@ class _Reader: # pylint: disable=too-few-public-methods
             elif macro == "start":
                 if not arg:
                     raise ModelError(f"{where}: #start missing system call")
-                self.model._processes.append(subprocess.Popen(arg, shell=True)) # pylint: disable=consider-using-with
+                self.model.processes.append(subprocess.Popen(arg, shell=True)) # pylint: disable=consider-using-with
             elif macro == "wait":
-                while self.model._processes:
-                    self.model._processes.pop(0).wait()
+                while self.model.processes:
+                    self.model.processes.pop(0).wait()
             elif macro == "sleep":
                 match = re.match(r"[-+]?\d+", arg)
                 msec = int(match.group(0)) if match else 0
@@ -764,7 +762,7 @@ class _Reader: # pylint: disable=too-few-public-methods
                     self.model.modules[name][key] = int(value)
                 elif key == "class":
                     oclass = Class.find(value, module=name) or Class(value, module=name)
-                    self.model._use_class(oclass)
+                    self.model.use_class(oclass)
                 else:
                     gname = f"{name}::{key}"
                     if not self.model.globals.isdefined(gname):
@@ -797,7 +795,7 @@ class _Reader: # pylint: disable=too-few-public-methods
                 raise scanner.error(f"class {name}: {err}", pos) from err
             except ModelError as err:
                 raise scanner.error(str(err), pos) from err
-        self.model._use_class(oclass)
+        self.model.use_class(oclass)
 
     @staticmethod
     def _class_item(oclass:Class, item:str) -> None:
@@ -860,9 +858,9 @@ class _Reader: # pylint: disable=too-few-public-methods
             for key, value, _ in spec.props:
                 if key == "name":
                     name = value
-            used = self.model._ids()
+            used = self.model.object_ids()
             try:
-                name, obj = self.model._new_object(spec.oclass, name, oid, {}, used, {})
+                name, obj = self.model.new_object(spec.oclass, name, oid, {}, used, {})
             except ModelError as err:
                 raise ModelError(f"{spec.where}: {err}") from err
             if parent is not None:
@@ -875,18 +873,18 @@ class _Reader: # pylint: disable=too-few-public-methods
                     continue
                 try:
                     if value == "inherit" and key != "parent":
-                        value = self.model._get(self.model._object(obj.get("parent")), key) if obj.get("parent") else None
+                        value = self.model.get_value(self.model.get_object(obj.get("parent")), key) if obj.get("parent") else None
                         if value is None:
                             raise ModelError(f"cannot inherit {key}, the parent is not set or has no value")
-                    elif value.startswith("@") and re.fullmatch(r"@[A-Za-z_][\w.:]*", value) and self.model._ptype(obj.oclass, key) != "object":
-                        value = self.model._get(self.model._object(value[1:]), key)
-                    key, text = self.model._validate(obj, key, value)
-                    if key in obj and self.model._ptype(obj.oclass, key) == "method":
+                    elif value.startswith("@") and re.fullmatch(r"@[A-Za-z_][\w.:]*", value) and self.model.property_type(obj.oclass, key) != "object":
+                        value = self.model.get_value(self.model.get_object(value[1:]), key)
+                    key, text = self.model.validate(obj, key, value)
+                    if key in obj and self.model.property_type(obj.oclass, key) == "method":
                         text = f"{obj[key]},{text}"
                     obj[key] = text
                 except ModelError as err:
                     raise ModelError(f"{where}: {err}") from err
-            self.model._insert(name, obj)
+            self.model.insert_object(name, obj)
             for child in spec.children:
                 self._instantiate(child, name)
 
@@ -918,7 +916,7 @@ class _Reader: # pylint: disable=too-few-public-methods
             raise scanner.error(f"modify target '{target}' does not name an object property", pos)
         try:
             obj = self.model.objects[name]
-            key, text = self.model._validate(obj, key, value)
+            key, text = self.model.validate(obj, key, value)
             if key in READONLY: # pragma: no cover
                 raise ModelError(f"{name}.{key} cannot be modified")
             obj[key] = text
@@ -942,7 +940,7 @@ class _Reader: # pylint: disable=too-few-public-methods
     def _resolve(self) -> None:
         known = set(self.model.objects)
         for name, obj in self.model.objects.items():
-            self.model._check_refs(name, obj, known, {})
+            self.model.check_references(name, obj, known, {})
 
 def _fetch(url:str, where:str) -> str:
     """Download the text at `url` (GLM read from a URL, `#include [URL]`,

@@ -58,9 +58,10 @@ What is not promised
 --------------------
 
 - The GLM and JSON converters were copied from `arras.model.Model`
-  (`arras-energy/arras` 26.0.0) and use private `Model` methods; they
-  follow that version until `arras` settles which of those methods are
-  public (arras-energy/converters#5).
+  (`arras-energy/arras` 26.0.0), and the GLM reader builds objects with
+  the `Model` builder API (arras decision 6.21, arras-energy/arras#136),
+  so they need an `arras` that has it. `Model.read()`, `Model.write()`,
+  and the `Model` GLM and JSON methods call these converters.
 - PSS/E RAW files are read only.
 - RAW and PY files need `module pypower`, which the `arras-pypower`
   distribution provides; `Model.load_module()` installs it when no

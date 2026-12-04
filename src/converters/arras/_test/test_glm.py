@@ -53,10 +53,13 @@ def test_read_write_round_trip():
     assert glm.write(n) == text
 
 def test_same_as_arras_model():
+    """`Model.read_glm()` and `Model.write_glm()` give what the converter
+    gives (they call it since arras-energy/arras#136); the first line is
+    the generator comment"""
     a, b = Model(), Model()
     a.read_glm(MODEL)
     glm.read(b, MODEL)
-    assert glm.write(b).replace("converters.arras.glm", "arras.model", 1) == a.write_glm()
+    assert glm.write(b).split("\n", 1)[1] == a.write_glm().split("\n", 1)[1]
 
 def test_write_file_and_include(tmp_path):
     m = Model()
