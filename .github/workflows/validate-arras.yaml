@@ -35,10 +35,24 @@ jobs:
             requirements.txt
             pyproject.toml
       - name: Install
+        # arras requires converters from git (arras decision 6.21,
+        # arras-energy/arras#136), which pip cannot install next to the
+        # converters checked out here: arras and arras-pypower are installed
+        # without dependencies, then their other requirements
         run: |
           python -m pip install --upgrade pip
-          python -m pip install ".[arras,test]" pylint
-          python -m pip install git+https://github.com/arras-energy/arras-pypower
+          python -m pip install ".[test]" pylint
+          python -m pip install --no-deps "arras @ git+https://github.com/arras-energy/arras" "arras-pypower @ git+https://github.com/arras-energy/arras-pypower"
+          python -c '
+          import re, importlib.metadata as md
+          for dist in ("arras", "arras-pypower"):
+              for req in md.requires(dist) or []:
+                  name = re.match(r"[A-Za-z0-9._-]+", req).group(0).lower().replace("_", "-")
+                  if "extra ==" not in req and name not in ("arras", "converters") and not name.startswith("arras-"):
+                      print(req)
+          ' > "$RUNNER_TEMP/requirements-arras.txt"
+          python -m pip install -r "$RUNNER_TEMP/requirements-arras.txt"
+          python -m pip check
       - name: Lint (informational)
         run: pylint --fail-under 0 src/converters/arras
       - name: Test
