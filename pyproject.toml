@@ -30,8 +30,16 @@ classifiers = [
     ]
 dynamic=["dependencies"]
 
+[project.optional-dependencies]
+# converters.arras reads and writes arras.model.Model objects
+arras = ["arras @ git+https://github.com/arras-energy/arras"]
+test = ["pytest"]
+
 [project.urls]
 Homepage = "https://github.com/arras-energy/converters"
 Documentation = "https://arras.energy/converters"
 Repository = "https://github.com/arras-energy/converters.git"
 Issues = "https://github.com/arras-energy/converters/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["src/converters/arras/_test"]
