@@ -16,6 +16,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | Arras Energy GLM | `.glm` | `converters.arras.glm` | ✔ | ✔ |
 | gridlabd JSON | `.json` | `converters.arras.gldjson` | ✔ | ✔ |
 | PSS/E RAW (revisions 23–35) | `.raw` | `converters.arras.psse` | ✔ | |
+| GE PSLF EPC | `.epc` | `converters.arras.pslf` | ✔ | |
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
 
     from arras.model import Model
@@ -24,7 +25,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
     ca.read(m, "case14.py")        # the extension gives the format
     ca.write(m, "case14.glm")
 
-RAW and PY files become `module pypower` objects, which need the
+RAW, EPC, and PY files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)
 distribution. Install with the `arras` extra:
 
