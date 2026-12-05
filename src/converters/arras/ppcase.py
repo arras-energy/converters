@@ -8,10 +8,10 @@ Syntax
 ------
 
     from arras.model import Model
-    import converters.arras.ppc as ppc
+    import converters.arras.ppcase as ppcase
     m = Model()
-    ppc.read(m, "case14.py")           # file name or Python text
-    text = ppc.write(m, "out.py")      # returns the Python text; file is optional
+    ppcase.read(m, "case14.py")           # file name or Python text
+    text = ppcase.write(m, "out.py")      # returns the Python text; file is optional
 
 Description
 -----------
@@ -55,13 +55,13 @@ Examples
 --------
 
     >>> from arras.model import Model
-    >>> import converters.arras.ppc as ppc
+    >>> import converters.arras.ppcase as ppcase
     >>> m = Model()
-    >>> ppc.read(m, "src/converters/arras/_test/data/case14.py")
+    >>> ppcase.read(m, "src/converters/arras/_test/data/case14.py")
     []
     >>> m.get_property("pp_bus_1", "type"), m.get_property("pp_gen_1", "parent")
     ('REF', 'pp_bus_1')
-    >>> print(ppc.write(m).split("ppc[\\"bus\\"]")[1].split("\\n")[1])
+    >>> print(ppcase.write(m).split("ppc[\\"bus\\"]")[1].split("\\n")[1])
             [1, 3, 0, 0, 0, 0, 1, 1.06, 0, 0, 1, 1.06, 0.94],
 
 References
@@ -132,7 +132,7 @@ def write(model:Model, file:str|None=None, name:str|None=None) -> str:
         name = "case"
     fmt = _pypower._fmt # pylint: disable=protected-access
     out = io.StringIO()
-    out.write(f'''"""PYPOWER case {name} (written by converters.arras.ppc)"""
+    out.write(f'''"""PYPOWER case {name} (written by converters.arras.ppcase)"""
 
 from numpy import array
 

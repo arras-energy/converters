@@ -7,7 +7,7 @@ import pytest
 from arras.model import Model, ModelError
 
 import converters.arras.psse as psse
-import converters.arras.ppc as ppc
+import converters.arras.ppcase as ppcase
 import converters.arras.glm as glm
 
 DATA = os.path.join(os.path.dirname(__file__), "data")
@@ -37,7 +37,7 @@ def test_revision35_text():
     # the model writes as GLM and PY and reads back the same
     n = Model()
     glm.read(n, glm.write(m))
-    assert ppc.write(n) == ppc.write(m)
+    assert ppcase.write(n) == ppcase.write(m)
 
 def test_errors(tmp_path):
     with pytest.raises(ModelError, match="invalid PSS/E RAW file"):

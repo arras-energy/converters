@@ -1,4 +1,4 @@
-"""Tests of `converters.arras.ppc` (need `module pypower`)"""
+"""Tests of `converters.arras.ppcase` (need `module pypower`)"""
 
 import os
 
@@ -6,7 +6,7 @@ import pytest
 
 from arras.model import Model, ModelError
 
-import converters.arras.ppc as ppc
+import converters.arras.ppcase as ppcase
 import converters.arras.glm as glm
 from converters.arras import _pypower
 
@@ -48,7 +48,7 @@ def _floats(table):
 @pytest.mark.usefixtures("pypower")
 def test_read_case14():
     m = Model()
-    assert ppc.read(m, os.path.join(DATA, "case14.py")) == []
+    assert ppcase.read(m, os.path.join(DATA, "case14.py")) == []
     names = list(m.objects)
     assert sum(1 for x in names if x.startswith("pp_bus_")) == 14
     assert sum(1 for x in names if x.startswith("pp_gen_")) == 5
@@ -65,9 +65,9 @@ def test_read_case14():
 @pytest.mark.usefixtures("pypower")
 def test_round_trip_case14(tmp_path):
     m = Model()
-    ppc.read(m, os.path.join(DATA, "case14.py"))
+    ppcase.read(m, os.path.join(DATA, "case14.py"))
     path = tmp_path / "copy14.py"
-    text = ppc.write(m, str(path))
+    text = ppcase.write(m, str(path))
     assert path.read_text(encoding="utf-8") == text
     assert "def copy14():" in text
     with open(os.path.join(DATA, "case14.py"), encoding="utf-8") as fh:
@@ -80,20 +80,20 @@ def test_round_trip_case14(tmp_path):
 @pytest.mark.usefixtures("pypower")
 def test_round_trip_all_tables():
     m = Model()
-    notes = ppc.read(m, CASE)
+    notes = ppcase.read(m, CASE)
     assert notes == ["'areas' data not added: module pypower has no class for it"]
     assert m.get_property("pp_gen_2", "status") == "OUT_OF_SERVICE"
     assert m.get_property("pp_branch_2", "status") == "OUT"
     assert m.get_property("pp_gencost_2", "costs") == "0,0,100,2000"
     assert m.get_property("pp_dcline_1", "Sfrom") == "10+9.8j MVA"
     before = _pypower.parse_py(CASE, "case3")
-    after = _pypower.parse_py(ppc.write(m), "case")
+    after = _pypower.parse_py(ppcase.write(m), "case")
     for table in ("bus", "gen", "branch", "gencost", "dcline"):
         assert _floats(after[table]) == _floats(before[table]), table
     # through GLM and back
     n = Model()
     glm.read(n, glm.write(m))
-    assert ppc.write(n) == ppc.write(m)
+    assert ppcase.write(n) == ppcase.write(m)
 
 @pytest.mark.usefixtures("pypower")
 def test_to_ppc_fills_bus_numbers():
@@ -123,8 +123,8 @@ def test_errors(tmp_path):
     with pytest.raises(ModelError, match="invalid Python"):
         _pypower.parse_py("def (:\n", "case")
     with pytest.raises(ModelError, match="unable to read"):
-        ppc.read(Model(), str(tmp_path / "missing.py"))
+        ppcase.read(Model(), str(tmp_path / "missing.py"))
     with pytest.raises(ModelError, match="no pypower.bus objects"):
-        ppc.write(Model())
+        ppcase.write(Model())
     with pytest.raises(ModelError, match="has no 'bus'"):
         _pypower.from_ppc(Model(), {"baseMVA": 100, "gen": [], "branch": []})

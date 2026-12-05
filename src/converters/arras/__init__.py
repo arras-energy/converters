@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, ppc
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, ppcase
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -33,7 +33,7 @@ Formats
 | `glm` | `.glm` | `converters.arras.glm` | ✔ | ✔ | Arras Energy (HiPAS GridLAB-D) GLM |
 | `json` | `.json` | `converters.arras.gldjson` | ✔ | ✔ | gridlabd JSON (`GldJsonWriter`, `gridlabd -o FILE.json`) |
 | `raw` | `.raw` | `converters.arras.psse` | ✔ | — | PSS/E RAW power flow case, revisions 23–35, as `module pypower` objects |
-| `py` | `.py` | `converters.arras.ppc` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
+| `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
 
 Description
 -----------
@@ -83,7 +83,7 @@ flowchart LR
     GLM[".glm"] <--> glm[converters.arras.glm] <--> M[(arras.model.Model)]
     JSON[".json"] <--> gldjson[converters.arras.gldjson] <--> M
     RAW[".raw"] --> psse[converters.arras.psse] --> P[ppc dict] --> M
-    PY[".py"] <--> ppc[converters.arras.ppc] <--> P
+    PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
 ```
 
 Examples
@@ -111,18 +111,18 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, ppc
+from converters.arras import glm, gldjson, psse, ppcase
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
     "json": {"extension": ".json", "module": gldjson, "read": gldjson.read, "write": gldjson.write},
     "raw": {"extension": ".raw", "module": psse, "read": psse.read, "write": None},
-    "py": {"extension": ".py", "module": ppc, "read": ppc.read, "write": ppc.write},
+    "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
 }
 """Formats: file extension, module, and the `read` and `write` functions
 (`None` when the format cannot be written)"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "ppc", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "ppcase", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
