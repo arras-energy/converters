@@ -23,7 +23,7 @@ Given a RAW file, `read()` is expected to satisfy:
    transformer, and two-terminal DC lines), with the additions listed in
    the documentation of the parser (`converters.arras._psse`, copied from
    `arras-energy/arras-pypower`).
-2. The tables become `module pypower` objects as `converters.arras.ppc`
+2. The tables become `module pypower` objects as `converters.arras.ppcase`
    describes (`pp_bus_BUS_I`, `pp_gen_N`, `pp_branch_N`, `pp_dcline_N`).
 3. The returned notes start with the PSS/E revision the file was read as,
    then list what the PYPOWER format cannot hold and was

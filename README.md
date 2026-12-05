@@ -16,7 +16,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | Arras Energy GLM | `.glm` | `converters.arras.glm` | ✔ | ✔ |
 | gridlabd JSON | `.json` | `converters.arras.gldjson` | ✔ | ✔ |
 | PSS/E RAW (revisions 23–35) | `.raw` | `converters.arras.psse` | ✔ | |
-| PYPOWER case | `.py` | `converters.arras.ppc` | ✔ | ✔ |
+| PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
 
     from arras.model import Model
     import converters.arras as ca
