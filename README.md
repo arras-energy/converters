@@ -19,6 +19,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | GE PSLF EPC | `.epc` | `converters.arras.pslf` | ✔ | |
 | PowerWorld auxiliary file | `.aux` | `converters.arras.powerworld` | ✔ | |
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
+| pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
@@ -26,7 +27,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
     ca.read(m, "case14.py")        # the extension gives the format
     ca.write(m, "case14.glm")
 
-RAW, EPC, AUX, and PY files become `module pypower` objects, which need the
+RAW, EPC, AUX, PY, and pandapower files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)
 distribution. Install with the `arras` extra:
 

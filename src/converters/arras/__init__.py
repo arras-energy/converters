@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, pandapower
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -36,6 +36,7 @@ Formats
 | `epc` | `.epc` | `converters.arras.pslf` | ✔ | — | GE PSLF EPC power flow case, as `module pypower` objects |
 | `aux` | `.aux` | `converters.arras.powerworld` | ✔ | — | PowerWorld auxiliary file (legacy or concise DATA sections), as `module pypower` objects |
 | `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
+| `pandapower` | `.json` | `converters.arras.pandapower` | ✔ | — | pandapower network (`pandapower.to_json()`), as `module pypower` objects |
 
 Description
 -----------
@@ -44,7 +45,9 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
 
 1. The format is `format` when given, else the one whose extension the
    file name (or URL) ends with; any other extension raises
-   `arras.model.ModelError`.
+   `arras.model.ModelError`. `read()` reads a local `.json` file whose
+   start names a `pandapowerNet` object as `pandapower`, and other `.json`
+   files as `json`; `write()` and `format_of()` take `.json` as `json`.
 2. `read()` adds to the model; it does not clear it first. Each format's
    `read()` either adds every object of the file or, when it raises,
    leaves the objects of the model as they were (globals, modules, and
@@ -54,7 +57,7 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    `Model` methods raise, so callers of `Model.read()` and `Model.write()`
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
-   that was not converted for RAW, EPC, AUX, and PY files.
+   that was not converted for RAW, EPC, AUX, PY, and pandapower files.
 
 What is not promised
 --------------------
@@ -64,9 +67,9 @@ What is not promised
   the `Model` builder API (arras decision 6.21, arras-energy/arras#136),
   so they need an `arras` that has it. `Model.read()`, `Model.write()`,
   and the `Model` GLM and JSON methods call these converters.
-- PSS/E RAW, PSLF EPC, and PowerWorld AUX files are read only; PowerWorld
-  binary cases (`.pwb`) cannot be read.
-- RAW, EPC, AUX, and PY files need `module pypower`, which the `arras-pypower`
+- PSS/E RAW, PSLF EPC, PowerWorld AUX, and pandapower files are read only;
+  PowerWorld binary cases (`.pwb`) cannot be read.
+- RAW, EPC, AUX, PY, and pandapower files need `module pypower`, which the `arras-pypower`
   distribution provides; `Model.load_module()` installs it when no
   installed package provides it and `Model.module_installer` is set.
 
@@ -89,6 +92,7 @@ flowchart LR
     EPC[".epc"] --> pslf[converters.arras.pslf] --> P
     AUX[".aux"] --> powerworld[converters.arras.powerworld] --> P
     PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
+    PP[".json (pandapower)"] --> pandapower[converters.arras.pandapower] --> P
 ```
 
 Examples
@@ -116,7 +120,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, pandapower
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -125,11 +129,13 @@ FORMATS = {
     "epc": {"extension": ".epc", "module": pslf, "read": pslf.read, "write": None},
     "aux": {"extension": ".aux", "module": powerworld, "read": powerworld.read, "write": None},
     "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
+    "pandapower": {"extension": ".json", "module": pandapower, "read": pandapower.read, "write": None},
 }
 """Formats: file extension, module, and the `read` and `write` functions
-(`None` when the format cannot be written)"""
+(`None` when the format cannot be written); `format_of()` takes the first
+format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "pandapower", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -162,14 +168,27 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
 
     Returns
     -------
-    - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, and PY), else `None`
+    - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, PY, and
+      pandapower), else `None`
 
     Exceptions
     ----------
     - `arras.model.ModelError`: the format is not supported, or the file
       cannot be read or is not valid
     """
+    if format is None and format_of(file) == "json" and _is_pandapower_file(file):
+        format = "pandapower"
     return _spec(file, format)[1]["read"](model, file)
+
+def _is_pandapower_file(file:str) -> bool:
+    """Check whether a local JSON file holds a pandapower network"""
+    if arras.urls.is_url(file):
+        return False
+    try:
+        with open(file, "r", encoding="utf-8") as fh:
+            return pandapower.is_pandapower(fh.read(4096))
+    except (OSError, UnicodeDecodeError):
+        return False
 
 def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable=redefined-builtin
     """Write a model to a file
