@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, ppcase
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -34,6 +34,7 @@ Formats
 | `json` | `.json` | `converters.arras.gldjson` | ✔ | ✔ | gridlabd JSON (`GldJsonWriter`, `gridlabd -o FILE.json`) |
 | `raw` | `.raw` | `converters.arras.psse` | ✔ | — | PSS/E RAW power flow case, revisions 23–35, as `module pypower` objects |
 | `epc` | `.epc` | `converters.arras.pslf` | ✔ | — | GE PSLF EPC power flow case, as `module pypower` objects |
+| `aux` | `.aux` | `converters.arras.powerworld` | ✔ | — | PowerWorld auxiliary file (legacy or concise DATA sections), as `module pypower` objects |
 | `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
 
 Description
@@ -53,7 +54,7 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    `Model` methods raise, so callers of `Model.read()` and `Model.write()`
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
-   that was not converted for RAW, EPC, and PY files.
+   that was not converted for RAW, EPC, AUX, and PY files.
 
 What is not promised
 --------------------
@@ -63,8 +64,9 @@ What is not promised
   the `Model` builder API (arras decision 6.21, arras-energy/arras#136),
   so they need an `arras` that has it. `Model.read()`, `Model.write()`,
   and the `Model` GLM and JSON methods call these converters.
-- PSS/E RAW and PSLF EPC files are read only.
-- RAW, EPC, and PY files need `module pypower`, which the `arras-pypower`
+- PSS/E RAW, PSLF EPC, and PowerWorld AUX files are read only; PowerWorld
+  binary cases (`.pwb`) cannot be read.
+- RAW, EPC, AUX, and PY files need `module pypower`, which the `arras-pypower`
   distribution provides; `Model.load_module()` installs it when no
   installed package provides it and `Model.module_installer` is set.
 
@@ -85,6 +87,7 @@ flowchart LR
     JSON[".json"] <--> gldjson[converters.arras.gldjson] <--> M
     RAW[".raw"] --> psse[converters.arras.psse] --> P[ppc dict] --> M
     EPC[".epc"] --> pslf[converters.arras.pslf] --> P
+    AUX[".aux"] --> powerworld[converters.arras.powerworld] --> P
     PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
 ```
 
@@ -113,19 +116,20 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, ppcase
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
     "json": {"extension": ".json", "module": gldjson, "read": gldjson.read, "write": gldjson.write},
     "raw": {"extension": ".raw", "module": psse, "read": psse.read, "write": None},
     "epc": {"extension": ".epc", "module": pslf, "read": pslf.read, "write": None},
+    "aux": {"extension": ".aux", "module": powerworld, "read": powerworld.read, "write": None},
     "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
 }
 """Formats: file extension, module, and the `read` and `write` functions
 (`None` when the format cannot be written)"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "ppcase", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -158,7 +162,7 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
 
     Returns
     -------
-    - `list[str]|None`: notes on data not converted (RAW, EPC, and PY), else `None`
+    - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, and PY), else `None`
 
     Exceptions
     ----------
@@ -183,7 +187,7 @@ def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable
     Exceptions
     ----------
     - `arras.model.ModelError`: the format is not supported or cannot be
-      written (`raw`, `epc`)
+      written (`raw`, `epc`, `aux`)
     """
     fmt, spec = _spec(file, format)
     if spec["write"] is None:

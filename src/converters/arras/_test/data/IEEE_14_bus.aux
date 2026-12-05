@@ -1,0 +1,92 @@
+// IEEE 14-bus test case (PYPOWER case14) in PowerWorld auxiliary file format
+// with legacy DATA section headers and field names; written by hand from
+// case14.py for the tests of converters.arras.powerworld (2026-12-05)
+
+DATA (Sim_Solution_Options, [SBase])
+{
+"100"
+}
+
+DATA (Area, [AreaNum, AreaName])
+{
+1 "IEEE 14"
+}
+
+DATA (Zone, [ZoneNum, ZoneName])
+{
+1 "Zone 1"
+}
+
+DATA (BUS, [BusNum, BusName, BusNomVolt, AreaNum, ZoneNum, BusPUVolt, BusAngle,
+            BusSlack, BusVoltLimHigh, BusVoltLimLow, BusStatus])
+{
+  1 "Bus 1" 138.0 1 1 1.06 0 "YES" 1.06 0.94 "Connected"
+  2 "Bus 2" 138.0 1 1 1.045 -4.98 "NO " 1.06 0.94 "Connected"
+  3 "Bus 3" 138.0 1 1 1.01 -12.72 "NO " 1.06 0.94 "Connected"
+  4 "Bus 4" 138.0 1 1 1.019 -10.33 "NO " 1.06 0.94 "Connected"
+  5 "Bus 5" 138.0 1 1 1.02 -8.78 "NO " 1.06 0.94 "Connected"
+  6 "Bus 6" 138.0 1 1 1.07 -14.22 "NO " 1.06 0.94 "Connected"
+  7 "Bus 7" 138.0 1 1 1.062 -13.37 "NO " 1.06 0.94 "Connected"
+  8 "Bus 8" 138.0 1 1 1.09 -13.36 "NO " 1.06 0.94 "Connected"
+  9 "Bus 9" 138.0 1 1 1.056 -14.94 "NO " 1.06 0.94 "Connected"
+ 10 "Bus 10" 138.0 1 1 1.051 -15.1 "NO " 1.06 0.94 "Connected"
+ 11 "Bus 11" 138.0 1 1 1.057 -14.79 "NO " 1.06 0.94 "Connected"
+ 12 "Bus 12" 138.0 1 1 1.055 -15.07 "NO " 1.06 0.94 "Connected"
+ 13 "Bus 13" 138.0 1 1 1.05 -15.16 "NO " 1.06 0.94 "Connected"
+ 14 "Bus 14" 138.0 1 1 1.036 -16.04 "NO " 1.06 0.94 "Connected"
+}
+
+DATA (LOAD, [BusNum, LoadID, LoadStatus, LoadSMW, LoadSMVR, LoadIMW, LoadIMVR, LoadZMW, LoadZMVR])
+{
+  2 "1 " "Closed" 21.7 12.7 0 0 0 0
+  3 "1 " "Closed" 94.2 19 0 0 0 0
+  4 "1 " "Closed" 47.8 -3.9 0 0 0 0
+  5 "1 " "Closed" 7.6 1.6 0 0 0 0
+  6 "1 " "Closed" 11.2 7.5 0 0 0 0
+  9 "1 " "Closed" 29.5 16.6 0 0 0 0
+ 10 "1 " "Closed" 9 5.8 0 0 0 0
+ 11 "1 " "Closed" 3.5 1.8 0 0 0 0
+ 12 "1 " "Closed" 6.1 1.6 0 0 0 0
+ 13 "1 " "Closed" 13.5 5.8 0 0 0 0
+ 14 "1 " "Closed" 14.9 5 0 0 0 0
+}
+
+DATA (SHUNT, [BusNum, ShuntID, SSStatus, SSCMode, SSNMW, SSNMVR])
+{
+  9 "1 " "Closed" "Fixed" -0 19
+}
+
+DATA (GEN, [BusNum, GenID, GenStatus, GenMW, GenMVR, GenMVRMax, GenMVRMin, GenVoltSet,
+            GenMVABase, GenMWMax, GenMWMin, GenRegNum, GenAVRAble])
+{
+  1 "1 " "Closed" 232.4 -16.9 10 0 1.06 100 332.4 0 1 "YES"
+  2 "1 " "Closed" 40 42.4 50 -40 1.045 100 140 0 2 "YES"
+  3 "1 " "Closed" 0 23.4 40 0 1.01 100 100 0 3 "YES"
+  6 "1 " "Closed" 0 12.2 24 -6 1.07 100 100 0 6 "YES"
+  8 "1 " "Closed" 0 17.4 24 -6 1.09 100 100 0 8 "YES"
+}
+
+DATA (BRANCH, [BusNum, BusNum:1, LineCircuit, BranchDeviceType, LineStatus, LineR, LineX, LineC,
+               LineG, LineAMVA, LineAMVA:1, LineAMVA:2, LineTap, LinePhase])
+{
+  1   2 "1 " "Line" "Closed" 0.01938 0.05917 0.0528 0 9900 0 0 1 0
+  1   5 "1 " "Line" "Closed" 0.05403 0.22304 0.0492 0 9900 0 0 1 0
+  2   3 "1 " "Line" "Closed" 0.04699 0.19797 0.0438 0 9900 0 0 1 0
+  2   4 "1 " "Line" "Closed" 0.05811 0.17632 0.034 0 9900 0 0 1 0
+  2   5 "1 " "Line" "Closed" 0.05695 0.17388 0.0346 0 9900 0 0 1 0
+  3   4 "1 " "Line" "Closed" 0.06701 0.17103 0.0128 0 9900 0 0 1 0
+  4   5 "1 " "Line" "Closed" 0.01335 0.04211 0 0 9900 0 0 1 0
+  4   7 "1 " "Transformer" "Closed" 0 0.20912 0 0 9900 0 0 0.978 0
+  4   9 "1 " "Transformer" "Closed" 0 0.55618 0 0 9900 0 0 0.969 0
+  5   6 "1 " "Transformer" "Closed" 0 0.25202 0 0 9900 0 0 0.932 0
+  6  11 "1 " "Line" "Closed" 0.09498 0.1989 0 0 9900 0 0 1 0
+  6  12 "1 " "Line" "Closed" 0.12291 0.25581 0 0 9900 0 0 1 0
+  6  13 "1 " "Line" "Closed" 0.06615 0.13027 0 0 9900 0 0 1 0
+  7   8 "1 " "Line" "Closed" 0 0.17615 0 0 9900 0 0 1 0
+  7   9 "1 " "Line" "Closed" 0 0.11001 0 0 9900 0 0 1 0
+  9  10 "1 " "Line" "Closed" 0.03181 0.0845 0 0 9900 0 0 1 0
+  9  14 "1 " "Line" "Closed" 0.12711 0.27038 0 0 9900 0 0 1 0
+ 10  11 "1 " "Line" "Closed" 0.08205 0.19207 0 0 9900 0 0 1 0
+ 12  13 "1 " "Line" "Closed" 0.22092 0.19988 0 0 9900 0 0 1 0
+ 13  14 "1 " "Line" "Closed" 0.17093 0.34802 0 0 9900 0 0 1 0
+}

@@ -1,0 +1,79 @@
+// 4-bus case in PowerWorld auxiliary file format with concise DATA section
+// headers and field names, written by hand (2026-12-05) for the tests of
+// converters.arras.powerworld; test_powerworld.py works out the expected values
+
+Sim_Solution_Options_Value (Option, Value)
+{
+"MVABase" "50"
+}
+
+Bus (Number, Name, NomkV, Slack, Vpu, Vangle, AreaNumber, ZoneNumber,
+     NomG, NomB)
+{
+1 "Gen bus // main" 138.0 "YES" 1.02 0.0 1 1 0 0   // the slack bus
+2 "Load bus" 138.0 "NO " 1.00 -2.5 1 2 1.5 -3
+3 "LV bus" 13.8 "NO " 0.99 -5.0 1 2 0 0
+4 "Gen 2 bus" 13.8 "NO " 1.01 -4.0 2 2 "same" ""
+}
+
+// a second section for the same buses changes only the fields it lists
+Bus Limits (Number, LimitHighA, LimitLowA)
+{
+1 1.05 0.95
+2 1.06 0.94
+3 1.07 0.93
+}
+
+Load (BusNum, ID, Status, SMW, SMvar, IMW, IMvar, ZMW, ZMvar)
+{
+2 "1" "Closed" 10 4 2 1 3 2
+2 "2" "Open" 99 99 0 0 0 0
+// a record may continue on the next line
+3 "1" "Closed" 5 1
+      1 0 0 0
+}
+
+Shunt (BusNum, ID, Status, ShuntMode, MWNom, MvarNom)
+{
+3 "1" "Closed" "Fixed" 0 12
+3 "2" "Open" "Discrete" 0 30
+2 "1" "Closed" "Bus Shunt" -0.5 0
+}
+
+Gen (BusNum, ID, Status, MW, Mvar, MvarMax, MvarMin, VoltSet, MVABase, MWMax,
+     MWMin, RegBusNum, AVR)
+{
+1 "1" "Closed" 20 5 30 -30 1.02 "same" 50 0 1 "YES"
+<SUBDATA BidCurve>
+  0 10
+  50 20
+</SUBDATA>
+4 "1" "Closed" 8 2 10 -10 1.03 25 10 0 3 "YES"
+4 "2" "Closed" 2 1 1 1 1.00 25 5 0 0 "NO"
+}
+
+Branch (BusNumFrom, BusNumTo, Circuit, BranchDeviceType, Status, R, X, B, G,
+        LimitMVAA, LimitMVAB, LimitMVAC)
+{
+1 2 "1" "Line" "Closed" 0.01 0.1 0.02 0.002 100 120 150
+1 2 "2" "Breaker" "Open" 0 0 0 0 0 0 0
+}
+
+// transformers with impedances and taps on the transformer base
+Branch Transformers (BusNumFrom, BusNumTo, Circuit, BranchDeviceType, Status,
+        XFMVABase, XFNomkVbaseFrom, XFNomkVbaseTo, Rxfbase, Xxfbase, Tapxfbase,
+        Phase, LimitMVAA)
+{
+2 3 "1" "Transformer" "Closed" 100 138.0 13.8 0.005 0.08 1.025 0 60
+3 4 "1" "Transformer" "Closed" 25 13.2 13.8 0 0.1 1.0 -5 30
+}
+
+3WXFormer (BusIDPri, BusIDSec, BusIDTer, Circuit)
+{
+1 2 3 "1"
+}
+
+SCRIPT
+{
+SolvePowerFlow(RECTNEWT);
+}
