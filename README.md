@@ -1,4 +1,41 @@
+[![Documentation](https://github.com/arras-energy/converters/actions/workflows/deploy-pages.yaml/badge.svg)](https://github.com/arras-energy/converters/actions/workflows/deploy-pages.yaml)
+
 # Arras Energy Converters
+
+## Arras model converters
+
+The `converters.arras` package reads files into, and writes files from, an
+Arras Energy model (`arras.model.Model`, from
+[`arras-energy/arras`](https://github.com/arras-energy/arras)). Every
+converter takes the model as its first argument.
+
+Documentation: https://arras-energy.github.io/converters/converters/arras.html
+
+| Format | Extension | Module | Read | Write |
+| ------ | --------- | ------ | :--: | :---: |
+| Arras Energy GLM | `.glm` | `converters.arras.glm` | ✔ | ✔ |
+| gridlabd JSON | `.json` | `converters.arras.gldjson` | ✔ | ✔ |
+| PSS/E RAW (revisions 23–35) | `.raw` | `converters.arras.psse` | ✔ | |
+| PYPOWER case | `.py` | `converters.arras.ppc` | ✔ | ✔ |
+
+    from arras.model import Model
+    import converters.arras as ca
+    m = Model()
+    ca.read(m, "case14.py")        # the extension gives the format
+    ca.write(m, "case14.glm")
+
+RAW and PY files become `module pypower` objects, which need the
+[`arras-pypower`](https://github.com/arras-energy/arras-pypower)
+distribution. Install with the `arras` extra:
+
+    pip install "converters[arras] @ git+https://github.com/arras-energy/converters"
+
+Tests: `pytest src/converters/arras/_test` (see
+`src/converters/arras/_test/README.md`). A local checkout cannot be
+installed with the `arras` extra, because `arras` requires `converters`
+from git: install it as `.github/workflows/validate-arras.yaml` does.
+
+## GridLAB-D converters
 
 The following converters are available for Arras Energy.
 
@@ -26,35 +63,6 @@ The following converters are available for Arras Energy.
 | `txt`       | `glm`     | `cyme`     |           | CYME TXT file to GridLAB-D model
 | |
 | `zip`       | `glm`     |            |           | ZIP archive to GridLAB-D model
-
-## Arras model converters
-
-The `converters.arras` package reads files into, and writes files from, an
-Arras Energy model (`arras.model.Model`, from
-[`arras-energy/arras`](https://github.com/arras-energy/arras)). Every
-converter takes the model as its first argument.
-
-| Format | Extension | Module | Read | Write |
-| ------ | --------- | ------ | :--: | :---: |
-| Arras Energy GLM | `.glm` | `converters.arras.glm` | ✔ | ✔ |
-| gridlabd JSON | `.json` | `converters.arras.gldjson` | ✔ | ✔ |
-| PSS/E RAW (revisions 23–35) | `.raw` | `converters.arras.psse` | ✔ | |
-| PYPOWER case | `.py` | `converters.arras.ppc` | ✔ | ✔ |
-
-    from arras.model import Model
-    import converters.arras as ca
-    m = Model()
-    ca.read(m, "case14.py")        # the extension gives the format
-    ca.write(m, "case14.glm")
-
-RAW and PY files become `module pypower` objects, which need the
-[`arras-pypower`](https://github.com/arras-energy/arras-pypower)
-distribution. Install with the `arras` extra:
-
-    pip install "converters[arras] @ git+https://github.com/arras-energy/converters"
-
-Tests: `pip install -e ".[arras,test]" && pytest` (see
-`src/converters/arras/_test/README.md`).
 
 ## Installation
 

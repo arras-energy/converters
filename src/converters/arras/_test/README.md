@@ -2,9 +2,17 @@
 
 Run from the repository root:
 
-    pip install -e ".[arras]" pytest
-    pip install git+https://github.com/arras-energy/arras-pypower   # for the RAW and PY tests
+    pip install -e ".[test]"
+    pip install --no-deps "arras @ git+https://github.com/arras-energy/arras" \
+        "arras-pypower @ git+https://github.com/arras-energy/arras-pypower"   # arras-pypower: RAW and PY tests
+    pip install flask numpy pandas "pypower8 @ git+https://github.com/eudoxys/pypower8"   # their other requirements
     pytest src/converters/arras/_test
+
+`arras` requires `converters` from git, which pip cannot install next to
+this checkout, so `arras` and `arras-pypower` are installed without
+dependencies. The third line lists their other requirements as of
+2026-12-05; `.github/workflows/validate-arras.yaml` reads them from the
+installed metadata.
 
 The tests use no network and take about a second. `conftest.py` turns off
 module installs (`arras.model.Model.module_installer` is `None`) and resets

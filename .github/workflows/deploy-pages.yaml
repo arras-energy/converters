@@ -1,0 +1,105 @@
+name: Documentation
+
+on:
+  # converters.arras code, requirements.txt and pyproject.toml changes also
+  # trigger "Validate converters.arras", so their docs are published by the
+  # workflow_run below (one deploy per push, docs only for passing code).
+  # Push triggers only for files that workflow does not watch.
+  push:
+    branches: ["master"]
+    paths:
+      - ".github/workflows/deploy-pages.yaml"
+  # docs (pdoc reads the converters.arras docstrings) after validation passes on master
+  workflow_run:
+    workflows: ["Validate converters.arras"]
+    types: [completed]
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read # check that the Pages artifact is listed
+  pages: write
+  id-token: write
+
+# One deployment at a time; let a running deployment finish
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04 # ubuntu-latest (26.04) has no python 3.12 builds yet
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12" # must satisfy requires-python
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            pyproject.toml
+
+      - name: Install dependencies
+        # converters.arras imports arras.model; arras requires converters from
+        # git, which pip cannot install next to the converters checked out
+        # here, so arras is installed without dependencies, then its other
+        # requirements (as in validate-arras.yaml)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install . pdoc
+          python -m pip install --no-deps "arras @ git+https://github.com/arras-energy/arras"
+          python -c '
+          import re, importlib.metadata as md
+          for req in md.requires("arras") or []:
+              name = re.match(r"[A-Za-z0-9._-]+", req).group(0).lower().replace("_", "-")
+              if "extra ==" not in req and name not in ("arras", "converters") and not name.startswith("arras-"):
+                  print(req)
+          ' > "$RUNNER_TEMP/requirements-arras.txt"
+          python -m pip install -r "$RUNNER_TEMP/requirements-arras.txt"
+
+      - name: Create docs
+        # only converters.arras: the other converters are gridlabd scripts
+        # whose file names are not importable module names
+        run: |
+          cd "$RUNNER_TEMP" # import the installed package, not the source tree
+          pdoc -o "$GITHUB_WORKSPACE/docs" converters.arras
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'docs'
+          # one name per run attempt: a re-run's deploy would otherwise find the
+          # artifact of the earlier attempt too ("Multiple artifacts named github-pages")
+          name: github-pages-${{ github.run_attempt }}
+
+      - name: Wait for artifact
+        # deploy-pages looks the artifact up once, and the run's artifact list can
+        # lag the upload ("No artifacts named github-pages were found"); wait
+        # until the list shows it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: github-pages-${{ github.run_attempt }}
+        run: |
+          for i in $(seq 30); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT" -q '.total_count')
+            [ "$n" -gt 0 ] && echo "$ARTIFACT listed after $i check(s)" && exit 0
+            sleep 2
+          done
+          echo "::warning::$ARTIFACT not listed after 60 s; deploying anyway"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
