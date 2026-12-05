@@ -21,6 +21,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
 | pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
+| EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
@@ -34,7 +35,11 @@ distribution. CYME databases become `module powerflow` objects, which need
 the [`arras-powerflow`](https://github.com/arras-energy/arras-powerflow)
 distribution; they are read with the pure-Python `access-parser` package
 (a requirement of this distribution), so neither CYME nor `mdbtools` is
-needed. `arras` installs a module's distribution the first time a model
+needed. DEW models also become `module powerflow` objects; their
+equipment database, exported as a workbook, is read with `openpyxl`. EDD
+does not publish the DEW layouts: the DEW reader follows NREL DiTTo's DEW
+reader and has been tested only on a model written for its tests.
+`arras` installs a module's distribution the first time a model
 loads it. Install with the `arras` extra:
 
     pip install "converters[arras] @ git+https://github.com/arras-energy/converters"

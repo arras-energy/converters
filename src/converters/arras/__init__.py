@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme, dew
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -38,6 +38,7 @@ Formats
 | `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
 | `pandapower` | `.json` | `converters.arras.pandapower` | ✔ | — | pandapower network (`pandapower.to_json()`), as `module pypower` objects |
 | `mdb` | `.mdb` | `converters.arras.cyme` | ✔ | — | CYME (CYMDIST) network database, as `module powerflow` objects |
+| `dew` | `.dew` | `converters.arras.dew` | ✔ | — | EDD DEW/ISM model file with its equipment database (`.xlsx`), as `module powerflow` objects |
 
 Description
 -----------
@@ -58,8 +59,8 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    `Model` methods raise, so callers of `Model.read()` and `Model.write()`
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
-   that was not converted for RAW, EPC, AUX, PY, pandapower, and CYME
-   files.
+   that was not converted for RAW, EPC, AUX, PY, pandapower, CYME, and
+   DEW files.
 
 What is not promised
 --------------------
@@ -69,12 +70,17 @@ What is not promised
   the `Model` builder API (arras decision 6.21, arras-energy/arras#136),
   so they need an `arras` that has it. `Model.read()`, `Model.write()`,
   and the `Model` GLM and JSON methods call these converters.
-- PSS/E RAW, PSLF EPC, PowerWorld AUX, pandapower, and CYME files are read
-  only; PowerWorld binary cases (`.pwb`) and CYME ASCII exports cannot be
+- PSS/E RAW, PSLF EPC, PowerWorld AUX, pandapower, CYME, and DEW files are
+  read only; PowerWorld binary cases (`.pwb`) and CYME ASCII exports cannot be
   read.
 - CYME databases need `module powerflow`, which the `arras-powerflow`
   distribution provides, and the `access-parser` package (a requirement
   of this distribution).
+- DEW models need `module powerflow` and the `openpyxl` package (a
+  requirement of this distribution), which reads their equipment
+  database. The DEW file and database layouts are not published: the
+  reader follows NREL DiTTo's DEW reader and was not tested on a model
+  written by DEW (`converters.arras.dew`).
 - RAW, EPC, AUX, PY, and pandapower files need `module pypower`, which the `arras-pypower`
   distribution provides; `Model.load_module()` installs it when no
   installed package provides it and `Model.module_installer` is set.
@@ -100,6 +106,7 @@ flowchart LR
     PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
     PP[".json (pandapower)"] --> pandapower[converters.arras.pandapower] --> P
     MDB[".mdb (CYME)"] --> cyme[converters.arras.cyme] --> M
+    DEW[".dew + .xlsx (DEW)"] --> dew[converters.arras.dew] --> M
 ```
 
 Examples
@@ -127,7 +134,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme, dew
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -138,12 +145,13 @@ FORMATS = {
     "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
     "pandapower": {"extension": ".json", "module": pandapower, "read": pandapower.read, "write": None},
     "mdb": {"extension": ".mdb", "module": cyme, "read": cyme.read, "write": None},
+    "dew": {"extension": ".dew", "module": dew, "read": dew.read, "write": None},
 }
 """Formats: file extension, module, and the `read` and `write` functions
 (`None` when the format cannot be written); `format_of()` takes the first
 format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "pandapower", "cyme", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "pandapower", "cyme", "dew", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -177,7 +185,7 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     Returns
     -------
     - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, PY,
-      pandapower, and CYME), else `None`
+      pandapower, CYME, and DEW), else `None`
 
     Exceptions
     ----------
