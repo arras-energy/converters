@@ -48,9 +48,9 @@ def test_errors(tmp_path):
     with pytest.raises(ModelError, match="format 'xyz' is not supported"):
         ca.read(Model(), "a.glm", format="xyz")
 
-@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.psse, ca.pslf, ca.powerworld])
+@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.psse, ca.pslf, ca.powerworld, ca.pandapower])
 def test_docstring_examples(module, monkeypatch, request):
-    if module in (ca.ppcase, ca.psse, ca.pslf, ca.powerworld):
+    if module in (ca.ppcase, ca.psse, ca.pslf, ca.powerworld, ca.pandapower):
         request.getfixturevalue("pypower")
     monkeypatch.chdir(ROOT)
     from arras.oclass import Class # pylint: disable=import-outside-toplevel

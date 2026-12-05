@@ -3,7 +3,7 @@
 The tests use no network: `arras.model.Model` does not install the
 distribution of a module that no installed package provides
 (`Model.module_installer` is `None` during each test). Tests of the RAW, EPC,
-AUX, and PY converters need `module pypower` (the `arras-pypower`
+AUX, PY, and pandapower converters need `module pypower` (the `arras-pypower`
 distribution) and are skipped when it is not installed.
 
 Every test starts with an empty class registry (`arras.oclass.Class.reset()`).
