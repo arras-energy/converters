@@ -16,6 +16,7 @@ def test_format_of():
     assert ca.format_of("a.glm") == "glm"
     assert ca.format_of("A.JSON") == "json"
     assert ca.format_of("case.raw") == "raw"
+    assert ca.format_of("CASE.EPC") == "epc"
     assert ca.format_of("case14.py") == "py"
     assert ca.format_of("https://example.com/path/model.glm?raw=true") == "glm"
     with pytest.raises(ModelError, match="file type '.csv' is not supported"):
@@ -39,12 +40,14 @@ def test_read_write(tmp_path):
 def test_errors(tmp_path):
     with pytest.raises(ModelError, match="cannot be written"):
         ca.write(Model(), str(tmp_path / "a.raw"))
+    with pytest.raises(ModelError, match="format 'epc' cannot be written"):
+        ca.write(Model(), str(tmp_path / "a.epc"))
     with pytest.raises(ModelError, match="format 'xyz' is not supported"):
         ca.read(Model(), "a.glm", format="xyz")
 
-@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.psse])
+@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.psse, ca.pslf])
 def test_docstring_examples(module, monkeypatch, request):
-    if module in (ca.ppcase, ca.psse):
+    if module in (ca.ppcase, ca.psse, ca.pslf):
         request.getfixturevalue("pypower")
     monkeypatch.chdir(ROOT)
     from arras.oclass import Class # pylint: disable=import-outside-toplevel
