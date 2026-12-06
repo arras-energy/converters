@@ -4,20 +4,23 @@ Run from the repository root:
 
     pip install -e ".[test]"
     pip install --no-deps "arras @ git+https://github.com/arras-energy/arras" \
-        "arras-pypower @ git+https://github.com/arras-energy/arras-pypower"   # arras-pypower: RAW, EPC, AUX, PY, and pandapower tests
-    pip install flask numpy pandas "pypower8 @ git+https://github.com/eudoxys/pypower8"   # their other requirements
+        "arras-pypower @ git+https://github.com/arras-energy/arras-pypower" \
+        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, and pandapower tests; arras-powerflow: CYME tests
+    pip install flask numpy scipy pandas "pypower8 @ git+https://github.com/eudoxys/pypower8"   # their other requirements
     pytest src/converters/arras/_test
 
 `arras` requires `converters` from git, which pip cannot install next to
-this checkout, so `arras` and `arras-pypower` are installed without
-dependencies. The third line lists their other requirements as of
+this checkout, so `arras`, `arras-pypower`, and `arras-powerflow` are
+installed without dependencies. The third line lists their other requirements as of
 2026-12-05; `.github/workflows/validate-arras.yaml` reads them from the
 installed metadata.
 
-The tests use no network and take about a second. `conftest.py` turns off
+The tests use no network and take a few seconds. `conftest.py` turns off
 module installs (`arras.model.Model.module_installer` is `None`) and resets
 the class registry before each test. Tests marked with the `pypower` fixture
-are skipped when no installed package provides `module pypower`.
+are skipped when no installed package provides `module pypower`, and
+those marked with the `powerflow` fixture when none provides
+`module powerflow`.
 
 | File | Checks |
 | ---- | ------ |
@@ -29,6 +32,8 @@ are skipped when no installed package provides `module pypower`.
 | `test_pslf.py` | `converters.arras.pslf` and `_pslf`: IEEE 14-bus EPC case against `case14.py`, a case with every converted record type with values worked out by hand, continuation lines and header counts, round trip through GLM, errors |
 | `test_powerworld.py` | `converters.arras.powerworld`: IEEE 14-bus (legacy headers) read to the same tables as `case14.py`, a concise-header case (split sections, wrapped records, `same`, transformer-base impedances and taps, breakers, remote regulation, SUBDATA and SCRIPT skipped), round trip through GLM, errors |
 | `test_pandapower.py` | `converters.arras.pandapower`: pandapower IEEE 14-bus network against `case14.py`, power flow of four networks (three of pandapower 3, one of pandapower 2) against the pandapower results in the files (with `pypower8`), every converted element type and its notes, round trip through GLM, `.json` format detection, errors |
+| `test_cyme.py` | `converters.arras.cyme` and `_cyme`: the IEEE 13- and 123-node feeders in CYME (`autotest/IEEE-13-cyme.mdb`, `autotest/IEEE-123-cyme.mdb`): object counts and notes, conductor positions, spacings, conductors, matrix lines, regulators, transformers, switches, capacitors, wye and delta ZIP loads, the distributed load, the nominal voltage given or taken from a regulator; with `arras-powerflow`, `read()` and power flows: the IEEE 13-node voltages against the published results (within 0.0003 pu and 0.06 degrees), the IEEE 123-node regulator voltage and voltage range; errors |
 | `test_formats.py` | `converters.arras.read()`, `write()`, `format_of()`, and the docstring examples of every module |
 
-The test data is described in `data/README.md`.
+The test data is described in `data/README.md`; the CYME tests read the
+two databases of the gridlabd converter tests in `autotest/`.

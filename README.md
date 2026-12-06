@@ -20,6 +20,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | PowerWorld auxiliary file | `.aux` | `converters.arras.powerworld` | ✔ | |
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
 | pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
+| CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
@@ -29,7 +30,12 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 
 RAW, EPC, AUX, PY, and pandapower files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)
-distribution. Install with the `arras` extra:
+distribution. CYME databases become `module powerflow` objects, which need
+the [`arras-powerflow`](https://github.com/arras-energy/arras-powerflow)
+distribution; they are read with the pure-Python `access-parser` package
+(a requirement of this distribution), so neither CYME nor `mdbtools` is
+needed. `arras` installs a module's distribution the first time a model
+loads it. Install with the `arras` extra:
 
     pip install "converters[arras] @ git+https://github.com/arras-energy/converters"
 

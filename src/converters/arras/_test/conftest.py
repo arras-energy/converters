@@ -4,7 +4,8 @@ The tests use no network: `arras.model.Model` does not install the
 distribution of a module that no installed package provides
 (`Model.module_installer` is `None` during each test). Tests of the RAW, EPC,
 AUX, PY, and pandapower converters need `module pypower` (the `arras-pypower`
-distribution) and are skipped when it is not installed.
+distribution), and those of the CYME converter `module powerflow` (the
+`arras-powerflow` distribution); they are skipped when it is not installed.
 
 Every test starts with an empty class registry (`arras.oclass.Class.reset()`).
 """
@@ -33,6 +34,12 @@ def pypower():
     """Skip a test when no installed package provides `module pypower`"""
     if module_entry_point("pypower") is None:
         pytest.skip("module pypower (arras-pypower) is not installed")
+
+@pytest.fixture
+def powerflow():
+    """Skip a test when no installed package provides `module powerflow`"""
+    if module_entry_point("powerflow") is None:
+        pytest.skip("module powerflow (arras-powerflow) is not installed")
 
 def data(name:str) -> str:
     """Path of a test data file"""
