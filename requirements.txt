@@ -1,3 +1,5 @@
 simplekml
 # CYME network databases (.mdb), read by converters.arras.cyme
 access-parser
+# DEW equipment databases (.xlsx), read by converters.arras.dew
+openpyxl

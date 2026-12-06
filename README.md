@@ -22,6 +22,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
 | SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
+| EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
@@ -40,7 +41,11 @@ distribution; they are read with the pure-Python `access-parser` package
 CYME database by its tables, and finds its equipment warehouse when it
 is named `Warehouse.mdb` and is in the same folder
 (`converters.arras.synergee.read(m, MODEL, warehouse=WAREHOUSE)` takes
-any name). `arras` installs a module's distribution the first time a model
+any name). DEW models also become `module powerflow` objects; their
+equipment database, exported as a workbook, is read with `openpyxl`. EDD
+does not publish the DEW layouts: the DEW reader follows NREL DiTTo's DEW
+reader and has been tested only on a model written for its tests.
+`arras` installs a module's distribution the first time a model
 loads it. Install with the `arras` extra:
 
     pip install "converters[arras] @ git+https://github.com/arras-energy/converters"
