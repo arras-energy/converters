@@ -22,7 +22,7 @@ are skipped when no installed package provides `module pypower`.
 | File | Checks |
 | ---- | ------ |
 | `conftest.py` | Fixtures: no module installs, empty class registry, `pypower` skip |
-| `test_glm.py` | `converters.arras.glm`: macros, nested objects, `modify`, schedules, includes, round trip, same output as `arras.model.Model.write_glm()`, errors naming file and line |
+| `test_glm.py` | `converters.arras.glm`: macros, nested objects, `modify`, schedules, includes, round trip, same output as `arras.model.Model.write_glm()`, errors naming file and line, GLM that gridlabd loads and `arras` objects cannot hold as written (anonymous `CLASS:` headers, names with whitespace, `CLASS:ID` references through the load index, reused ids, decimal integers; #14) |
 | `test_gldjson.py` | `converters.arras.gldjson`: JSON sections, `FSO_MINIMAL`, round trip from a file, text, and dict, same output as `Model.to_json()` and `Model.write_json()`, errors |
 | `test_ppcase.py` | `converters.arras.ppcase` and `_pypower`: IEEE 14-bus case, round trip of every table (with `gencost` and `dcline`) through PY and GLM, bus numbers filled from references, the case file is never run, errors |
 | `test_psse.py` | `converters.arras.psse`: IEEE 14-bus (revision 33) and a revision 35 case, round trip through GLM, errors |

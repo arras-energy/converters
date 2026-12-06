@@ -89,3 +89,63 @@ def test_errors_name_file_and_line(tmp_path):
         glm.read(Model(), str(tmp_path / "missing.glm"))
     with pytest.raises(ModelError, match="is not found"):
         glm.read(Model(), "class item { object other; }\nobject item { other nobody; }\n")
+
+GRIDLABD_GLM = """
+class conductor { double resistance; }
+class configuration { object conductor_1; object conductor_2; }
+class line { object from; object to; object configuration; int16 strands; }
+class node { double voltage; }
+object conductor:
+{
+    name TLC 1/0 AA triplex;
+    resistance 0.97;
+}
+object configuration:7 {
+    name cfg;
+    conductor_1 TLC 1/0 AA triplex;
+    conductor_2 "TLC 1/0 AA triplex";
+}
+object node:1 { name n1; }
+object node:2 { name n2; }
+object node:3 { name n3; }
+object line:10 { name l1; from node:1; to node:2; configuration configuration:7; strands 16.0; }
+object line:10 { name l2; from node:2; to node:3; configuration configuration:7; strands 7; }
+object line { name l3; from line:10; to node:3; configuration cfg; strands -2.00; }
+"""
+
+def test_gridlabd_glm(caplog):
+    """GLM that gridlabd loads and arras objects cannot hold as written
+    (contract item 4, arras-energy/converters#14): an anonymous `CLASS:`
+    header, a name with spaces, `CLASS:ID` references to named objects,
+    an id used twice, and integers written as decimals"""
+    m = Model()
+    with caplog.at_level("WARNING"):
+        glm.read(m, GRIDLABD_GLM)
+    assert list(m.objects) == ["TLC_1/0_AA_triplex", "cfg", "n1", "n2", "n3", "l1", "l2", "l3"]
+    assert m.get_property("cfg", "conductor_1") == "TLC_1/0_AA_triplex"
+    assert m.get_property("cfg", "conductor_2") == "TLC_1/0_AA_triplex"
+    assert m.get_property("l1", "from") == "n1"
+    assert m.get_property("l1", "configuration") == "cfg"
+    assert m.get_property("l1", "strands") == "16"
+    assert m.get_property("l3", "strands") == "-2"
+    assert m.objects["l1"].id == 10 and m.objects["l2"].id != 10
+    assert m.get_property("l3", "from") == "l2" # the later object with id 10, as in gridlabd
+    assert "'TLC 1/0 AA triplex' as 'TLC_1/0_AA_triplex'" in caplog.text
+    assert "line:10 as 'l2'" in caplog.text
+    n = Model()
+    glm.read(n, glm.write(m))
+    assert {k: dict(v) for k, v in n.objects.items()} == {k: dict(v) for k, v in m.objects.items()}
+
+def test_gridlabd_glm_unnamed_reused_id():
+    """An unnamed object with an id already used takes the id in the load index"""
+    m = Model()
+    glm.read(m, "class item { object peer; }\nobject item:5 { }\nobject item:5 { }\nobject item { peer item:5; }\n")
+    assert list(m.objects) == ["item:5", "item:6", "item:7"]
+    assert m.get_property("item:7", "peer") == "item:6" # the later object with id 5, as in gridlabd
+
+def test_gridlabd_glm_errors():
+    """Names that read as the same name, and decimals with a fraction for integers"""
+    with pytest.raises(ModelError, match="'a b' and 'a  b' both read as 'a_b'"):
+        glm.read(Model(), "class item { double x; }\nobject item { name a b; }\nobject item { name a  b; }\n")
+    with pytest.raises(ModelError, match="is not a valid int16"):
+        glm.read(Model(), "class count { int16 n; }\nobject count { n 16.5; }\n")
