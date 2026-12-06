@@ -29,6 +29,29 @@ functions of a model. `read()` is expected to satisfy the same contract as
    `arras.model.ModelError` naming the file and line.
 3. Every object reference (`parent`, `object` properties) names an object
    of the model when `read()` returns.
+4. GLM that the `gridlabd` loader accepts and `arras` objects cannot hold
+   is read as follows (arras-energy/converters#14):
+   - `object CLASS: {...}`, a colon with no id, is an object with the
+     next free id, as `GldLoader::object_name_id()` reads it as anonymous.
+   - An object name with whitespace, such as `name TLC 1/0 AA triplex;`,
+     which `arras` object names cannot contain, is read with each run of
+     whitespace replaced by `_` (`TLC_1/0_AA_triplex`), in `name`, in the
+     values of `object` properties (`parent`, `from`, `conductor_1`, ...);
+     the names changed are logged as a warning.
+     Two names that become the same raise `arras.model.ModelError`.
+   - A reference `CLASS:ID` names the object read with id `ID`, even when
+     that object has a name, as `GldLoader::resolve_object()` looks the id
+     up in the load index before the object names; the class is not
+     checked, as in gridlabd.
+   - An object whose `CLASS:ID` id is already used gets the next free id,
+     with a warning, and takes the id in the load index, so references by
+     `CLASS:ID` name the later object, as `GldLoader::load_set_index()`
+     does.
+   - An integer property given a decimal with no fraction, such as
+     `neutral_strands 16.0;`, is read as the integer (`16`), as
+     `convert_to_int16()` reads it with `sscanf("%hd")`. A decimal with a
+     fraction still raises `arras.model.ModelError` (gridlabd drops the
+     fraction).
 
 `write()` writes the clock, the `PUBLIC` globals that differ from their
 defaults (except `arras.model.NOSAVE_GLOBALS`), modules and their globals,
@@ -368,6 +391,23 @@ class _Reader: # pylint: disable=too-few-public-methods
 
     def __init__(self, model:Model):
         self.model = model
+        self.renamed: dict[str,str] = {}
+        """Object names changed by `_name()`: {arras name: GLM name}"""
+        self.reassigned: list[str] = []
+        """Where an object with a used id got the next free id"""
+        self.index: dict[int,str] = {}
+        """The load index: {GLM id: object name} of the objects read with
+        an id (gridlabd `GldLoader::load_set_index()`)"""
+
+    def _name(self, name:str, where:str) -> str:
+        """An object name or reference with each run of whitespace replaced
+        by `_` (contract item 4)"""
+        if not re.search(r"\s", name):
+            return name
+        result = re.sub(r"\s+", "_", name.strip())
+        if self.renamed.setdefault(result, name) != name:
+            raise ModelError(f"{where}: object names '{self.renamed[result]}' and '{name}' both read as '{result}'")
+        return result
 
     def read(self, source:str) -> None:
         """Read GLM text, a GLM file, or the URL of a GLM file"""
@@ -384,6 +424,12 @@ class _Reader: # pylint: disable=too-few-public-methods
         while scanner.skip():
             self._directive(scanner)
         self._resolve()
+        if self.renamed:
+            _logger.warning("%s: %d object names with whitespace read with '_' in its place: %s", filename,
+                len(self.renamed), ", ".join(f"'{old}' as '{new}'" for new, old in sorted(self.renamed.items())))
+        if self.reassigned:
+            _logger.warning("%s: %d objects with an id already used got the next free id: %s", filename,
+                len(self.reassigned), ", ".join(self.reassigned))
 
     @staticmethod
     def _read_file(filename:str) -> str:
@@ -824,7 +870,7 @@ class _Reader: # pylint: disable=too-few-public-methods
     def _glm_object(self, scanner:_Scanner) -> _ObjectSpec:
         pos = scanner.pos
         spec = scanner.token()
-        match = re.fullmatch(r"([A-Za-z_][\w.]*)(?::(?:(\d+)\.\.(\d+)|\.\.(\d+)|(\d+)))?", spec)
+        match = re.fullmatch(r"([A-Za-z_][\w.]*)(?::(?:(\d+)\.\.(\d+)|\.\.(\d+)|(\d+))?)?", spec)
         if not match:
             raise scanner.error(f"'{spec}' is not a valid object class and id", pos)
         try:
@@ -855,14 +901,21 @@ class _Reader: # pylint: disable=too-few-public-methods
         for index in range(spec.count):
             oid = None if spec.first is None else spec.first + index
             name = None
-            for key, value, _ in spec.props:
+            for key, value, where in spec.props:
                 if key == "name":
-                    name = value
+                    name = self._name(value, where)
             used = self.model.object_ids()
+            glm_id = oid
+            if oid in used and spec.count == 1:
+                oid = None
             try:
                 name, obj = self.model.new_object(spec.oclass, name, oid, {}, used, {})
             except ModelError as err:
                 raise ModelError(f"{spec.where}: {err}") from err
+            if glm_id is not None:
+                if oid is None:
+                    self.reassigned.append(f"{spec.oclass.name}:{glm_id} as '{name}' ({spec.where})")
+                self.index[glm_id] = name
             if parent is not None:
                 obj["parent"] = parent
             for key, value, where in spec.props:
@@ -871,6 +924,11 @@ class _Reader: # pylint: disable=too-few-public-methods
                 if key == "root":
                     obj.pop("parent", None)
                     continue
+                ptype = self.model.property_type(obj.oclass, key)
+                if ptype == "object":
+                    value = self._name(value, where)
+                elif ptype in ("int16", "int32", "int64") and re.fullmatch(r"\s*[-+]?\d+\.0*\s*", value):
+                    value = value.strip().split(".")[0]
                 try:
                     if value == "inherit" and key != "parent":
                         value = self.model.get_value(self.model.get_object(obj.get("parent")), key) if obj.get("parent") else None
@@ -938,6 +996,12 @@ class _Reader: # pylint: disable=too-few-public-methods
         self.model.filters[match.group(1)] = text
 
     def _resolve(self) -> None:
+        if self.index:
+            for obj in self.model.objects.values():
+                for key, value in list(obj.items()):
+                    match = re.fullmatch(r"[A-Za-z_][\w.]*:(\d+)", value) if isinstance(value, str) else None
+                    if match and int(match.group(1)) in self.index and self.model.property_type(obj.oclass, key) == "object":
+                        obj[key] = self.index[int(match.group(1))]
         known = set(self.model.objects)
         for name, obj in self.model.objects.items():
             self.model.check_references(name, obj, known, {})

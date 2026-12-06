@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme, dew
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme, synergee, dew
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -38,6 +38,7 @@ Formats
 | `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
 | `pandapower` | `.json` | `converters.arras.pandapower` | ✔ | — | pandapower network (`pandapower.to_json()`), as `module pypower` objects |
 | `mdb` | `.mdb` | `converters.arras.cyme` | ✔ | — | CYME (CYMDIST) network database, as `module powerflow` objects |
+| `synergee` | `.mdb` | `converters.arras.synergee` | ✔ | — | SynerGEE (Synergi Electric) model database and its equipment warehouse, as `module powerflow` objects |
 | `dew` | `.dew` | `converters.arras.dew` | ✔ | — | EDD DEW/ISM model file with its equipment database (`.xlsx`), as `module powerflow` objects |
 
 Description
@@ -50,6 +51,9 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    `arras.model.ModelError`. `read()` reads a local `.json` file whose
    start names a `pandapowerNet` object as `pandapower`, and other `.json`
    files as `json`; `write()` and `format_of()` take `.json` as `json`.
+   Likewise `read()` reads a local `.mdb` file that has the SynerGEE
+   model tables (`InstSection`, `Node`) as `synergee`, and other `.mdb`
+   files as `mdb` (CYME); `format_of()` takes `.mdb` as `mdb`.
 2. `read()` adds to the model; it does not clear it first. Each format's
    `read()` either adds every object of the file or, when it raises,
    leaves the objects of the model as they were (globals, modules, and
@@ -60,7 +64,7 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
    that was not converted for RAW, EPC, AUX, PY, pandapower, CYME, and
-   DEW files.
+   SynerGEE, and DEW files.
 
 What is not promised
 --------------------
@@ -70,12 +74,15 @@ What is not promised
   the `Model` builder API (arras decision 6.21, arras-energy/arras#136),
   so they need an `arras` that has it. `Model.read()`, `Model.write()`,
   and the `Model` GLM and JSON methods call these converters.
-- PSS/E RAW, PSLF EPC, PowerWorld AUX, pandapower, CYME, and DEW files are
-  read only; PowerWorld binary cases (`.pwb`) and CYME ASCII exports cannot be
-  read.
-- CYME databases need `module powerflow`, which the `arras-powerflow`
-  distribution provides, and the `access-parser` package (a requirement
-  of this distribution).
+- PSS/E RAW, PSLF EPC, PowerWorld AUX, pandapower, CYME, SynerGEE, and
+  DEW files are read only; PowerWorld binary cases (`.pwb`) and CYME ASCII
+  exports cannot be read.
+- CYME and SynerGEE databases need `module powerflow`, which the
+  `arras-powerflow` distribution provides, and the `access-parser`
+  package (a requirement of this distribution). `ca.read()` finds a
+  SynerGEE model's warehouse only when it is named `Warehouse.mdb` and
+  is in the same folder (or the model database holds the equipment);
+  `converters.arras.synergee.read()` also takes it as an argument.
 - DEW models need `module powerflow` and the `openpyxl` package (a
   requirement of this distribution), which reads their equipment
   database. The DEW file and database layouts are not published: the
@@ -106,6 +113,7 @@ flowchart LR
     PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
     PP[".json (pandapower)"] --> pandapower[converters.arras.pandapower] --> P
     MDB[".mdb (CYME)"] --> cyme[converters.arras.cyme] --> M
+    SYN[".mdb (SynerGEE)"] --> synergee[converters.arras.synergee] --> M
     DEW[".dew + .xlsx (DEW)"] --> dew[converters.arras.dew] --> M
 ```
 
@@ -134,7 +142,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme, dew
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, pandapower, cyme, synergee, dew
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -145,13 +153,14 @@ FORMATS = {
     "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
     "pandapower": {"extension": ".json", "module": pandapower, "read": pandapower.read, "write": None},
     "mdb": {"extension": ".mdb", "module": cyme, "read": cyme.read, "write": None},
+    "synergee": {"extension": ".mdb", "module": synergee, "read": synergee.read, "write": None},
     "dew": {"extension": ".dew", "module": dew, "read": dew.read, "write": None},
 }
 """Formats: file extension, module, and the `read` and `write` functions
 (`None` when the format cannot be written); `format_of()` takes the first
 format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "pandapower", "cyme", "dew", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "pandapower", "cyme", "synergee", "dew", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -185,7 +194,7 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     Returns
     -------
     - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, PY,
-      pandapower, CYME, and DEW), else `None`
+      pandapower, CYME, SynerGEE, and DEW), else `None`
 
     Exceptions
     ----------
@@ -194,6 +203,8 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     """
     if format is None and format_of(file) == "json" and _is_pandapower_file(file):
         format = "pandapower"
+    elif format is None and format_of(file) == "mdb" and not arras.urls.is_url(file) and synergee.is_synergee(file):
+        format = "synergee"
     return _spec(file, format)[1]["read"](model, file)
 
 def _is_pandapower_file(file:str) -> bool:
@@ -222,7 +233,7 @@ def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable
     Exceptions
     ----------
     - `arras.model.ModelError`: the format is not supported or cannot be
-      written (`raw`, `epc`, `aux`, `pandapower`, `mdb`)
+      written (`raw`, `epc`, `aux`, `pandapower`, `mdb`, `synergee`, `dew`)
     """
     fmt, spec = _spec(file, format)
     if spec["write"] is None:

@@ -21,6 +21,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
 | pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
+| SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
 | EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
 
     from arras.model import Model
@@ -31,11 +32,16 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 
 RAW, EPC, AUX, PY, and pandapower files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)
-distribution. CYME databases become `module powerflow` objects, which need
-the [`arras-powerflow`](https://github.com/arras-energy/arras-powerflow)
+distribution. CYME and SynerGEE databases become `module powerflow`
+objects, which need the
+[`arras-powerflow`](https://github.com/arras-energy/arras-powerflow)
 distribution; they are read with the pure-Python `access-parser` package
-(a requirement of this distribution), so neither CYME nor `mdbtools` is
-needed. DEW models also become `module powerflow` objects; their
+(a requirement of this distribution), so neither CYME, SynerGEE, nor
+`mdbtools` is needed. `ca.read()` tells a SynerGEE model database from a
+CYME database by its tables, and finds its equipment warehouse when it
+is named `Warehouse.mdb` and is in the same folder
+(`converters.arras.synergee.read(m, MODEL, warehouse=WAREHOUSE)` takes
+any name). DEW models also become `module powerflow` objects; their
 equipment database, exported as a workbook, is read with `openpyxl`. EDD
 does not publish the DEW layouts: the DEW reader follows NREL DiTTo's DEW
 reader and has been tested only on a model written for its tests.
