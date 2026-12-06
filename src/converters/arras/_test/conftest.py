@@ -7,7 +7,10 @@ AUX, PY, and pandapower converters need `module pypower` (the `arras-pypower`
 distribution), and those of the CYME converter `module powerflow` (the
 `arras-powerflow` distribution); they are skipped when it is not installed.
 
-Every test starts with an empty class registry (`arras.oclass.Class.reset()`).
+Every test starts with an empty class registry (`arras.oclass.Class.reset()`)
+and no loaded modules (`arras.module.Module.reset()`): a module stays in
+the module registry after its model is gone, and a power flow run would
+otherwise call the solvers of the modules that earlier tests loaded.
 """
 
 import os
@@ -15,6 +18,7 @@ import os
 import pytest
 
 from arras.oclass import Class
+from arras.module import Module
 from arras.model import Model, module_entry_point
 
 DATA = os.path.join(os.path.dirname(__file__), "data")
@@ -25,9 +29,10 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..",
 
 @pytest.fixture(autouse=True)
 def no_module_installs(monkeypatch):
-    """Turn off module installs and clear the class registry"""
+    """Turn off module installs and clear the class and module registries"""
     monkeypatch.setattr(Model, "module_installer", None)
     Class.reset()
+    Module.reset()
 
 @pytest.fixture
 def pypower():

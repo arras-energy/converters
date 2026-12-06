@@ -5,7 +5,7 @@ Run from the repository root:
     pip install -e ".[test]"
     pip install --no-deps "arras @ git+https://github.com/arras-energy/arras" \
         "arras-pypower @ git+https://github.com/arras-energy/arras-pypower" \
-        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, and pandapower tests; arras-powerflow: CYME tests
+        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, and pandapower tests; arras-powerflow: CYME and SynerGEE tests
     pip install flask numpy scipy pandas "pypower8 @ git+https://github.com/eudoxys/pypower8"   # their other requirements
     pytest src/converters/arras/_test
 
@@ -20,7 +20,9 @@ module installs (`arras.model.Model.module_installer` is `None`) and resets
 the class registry before each test. Tests marked with the `pypower` fixture
 are skipped when no installed package provides `module pypower`, and
 those marked with the `powerflow` fixture when none provides
-`module powerflow`.
+`module powerflow`. Each test also starts with no loaded modules
+(`arras.module.Module.reset()`), since a power flow run calls the solvers
+of every module in the module registry.
 
 | File | Checks |
 | ---- | ------ |
@@ -33,6 +35,7 @@ those marked with the `powerflow` fixture when none provides
 | `test_powerworld.py` | `converters.arras.powerworld`: IEEE 14-bus (legacy headers) read to the same tables as `case14.py`, a concise-header case (split sections, wrapped records, `same`, transformer-base impedances and taps, breakers, remote regulation, SUBDATA and SCRIPT skipped), round trip through GLM, errors |
 | `test_pandapower.py` | `converters.arras.pandapower`: pandapower IEEE 14-bus network against `case14.py`, power flow of four networks (three of pandapower 3, one of pandapower 2) against the pandapower results in the files (with `pypower8`), every converted element type and its notes, round trip through GLM, `.json` format detection, errors |
 | `test_cyme.py` | `converters.arras.cyme` and `_cyme`: the IEEE 13- and 123-node feeders in CYME (`autotest/IEEE-13-cyme.mdb`, `autotest/IEEE-123-cyme.mdb`): object counts and notes, conductor positions, spacings, conductors, matrix lines, regulators, transformers, switches, capacitors, wye and delta ZIP loads, the distributed load, the nominal voltage given or taken from a regulator; with `arras-powerflow`, `read()` and power flows: the IEEE 13-node voltages against the published results (within 0.0003 pu and 0.06 degrees), the IEEE 123-node regulator voltage and voltage range; errors |
+| `test_synergee.py` | `converters.arras.synergee` and `_synergee`: a small feeder built as tables (source voltage, devices in series and the turning of links toward the source, zero-length sections, open ends and unsupplied phases, overhead lines from conductors and pole positions, cables from sequence impedances, a missing conductor, a delta-wye transformer, manual and automatic regulators, a capacitor, spot, distributed, delta, and large customer loads, metric units, errors); the sample feeder (`data/synergee/m4.mdb` and its warehouse): notes, object counts, the autotransformer, regulators, loads, the warehouse search; with `arras-powerflow`, `ca.read()` and `Model(file)` of the sample, a power flow of the small feeder (regulator ratio) and of the sample (voltage range, feeder head power) |
 | `test_formats.py` | `converters.arras.read()`, `write()`, `format_of()`, and the docstring examples of every module |
 
 The test data is described in `data/README.md`; the CYME tests read the
