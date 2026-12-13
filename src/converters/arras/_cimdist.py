@@ -9,8 +9,8 @@ network (IEC 61968/61970 CIM100 as CIMHub and GridAPPS-D write it, read by
 
   - nodes are the connectivity nodes, named by their names;
   - `EnergySource`: a swing node at `voltageMagnitude` (V, line to line)
-    and `voltageAngle` (rad), with the nominal voltage `nominalVoltage`;
-    its source impedance is not converted;
+    and `voltageAngle` (rad), with the nominal voltage `nominalVoltage`,
+    behind its source impedance (`r`, `x`, `r0`, `x0`) when it has one;
   - `ACLineSegment`: the phases of its `ACLineSegmentPhase`s (by
     `sequenceNumber`, else A, B, C), its `length` (m), and the matrix of a
     `PerLengthPhaseImpedance` (`PhaseImpedanceData` `r`, `x`, `b` per m,
@@ -108,10 +108,10 @@ class _Dist: # pylint: disable=too-many-instance-attributes
             vset = num(src, "voltageMagnitude", nominal)
             if math.isnan(vset):
                 raise CimError(f"energy source '{self.name(src)}' has no voltage")
+            z1 = complex(num(src, "r", 0.0), num(src, "x", 0.0))
+            z0 = complex(num(src, "r0", z1.real), num(src, "x0", z1.imag))
             self.feeder.source(nodes[0], vset, math.degrees(num(src, "voltageAngle", 0.0)),
-                nominal if not math.isnan(nominal) else vset)
-            if num(src, "r", 0.0) or num(src, "x", 0.0):
-                self.feeder.note("energy source impedance(s) not converted")
+                nominal if not math.isnan(nominal) else vset, z1, z0)
 
     def lines(self): # pylint: disable=too-many-locals,too-many-branches
         """Lines"""

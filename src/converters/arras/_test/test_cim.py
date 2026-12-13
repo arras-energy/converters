@@ -156,13 +156,12 @@ def test_feeder_objects():
         store = load_rdf([fh.read()])
     assert not is_cgmes(store)
     objects, notes = cimdist_to_feeder(store).build()
-    assert notes == ["1 energy source impedance(s) not converted",
-        "1 regulators keep the tap positions of the model (Control MANUAL)",
+    assert notes == ["1 regulators keep the tap positions of the model (Control MANUAL)",
         "1 transformer tank(s) with three windings (center-tapped) not converted",
         "2 photovoltaic and battery connection(s) converted as negative constant power loads",
         "3 load(s) and generator(s) on split-phase (s1, s2) secondaries not converted"]
     by = {x["name"]: x for x in objects}
-    assert by["node_sourcebus"]["bustype"] == "SWING"
+    assert by["node_sourcebus_source"]["bustype"] == "SWING" and "bustype" not in by["node_sourcebus"]
     assert by["node_650"]["nominal_voltage"] == f"{4160 / math.sqrt(3):.10g} V"
     assert by["node_634"]["nominal_voltage"] == f"{480 / math.sqrt(3):.10g} V"
     reg = by[by["regulator_Reg"]["configuration"]]
@@ -192,8 +191,8 @@ def _voltage(model, node, phase):
     return float(magnitude) / nominal, float(angle)
 
 def test_distribution_power_flow(powerflow): # pylint: disable=unused-argument,redefined-outer-name
-    """The converted feeder solves within 3e-4 pu and 0.02 degrees of
-    OpenDSS (the source impedance of OpenDSS's Vsource is not converted)"""
+    """The converted feeder solves within 1.5e-4 pu and 0.01 degrees of
+    OpenDSS (the regulators' own impedance, 0.01 %, is not converted)"""
     runner = pytest.importorskip("arras.runner")
     model = Model()
     model.read_glm('clock { starttime "2020-01-01 00:00:00 UTC"; stoptime "2020-01-01 00:00:00 UTC"; }')
@@ -204,8 +203,8 @@ def test_distribution_power_flow(powerflow): # pylint: disable=unused-argument,r
     for node, phases in OPENDSS.items():
         for phase, (magnitude, angle) in phases.items():
             got = _voltage(model, node, phase)
-            assert abs(got[0] - magnitude) < 3e-4, (node, phase, got)
-            assert abs((got[1] - angle + 180) % 360 - 180) < 0.02, (node, phase, got)
+            assert abs(got[0] - magnitude) < 1.5e-4, (node, phase, got)
+            assert abs((got[1] - angle + 180) % 360 - 180) < 0.01, (node, phase, got)
 
 def test_feeder_errors():
     feeder = Feeder()

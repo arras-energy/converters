@@ -28,6 +28,10 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
 | SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
 | EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
+| OpenDSS script | `.dss` | `converters.arras.opendss` | ✔ | |
+| DIgSILENT PowerFactory DGS export | `.dgs` | `converters.arras.powerfactory` | ✔ | |
+| ETAP load flow report (Excel, CSV, or text export) | `.xlsx` | `converters.arras.etap` | ✔ | |
+| OpenSTEF load forecast (as a load player) | `.csv` | `converters.arras.openstef` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
