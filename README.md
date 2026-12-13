@@ -19,6 +19,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | GE PSLF EPC | `.epc` | `converters.arras.pslf` | ✔ | |
 | PowerWorld auxiliary file | `.aux` | `converters.arras.powerworld` | ✔ | |
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
+| MATPOWER case (versions 1 and 2) | `.m` | `converters.arras.matpower` | ✔ | ✔ |
 | pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
 | SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
@@ -30,7 +31,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
     ca.read(m, "case14.py")        # the extension gives the format
     ca.write(m, "case14.glm")
 
-RAW, EPC, AUX, PY, and pandapower files become `module pypower` objects, which need the
+RAW, EPC, AUX, PY, MATPOWER, and pandapower files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)
 distribution. CYME and SynerGEE databases become `module powerflow`
 objects, which need the

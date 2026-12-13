@@ -19,6 +19,7 @@ def test_format_of():
     assert ca.format_of("CASE.EPC") == "epc"
     assert ca.format_of("case.aux") == "aux"
     assert ca.format_of("case14.py") == "py"
+    assert ca.format_of("case14.m") == "matpower"
     assert ca.format_of("feeder.mdb") == "mdb"
     assert ca.format_of("feeder.dew") == "dew"
     assert ca.format_of("https://example.com/path/model.glm?raw=true") == "glm"
@@ -50,9 +51,9 @@ def test_errors(tmp_path):
     with pytest.raises(ModelError, match="format 'xyz' is not supported"):
         ca.read(Model(), "a.glm", format="xyz")
 
-@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.cyme, ca.synergee, ca.dew])
+@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.cyme, ca.synergee, ca.dew])
 def test_docstring_examples(module, monkeypatch, request):
-    if module in (ca.ppcase, ca.psse, ca.pslf, ca.powerworld, ca.pandapower):
+    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower):
         request.getfixturevalue("pypower")
     if module in (ca.cyme, ca.synergee, ca.dew):
         request.getfixturevalue("powerflow")
