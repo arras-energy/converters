@@ -28,6 +28,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
 | SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
 | EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
+| OpenDSS script | `.dss` | `converters.arras.opendss` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
