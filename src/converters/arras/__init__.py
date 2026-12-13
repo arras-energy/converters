@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, cyme, synergee, dew
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, dgs, etap, openstef
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -38,9 +38,17 @@ Formats
 | `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
 | `matpower` | `.m` | `converters.arras.matpower` | ✔ | ✔ | MATPOWER case file (versions 1 and 2), as `module pypower` objects |
 | `pandapower` | `.json` | `converters.arras.pandapower` | ✔ | — | pandapower network (`pandapower.to_json()`), as `module pypower` objects |
+| `pgm` | `.json` | `converters.arras.pgm` | ✔ | — | power-grid-model input data (JSON), as `module pypower` objects |
 | `xiidm` | `.xiidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (XML), as `module pypower` objects |
 | `iidm` | `.iidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (XML) |
 | `jiidm` | `.jiidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (JSON) |
+| `dynawo` | `.jobs` | `converters.arras.dynawo` | ✔ | — | Dynawo job: its IIDM network, as `module pypower` objects (dynamic models are listed in the notes) |
+| `cim` | `.xml` | `converters.arras.cim` | ✔ | — | CIM network: CGMES profiles (with the other profile files of the model beside it), as `module pypower` objects, or a distribution CIM file (CIMHub, GridAPPS-D), as `module powerflow` objects |
+| `cgmes` | `.zip` | `converters.arras.cim` | ✔ | — | CIM network: an archive of CGMES profiles (or distribution CIM files) |
+| `dss` | `.dss` | `converters.arras.opendss` | ✔ | — | OpenDSS script (with the files it redirects to), as `module powerflow` objects |
+| `dgs` | `.dgs` | `converters.arras.powerfactory` | ✔ | — | DIgSILENT PowerFactory DGS export, as `module pypower` objects |
+| `etap` | `.xlsx` | `converters.arras.etap` | ✔ | — | ETAP load flow report (Excel, CSV, or text export), as `module pypower` objects |
+| `openstef` | `.csv` | `converters.arras.openstef` | ✔ | — | OpenSTEF load forecast (CSV or JSON), as a `module tape` player of a load of the model |
 | `mdb` | `.mdb` | `converters.arras.cyme` | ✔ | — | CYME (CYMDIST) network database, as `module powerflow` objects |
 | `synergee` | `.mdb` | `converters.arras.synergee` | ✔ | — | SynerGEE (Synergi Electric) model database and its equipment warehouse, as `module powerflow` objects |
 | `dew` | `.dew` | `converters.arras.dew` | ✔ | — | EDD DEW/ISM model file with its equipment database (`.xlsx`), as `module powerflow` objects |
@@ -54,7 +62,8 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    file name (or URL) ends with; any other extension raises
    `arras.model.ModelError`. `read()` reads a local `.json` file whose
    start names a `pandapowerNet` object as `pandapower`, and other `.json`
-   files as `json`; `write()` and `format_of()` take `.json` as `json`.
+   files as `json`, unless they are power-grid-model input data
+   (`pgm`); `write()` and `format_of()` take `.json` as `json`.
    Likewise `read()` reads a local `.mdb` file that has the SynerGEE
    model tables (`InstSection`, `Node`) as `synergee`, and other `.mdb`
    files as `mdb` (CYME); `format_of()` takes `.mdb` as `mdb`.
@@ -68,7 +77,8 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
    that was not converted for RAW, EPC, AUX, PY, MATPOWER, pandapower,
-   IIDM, CYME, SynerGEE, and DEW files.
+   power-grid-model, IIDM, Dynawo, CIM, CYME, SynerGEE, DEW, OpenDSS,
+   PowerFactory, ETAP, and OpenSTEF files.
 
 What is not promised
 --------------------
@@ -92,12 +102,33 @@ What is not promised
   database. The DEW file and database layouts are not published: the
   reader follows NREL DiTTo's DEW reader and was not tested on a model
   written by DEW (`converters.arras.dew`).
+- OpenDSS scripts are parsed, not run: control elements do not act, and
+  OpenDSS's switch of loads to constant impedance below `Vminpu` is not
+  converted (`converters.arras.opendss`).
+- PowerFactory DGS files are converted as PowSyBl converts them to IIDM,
+  with the T model of transformers: HVDC, SVCs, motors, towers, and
+  characteristics are not converted (`converters.arras.powerfactory`).
+- ETAP networks are read from the input data pages of a load flow report
+  exported to Excel or text (not from DataX spreadsheets or project
+  databases); constant current loads become constant power loads
+  (`converters.arras.etap`).
+- OpenSTEF forecasts are added to an existing model: `read()` writes a
+  player file beside the forecast and adds a `module tape` player whose
+  parent is the load the forecast names (or `parent` of
+  `converters.arras.openstef.read()`).
 - MATPOWER case files are parsed, not run: only literal assignments are
   read (`converters.arras.matpower`).
 - IIDM networks are read from XML or JSON (not binary IIDM) without
-  PowSyBl; element ids are not kept (`converters.arras.powsybl`).
-- RAW, EPC, AUX, PY, MATPOWER, pandapower, and IIDM files need `module pypower`, which the `arras-pypower`
-  distribution provides; `Model.load_module()` installs it when no
+  PowSyBl; element ids are not kept (`converters.arras.powsybl`). A
+  Dynawo job gives only its network: dynamic models and their parameters
+  are not converted (`converters.arras.dynawo`).
+- CGMES networks become `module pypower` objects through IIDM's grid
+  model; distribution CIM networks become `module powerflow` objects
+  (`converters.arras.cim`).
+- power-grid-model data are converted as their symmetric (positive
+  sequence) equivalent (`converters.arras.pgm`).
+- RAW, EPC, AUX, PY, MATPOWER, pandapower, power-grid-model, IIDM, Dynawo, CGMES, PowerFactory, and ETAP files need `module pypower`, which the `arras-pypower`
+  distribution provides, and OpenSTEF forecasts `module tape` (`arras-tape`); `Model.load_module()` installs it when no
   installed package provides it and `Model.module_installer` is set.
 
 Installation
@@ -121,10 +152,18 @@ flowchart LR
     PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
     MAT[".m"] <--> matpower[converters.arras.matpower] <--> P
     PP[".json (pandapower)"] --> pandapower[converters.arras.pandapower] --> P
+    PGM[".json (power-grid-model)"] --> pgm[converters.arras.pgm] --> P
     IIDM[".xiidm .iidm .jiidm"] --> powsybl[converters.arras.powsybl] --> P
+    JOBS[".jobs + .iidm (Dynawo)"] --> dynawo[converters.arras.dynawo] --> P
+    CGMES[".xml .zip (CGMES)"] --> cim[converters.arras.cim] --> P
+    CIMD[".xml (distribution CIM)"] --> cim --> M
     MDB[".mdb (CYME)"] --> cyme[converters.arras.cyme] --> M
     SYN[".mdb (SynerGEE)"] --> synergee[converters.arras.synergee] --> M
     DEW[".dew + .xlsx (DEW)"] --> dew[converters.arras.dew] --> M
+    DSS[".dss (OpenDSS)"] --> opendss[converters.arras.opendss] --> M
+    DGS[".dgs (PowerFactory)"] --> powerfactory[converters.arras.powerfactory] --> P
+    ETAP[".xlsx .csv .txt (ETAP report)"] --> etap[converters.arras.etap] --> P
+    OSTEF[".csv .json (OpenSTEF forecast)"] --> openstef[converters.arras.openstef] --> T[tape player] --> M
 ```
 
 Examples
@@ -152,7 +191,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, cyme, synergee, dew
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, powerfactory, etap, openstef
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -163,18 +202,26 @@ FORMATS = {
     "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
     "matpower": {"extension": ".m", "module": matpower, "read": matpower.read, "write": matpower.write},
     "pandapower": {"extension": ".json", "module": pandapower, "read": pandapower.read, "write": None},
+    "pgm": {"extension": ".json", "module": pgm, "read": pgm.read, "write": None},
     "xiidm": {"extension": ".xiidm", "module": powsybl, "read": powsybl.read, "write": None},
     "iidm": {"extension": ".iidm", "module": powsybl, "read": powsybl.read, "write": None},
     "jiidm": {"extension": ".jiidm", "module": powsybl, "read": powsybl.read, "write": None},
+    "dynawo": {"extension": ".jobs", "module": dynawo, "read": dynawo.read, "write": None},
+    "cim": {"extension": ".xml", "module": cim, "read": cim.read, "write": None},
+    "cgmes": {"extension": ".zip", "module": cim, "read": cim.read, "write": None},
     "mdb": {"extension": ".mdb", "module": cyme, "read": cyme.read, "write": None},
     "synergee": {"extension": ".mdb", "module": synergee, "read": synergee.read, "write": None},
     "dew": {"extension": ".dew", "module": dew, "read": dew.read, "write": None},
+    "dss": {"extension": ".dss", "module": opendss, "read": opendss.read, "write": None},
+    "dgs": {"extension": ".dgs", "module": powerfactory, "read": powerfactory.read, "write": None},
+    "etap": {"extension": ".xlsx", "module": etap, "read": etap.read, "write": None},
+    "openstef": {"extension": ".csv", "module": openstef, "read": openstef.read, "write": None},
 }
 """Formats: file extension, module, and the `read` and `write` functions
 (`None` when the format cannot be written); `format_of()` takes the first
 format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "powsybl", "cyme", "synergee", "dew", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "pgm", "powsybl", "dynawo", "cim", "cyme", "synergee", "dew", "opendss", "powerfactory", "etap", "openstef", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -208,7 +255,8 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     Returns
     -------
     - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, PY,
-      MATPOWER, pandapower, IIDM, CYME, SynerGEE, and DEW), else `None`
+      MATPOWER, pandapower, power-grid-model, IIDM, Dynawo, CIM, CYME, SynerGEE, DEW,
+      OpenDSS, PowerFactory, ETAP, and OpenSTEF), else `None`
 
     Exceptions
     ----------
@@ -217,9 +265,21 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     """
     if format is None and format_of(file) == "json" and _is_pandapower_file(file):
         format = "pandapower"
+    elif format is None and format_of(file) == "json" and _is_pgm_file(file):
+        format = "pgm"
     elif format is None and format_of(file) == "mdb" and not arras.urls.is_url(file) and synergee.is_synergee(file):
         format = "synergee"
     return _spec(file, format)[1]["read"](model, file)
+
+def _is_pgm_file(file:str) -> bool:
+    """Check whether a local JSON file holds power-grid-model input data"""
+    if arras.urls.is_url(file):
+        return False
+    try:
+        with open(file, "r", encoding="utf-8") as fh:
+            return pgm.is_pgm(fh.read(4096))
+    except (OSError, UnicodeDecodeError):
+        return False
 
 def _is_pandapower_file(file:str) -> bool:
     """Check whether a local JSON file holds a pandapower network"""
@@ -247,8 +307,8 @@ def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable
     Exceptions
     ----------
     - `arras.model.ModelError`: the format is not supported or cannot be
-      written (`raw`, `epc`, `aux`, `pandapower`, `xiidm`, `iidm`, `jiidm`,
-      `mdb`, `synergee`, `dew`)
+      written (`raw`, `epc`, `aux`, `pandapower`, `pgm`, `xiidm`, `iidm`, `jiidm`,
+      `dynawo`, `cim`, `cgmes`, `mdb`, `synergee`, `dew`, `dss`, `dgs`, `etap`, `openstef`)
     """
     fmt, spec = _spec(file, format)
     if spec["write"] is None:

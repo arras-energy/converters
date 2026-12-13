@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:sim1_N_STEADY_STATE_HYPOTHESIS_2013-01-15T17:45:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2013-01-15T17:45:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>SSH Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.DependentOn rdf:resource="urn:uuid:sim1_N_EQUIPMENT_2013-01-15T17:45:00Z_1_1D__FM"/>
+        <md:Model.profile>http://entsoe.eu/CIM/SteadyStateHypothesis/1/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:EnergyConsumer rdf:about="#_LOAD">
+        <cim:EnergyConsumer.p>600</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>200</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:RatioTapChanger rdf:about="#_NHV2_NLOAD_PT_RTC_1">
+        <cim:TapChanger.controlEnabled>true</cim:TapChanger.controlEnabled>
+        <cim:TapChanger.step>1</cim:TapChanger.step>
+    </cim:RatioTapChanger>
+    <cim:EquivalentInjection rdf:about="#_NHV1_XNODE1_ACLS_EI">
+        <cim:EquivalentInjection.p>0</cim:EquivalentInjection.p>
+        <cim:EquivalentInjection.q>0</cim:EquivalentInjection.q>
+        <cim:EquivalentInjection.regulationStatus>false</cim:EquivalentInjection.regulationStatus>
+        <cim:EquivalentInjection.regulationTarget>0</cim:EquivalentInjection.regulationTarget>
+    </cim:EquivalentInjection>
+    <cim:EquivalentInjection rdf:about="#_XNODE1_NHV2_ACLS_EI">
+        <cim:EquivalentInjection.p>0</cim:EquivalentInjection.p>
+        <cim:EquivalentInjection.q>0</cim:EquivalentInjection.q>
+        <cim:EquivalentInjection.regulationStatus>false</cim:EquivalentInjection.regulationStatus>
+        <cim:EquivalentInjection.regulationTarget>0</cim:EquivalentInjection.regulationTarget>
+    </cim:EquivalentInjection>
+    <cim:EquivalentInjection rdf:about="#_NHV1_XNODE2_ACLS_EI">
+        <cim:EquivalentInjection.p>0</cim:EquivalentInjection.p>
+        <cim:EquivalentInjection.q>0</cim:EquivalentInjection.q>
+        <cim:EquivalentInjection.regulationStatus>false</cim:EquivalentInjection.regulationStatus>
+        <cim:EquivalentInjection.regulationTarget>0</cim:EquivalentInjection.regulationTarget>
+    </cim:EquivalentInjection>
+    <cim:EquivalentInjection rdf:about="#_XNODE2_NHV2_ACLS_EI">
+        <cim:EquivalentInjection.p>0</cim:EquivalentInjection.p>
+        <cim:EquivalentInjection.q>0</cim:EquivalentInjection.q>
+        <cim:EquivalentInjection.regulationStatus>false</cim:EquivalentInjection.regulationStatus>
+        <cim:EquivalentInjection.regulationTarget>0</cim:EquivalentInjection.regulationTarget>
+    </cim:EquivalentInjection>
+    <cim:SynchronousMachine rdf:about="#_GEN">
+        <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+        <cim:RotatingMachine.p>-607</cim:RotatingMachine.p>
+        <cim:RotatingMachine.q>-301</cim:RotatingMachine.q>
+        <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+        <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineOperatingMode.generator"/>
+    </cim:SynchronousMachine>
+    <cim:TapChangerControl rdf:about="#_NHV2_NLOAD_RTC_1_RC">
+        <cim:RegulatingControl.discrete>true</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>158</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:TapChangerControl>
+    <cim:RegulatingControl rdf:about="#_GEN_RC">
+        <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>24.5</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:RegulatingControl>
+    <cim:Terminal rdf:about="#_LOAD_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NGEN_NHV1_PT_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NGEN_NHV1_PT_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE1_NHV2_ACLS_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE1_NHV2_ACLS_BT">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV2_NLOAD_PT_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV2_NLOAD_PT_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE2_ACLS_EI_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE1_ACLS_EI_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE1_NHV2_ACLS_EI_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GEN_SM_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE2_ACLS_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE2_ACLS_BT">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE1_ACLS_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE1_ACLS_BT">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE2_NHV2_ACLS_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE2_NHV2_ACLS_BT">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE2_NHV2_ACLS_EI_T">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+</rdf:RDF>

@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "type": "input",
+  "is_batch": false,
+  "attributes": {},
+  "data": {
+    "node": [
+      {"id": 1, "u_rated": 110000},
+      {"id": 2, "u_rated": 110000},
+      {"id": 3, "u_rated": 10500},
+      {"id": 4, "u_rated": 10500},
+      {"id": 5, "u_rated": 10500},
+      {"id": 6, "u_rated": 400},
+      {"id": 7, "u_rated": 20000},
+      {"id": 8, "u_rated": 10500}
+    ],
+    "source": [
+      {"id": 10, "node": 1, "status": 1, "u_ref": 1.02, "u_ref_angle": 0.10000000000000001, "sk": 3000000000, "rx_ratio": 0.10000000000000001}
+    ],
+    "line": [
+      {"id": 11, "from_node": 1, "to_node": 2, "from_status": 1, "to_status": 1, "r1": 2, "x1": 8, "c1": 1.9999999999999999e-07, "tan1": 0, "i_n": 500},
+      {"id": 12, "from_node": 3, "to_node": 4, "from_status": 1, "to_status": 1, "r1": 0.29999999999999999, "x1": 0.25, "c1": 9.9999999999999995e-07, "tan1": 0.002, "i_n": 300},
+      {"id": 13, "from_node": 4, "to_node": 5, "from_status": 1, "to_status": 1, "r1": 0.20000000000000001, "x1": 0.20000000000000001, "c1": 0, "tan1": 0, "i_n": 300}
+    ],
+    "transformer": [
+      {"id": 14, "from_node": 2, "to_node": 3, "from_status": 1, "to_status": 1, "u1": 110000, "u2": 10750, "sn": 40000000, "uk": 0.12, "pk": 150000, "i0": 0.0040000000000000001, "p0": 30000, "winding_from": 1, "winding_to": 2, "clock": 5, "tap_side": 0, "tap_pos": 2, "tap_min": -10, "tap_max": 10, "tap_nom": 0, "tap_size": 1375},
+      {"id": 15, "from_node": 5, "to_node": 6, "from_status": 1, "to_status": 1, "u1": 10500, "u2": 420, "sn": 1000000, "uk": 0.059999999999999998, "pk": 10000, "i0": 0.01, "p0": 2000, "winding_from": 2, "winding_to": 1, "clock": 11, "tap_side": 1, "tap_pos": -1, "tap_min": -2, "tap_max": 2, "tap_nom": 0, "tap_size": 10}
+    ],
+    "sym_load": [
+      {"id": 16, "node": 4, "status": 1, "type": 0, "p_specified": 3000000, "q_specified": 1000000},
+      {"id": 17, "node": 6, "status": 1, "type": 1, "p_specified": 500000, "q_specified": 200000},
+      {"id": 18, "node": 5, "status": 1, "type": 0, "p_specified": 1000000, "q_specified": -300000}
+    ],
+    "sym_gen": [
+      {"id": 19, "node": 5, "status": 1, "type": 0, "p_specified": 800000, "q_specified": 100000}
+    ],
+    "shunt": [
+      {"id": 20, "node": 3, "status": 1, "g1": 0.0001, "b1": 0.0050000000000000001, "g0": 0, "b0": 0}
+    ],
+    "link": [
+      {"id": 21, "from_node": 5, "to_node": 8, "from_status": 1, "to_status": 1}
+    ],
+    "three_winding_transformer": [
+      {"id": 22, "node_1": 2, "node_2": 7, "node_3": 8, "status_1": 1, "status_2": 1, "status_3": 1, "u1": 110000, "u2": 20500, "u3": 10600, "sn_1": 30000000, "sn_2": 20000000, "sn_3": 15000000, "uk_12": 0.10000000000000001, "uk_13": 0.14999999999999999, "uk_23": 0.080000000000000002, "pk_12": 100000, "pk_13": 80000, "pk_23": 60000, "i0": 0.0050000000000000001, "p0": 20000, "winding_1": 1, "winding_2": 2, "winding_3": 2, "clock_12": 5, "clock_13": 5, "tap_side": 0, "tap_pos": 1, "tap_min": -5, "tap_max": 5, "tap_nom": 0, "tap_size": 1100}
+    ],
+    "asym_load": [
+      {"id": 23, "node": 7, "status": 1, "type": 0, "p_specified": [1000000, 1000000, 1000000], "q_specified": [200000, 200000, 200000]}
+    ]
+  }
+}

@@ -227,6 +227,7 @@ class _Converter: # pylint: disable=too-many-instance-attributes
         self._collect(network)
         self.terminal:dict[tuple,int] = {}     # (vl id, bus id or node) -> bus number
         self.buses:list[list] = []             # PYPOWER bus rows
+        self.bus_names:list[str] = []          # IIDM bus id (or voltage level and node) of each bus
         self.gens:list[list] = []
         self.gen_ids:list[str] = []
         self.branches:list[list] = []
@@ -259,13 +260,14 @@ class _Converter: # pylint: disable=too-many-instance-attributes
     #
     # buses
     #
-    def _new_bus(self, vl:dict, v:float=math.nan, angle:float=math.nan) -> int:
+    def _new_bus(self, vl:dict, v:float=math.nan, angle:float=math.nan, name:str="") -> int:
         vn = _num(vl, "nominalV")
         if not _ok(vn) or vn <= 0:
             raise IidmError(f"voltage level '{vl.get('id')}' has no nominal voltage")
         vmax = _num(vl, "highVoltageLimit") / vn
         vmin = _num(vl, "lowVoltageLimit") / vn
         number = len(self.buses) + 1
+        self.bus_names.append(name or vl.get("id", ""))
         self.buses.append([number, 1, 0.0, 0.0, 0.0, 0.0, 1,
             v / vn if _ok(v) and v > 0 else 1.0, angle if _ok(angle) else 0.0, vn, 1,
             vmax if _ok(vmax) else VMAX, vmin if _ok(vmin) else VMIN])
@@ -283,7 +285,7 @@ class _Converter: # pylint: disable=too-many-instance-attributes
         for bus in buses:
             root = union.find(bus["id"])
             if root not in numbers:
-                numbers[root] = self._new_bus(vl, _num(bus, "v"), _num(bus, "angle"))
+                numbers[root] = self._new_bus(vl, _num(bus, "v"), _num(bus, "angle"), bus["id"])
             self.terminal[(vl["id"], bus["id"])] = numbers[root]
 
     def _node_breaker(self, vl:dict, topo:dict): # pylint: disable=too-many-locals
@@ -317,7 +319,7 @@ class _Converter: # pylint: disable=too-many-instance-attributes
             root = union.find(node)
             if root in roots:
                 if root not in numbers:
-                    numbers[root] = self._new_bus(vl, *voltage.get(root, (math.nan, math.nan)))
+                    numbers[root] = self._new_bus(vl, *voltage.get(root, (math.nan, math.nan)), f"{vl['id']}_{root}")
                 self.terminal[(vl["id"], node)] = numbers[root]
 
     def _branches_at(self, vl_id:str) -> list[dict]:
@@ -379,7 +381,7 @@ class _Converter: # pylint: disable=too-many-instance-attributes
         for key, count in self.counts.items():
             self.notes.append(f"{count} {key}" if count > 1 or not key[0].isdigit() else key)
         data = {"version": "2", "baseMVA": BASE_MVA, "bus": self.buses, "gen": self.gens,
-            "branch": self.branches}
+            "branch": self.branches, "bus_name": self.bus_names}
         if self.dclines:
             data["dcline"] = self.dclines
         if not self.buses:
@@ -458,8 +460,9 @@ class _Converter: # pylint: disable=too-many-instance-attributes
             self.regulating.add(number)
             if self.buses[number-1][1] == 1:
                 self.buses[number-1][1] = 2
-        # Java's Double.MAX_VALUE is PowSyBl's "no limit"
-        qmin, qmax = (math.copysign(math.inf, x) if abs(x) >= 1e300 else x for x in limits)
+        # Java's Double.MAX_VALUE (or Float.MAX_VALUE in CGMES files) is
+        # PowSyBl's "no limit"
+        qmin, qmax = (math.copysign(math.inf, x) if abs(x) >= 1e30 else x for x in limits)
         self.gens.append([number, pg if _ok(pg) else 0.0, qg if _ok(qg) else 0.0, qmax, qmin,
             vg, mbase if _ok(mbase) and mbase > 0 else BASE_MVA, 1,
             pmax if _ok(pmax) else 9999.0, pmin if _ok(pmin) else -9999.0] + [0.0] * 11)
@@ -549,7 +552,7 @@ class _Converter: # pylint: disable=too-many-instance-attributes
         if is_paired and key in boundary:
             end = boundary[key]
         else:
-            end = self._new_bus(vl)
+            end = self._new_bus(vl, name=key)
             boundary[key] = end
         if not is_paired:
             self._add_load(end, _num(line, "p0", 0.0), _num(line, "q0", 0.0))
@@ -679,7 +682,10 @@ class _Converter: # pylint: disable=too-many-instance-attributes
             self.note("disconnected branch(es) not added")
             return
         rated0 = _or(_num(tr, "ratedU0"), _num(tr, "ratedU1"))
-        star = self._new_bus({"id": tr["id"], "nominalV": rated0})
+        # the star bus starts at the angle of the first connected winding's
+        # bus, which matters for networks of large angles
+        start = next((self.buses[b - 1][8] for b in ends if b is not None), 0.0)
+        star = self._new_bus({"id": tr["id"], "nominalV": rated0}, angle=start)
         for n, bus in enumerate(ends, 1):
             leg = tr.get(f"leg{n}", tr)
             suffix = "" if f"leg{n}" in tr else str(n)

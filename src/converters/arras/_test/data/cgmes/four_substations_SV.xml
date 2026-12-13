@@ -1,0 +1,1040 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:fourSubstations_N_STATE_VARIABLES_2017-06-25T16:43:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2017-06-25T16:43:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>SV Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.DependentOn rdf:resource="urn:uuid:fourSubstations_N_STEADY_STATE_HYPOTHESIS_2017-06-25T16:43:00Z_1_1D__FM"/>
+        <md:Model.DependentOn rdf:resource="urn:uuid:fourSubstations_N_TOPOLOGY_2017-06-25T16:43:00Z_1_1D__FM"/>
+        <md:Model.profile>http://entsoe.eu/CIM/StateVariables/4/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:TopologicalIsland rdf:ID="_0_TI">
+        <cim:IdentifiedObject.name>0_TI</cim:IdentifiedObject.name>
+        <cim:TopologicalIsland.AngleRefTopologicalNode rdf:resource="#_S3VL1_0"/>
+        <cim:IdentifiedObject.description>converged</cim:IdentifiedObject.description>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S2VL1_0"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S2VL1_2"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S2VL1_4"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S2VL1_6"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S3VL1_0"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S3VL1_2"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S3VL1_4"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S3VL1_6"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S3VL1_8"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S3VL1_10"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S4VL1_0"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S4VL1_2"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S4VL1_4"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S4VL1_6"/>
+    </cim:TopologicalIsland>
+    <cim:TopologicalIsland rdf:ID="_1_TI">
+        <cim:IdentifiedObject.name>1_TI</cim:IdentifiedObject.name>
+        <cim:TopologicalIsland.AngleRefTopologicalNode rdf:resource="#_S1VL2_0"/>
+        <cim:IdentifiedObject.description>converged</cim:IdentifiedObject.description>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL1_0"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL1_2"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL1_4"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_0"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_1"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_3"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_5"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_7"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_9"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_11"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_13"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_15"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_17"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_19"/>
+        <cim:TopologicalIsland.TopologicalNodes rdf:resource="#_S1VL2_21"/>
+    </cim:TopologicalIsland>
+    <cim:SvVoltage rdf:ID="_ade24aa6-f6c7-4b8f-83df-a38eb405c8b2">
+        <cim:SvVoltage.angle>0.74082108214301</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>408.84577461821453</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S2VL1_6"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_699c4896-c8ae-46de-a8b1-d0d2b9e30399">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S3VL1_10"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_5343961c-a8aa-4850-b5b9-2b0d9a7efb74">
+        <cim:SvVoltage.angle>0.74082108214301</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>408.84577461821453</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S2VL1_4"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_6fb42230-ab47-4edd-8605-900c431dffd9">
+        <cim:SvVoltage.angle>-1.12594363826448</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_ae1ac01d-b4c5-4111-84da-6e0e1c51378f">
+        <cim:SvVoltage.angle>-1.12594363826448</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S4VL1_2"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_9db15a49-535a-482c-8932-eec5624b8ddb">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_651d44e1-60b6-4193-bce6-e6d753c9943d">
+        <cim:SvVoltage.angle>2.40127015494912</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>224.764349651968</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_1112b1c5-ea16-4b51-8770-b63e24416334">
+        <cim:SvVoltage.angle>-1.12594363826448</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S4VL1_4"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_4d6e4d7d-2197-4534-8fa2-ac39e12b5397">
+        <cim:SvVoltage.angle>2.40127015494912</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>224.764349651968</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL1_2"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_d2144ebd-45c9-4fcf-b589-d8e2bd4e6d5e">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_c7f4f06f-d4c1-4f17-9eaa-4ef3bebae2b6">
+        <cim:SvVoltage.angle>-1.12594363826448</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S4VL1_6"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_69c72957-f76f-44c3-ac83-199ae12d8cb6">
+        <cim:SvVoltage.angle>2.40127015494912</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>224.764349651968</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL1_4"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_799ab048-6113-414c-ae1b-9f1fd91a70d0">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_3"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_7936377a-e5c6-4fd6-b421-ff13739634e6">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_19"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_208a3cba-ff5a-41a0-b772-13b8f0ee350d">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_5"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_c23414bc-1dd7-4c10-baac-7f96b588ff17">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_7"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_bc770aa4-a48d-4c96-9400-24934e7b33cd">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_9"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_dc2a0075-8e9c-4a0d-96e8-c451cd216405">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_13"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_ee739c47-948a-49b1-b02b-381424c4b3fb">
+        <cim:SvVoltage.angle>0.74082108214301</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>408.84577461821453</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S2VL1_2"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_6ace9dff-ced3-4c2a-bb9b-5587166ee90b">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_11"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_d50424df-28b3-4793-b873-6279d977b381">
+        <cim:SvVoltage.angle>0.74082108214301</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>408.84577461821453</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_e28029af-00b0-4e78-889f-cf41045de2ce">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_17"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_e0eeca7f-4a30-40da-98be-4e5ad10faab7">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_15"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_74b48a6b-8d09-46d8-a9ec-c1872100b536">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S3VL1_2"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_9df53970-edd2-4aae-90ec-18d144ba9b9d">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_ffc3daf1-83bf-4c55-b20b-e29bc924e958">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S3VL1_6"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_45943e91-2ac7-4dd0-962c-f6941a0fded1">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S1VL2_21"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_ce70755b-ee11-4c3b-9c53-c5edb925f78e">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S3VL1_4"/>
+    </cim:SvVoltage>
+    <cim:SvVoltage rdf:ID="_54ee6528-76b1-44f3-a2b4-78eef80e7abe">
+        <cim:SvVoltage.angle>0</cim:SvVoltage.angle>
+        <cim:SvVoltage.v>400</cim:SvVoltage.v>
+        <cim:SvVoltage.TopologicalNode rdf:resource="#_S3VL1_8"/>
+    </cim:SvVoltage>
+    <cim:SvPowerFlow rdf:ID="_854b190b-f905-434b-87c0-3ab827faabfa">
+        <cim:SvPowerFlow.p>80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LD1_EC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_0843f523-ecc1-40f9-b180-71d4ca33ddfb">
+        <cim:SvPowerFlow.p>60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LD2_EC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_e754c2ce-4e90-4c7a-ba89-b60c517d34b9">
+        <cim:SvPowerFlow.p>60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LD3_EC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_c8b78f80-eda6-4889-acd2-d9b4a0f1c047">
+        <cim:SvPowerFlow.p>40</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LD4_EC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_a3bb93fd-8481-4d0b-b6be-e02a514b6ecd">
+        <cim:SvPowerFlow.p>200</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LD5_EC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_a1b885de-96bf-4bb5-b09a-9bc0041c934e">
+        <cim:SvPowerFlow.p>240</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LD6_EC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_3eae30f5-68ba-494f-aaf0-b40ff8995455">
+        <cim:SvPowerFlow.p>-85.357</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-680.984630993451</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_GH1_SM_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_2c5e7967-18c4-45eb-a125-e68da93ec16d">
+        <cim:SvPowerFlow.p>-90</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-419.0153942196283</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_GH2_SM_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_eaa11c67-ee2d-4af2-81ec-0bbe6b70308c">
+        <cim:SvPowerFlow.p>-155.714</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-525.7718070734278</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_GH3_SM_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4416b6be-f9f0-4b39-b653-6481cd333700">
+        <cim:SvPowerFlow.p>-100</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-70</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_GTH1_SM_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_373edcb0-5565-4da1-813c-6a3b063c541e">
+        <cim:SvPowerFlow.p>-250.99439999999998</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>73.02174800800611</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_GTH2_SM_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_c46d79f1-df00-4f06-9bcb-c508408d6e2b">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>1920</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_SHUNT_SC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_462375f1-8d21-4e6e-9ed0-693e2a24f5ca">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-12.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_SVC_SVC_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvInjection rdf:ID="_5ba5e7b4-52e6-4816-805b-d87c2681a7fa">
+        <cim:SvInjection.pInjection>1.01560367509205</cim:SvInjection.pInjection>
+        <cim:SvInjection.qInjection>-0.00000000000024</cim:SvInjection.qInjection>
+        <cim:SvInjection.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:SvInjection>
+    <cim:SvInjection rdf:ID="_8d906c60-384d-418e-92ce-0ab44fc2355a">
+        <cim:SvInjection.pInjection>-1.02186766475141</cim:SvInjection.pInjection>
+        <cim:SvInjection.qInjection>-0.00312505887553</cim:SvInjection.qInjection>
+        <cim:SvInjection.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:SvInjection>
+    <cim:SvPowerFlow rdf:ID="_1362b53d-62be-4280-9398-226838ea6e57">
+        <cim:SvPowerFlow.p>-79.99807790774769</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-9.98846395807112</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_TWT_PT_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_3a386621-df17-451b-9b5a-7694e31491c9">
+        <cim:SvPowerFlow.p>80.0553963249083</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5.30176309339936</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_TWT_PT_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_781d2545-44b9-4ed8-a90a-2f21ed9cd44b">
+        <cim:SvPowerFlow.p>110.80384259356623</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>190.00625224997205</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LINE_S2S3_ACLS_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_e21f98bc-6a89-463b-86b4-3773f2ca258b">
+        <cim:SvPowerFlow.p>-110.80094827984762</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-184.4781124878878</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LINE_S2S3_ACLS_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_3c20d6ec-448d-4af5-a08e-390925917838">
+        <cim:SvPowerFlow.p>240.00360040308362</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>2.17505696046345</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LINE_S3S4_ACLS_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_bda3bcb7-e97c-4b08-a10a-10d5b63a05e8">
+        <cim:SvPowerFlow.p>-239.99999999975134</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>2.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_LINE_S3S4_ACLS_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_2cf98d0a-2bc9-4930-83c2-510dbe13574f">
+        <cim:SvPowerFlow.p>80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_LD1_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_caf2ac96-a4bb-4be7-979f-ae5b6b7df231">
+        <cim:SvPowerFlow.p>-80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_LD1_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_87b517a3-78aa-4f7d-9a0b-9a568ee66bef">
+        <cim:SvPowerFlow.p>-79.99807790774769</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-9.98846395807112</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_TWT_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_d33d1dca-9cd9-4482-a147-7d585d5a98b1">
+        <cim:SvPowerFlow.p>79.99807790774769</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>9.98846395807112</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_TWT_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f19fc8ad-540d-4702-b3a1-6fa3570ab652">
+        <cim:SvPowerFlow.p>80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_6b3a9c6b-fb7b-4025-8c5b-c97ad05ffa12">
+        <cim:SvPowerFlow.p>-80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_863a6c08-edc3-404f-8224-031a81c822e9">
+        <cim:SvPowerFlow.p>-79.99807790774769</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-9.98846395807112</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_1a9597cb-809f-4970-ab1b-7d0dd0084e07">
+        <cim:SvPowerFlow.p>79.99807790774769</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>9.98846395807112</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_207cbc28-6010-4b4d-bfa1-0c145d24c586">
+        <cim:SvPowerFlow.p>80.0553963249083</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5.30176309339936</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_TWT_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_1088add1-d6ec-4ad6-b1ba-8b1835669025">
+        <cim:SvPowerFlow.p>-80.0553963249083</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5.30176309339936</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_TWT_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_eb2334cb-565a-44c2-95e4-c260347216b6">
+        <cim:SvPowerFlow.p>10</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-421.1965908508202</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_VSC1_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_55ec8515-1de7-4230-b4b0-83ae73e9ceab">
+        <cim:SvPowerFlow.p>-10</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>421.1965908508202</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_VSC1_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_042ea1fd-ebc2-4766-9814-c74cf0492c68">
+        <cim:SvPowerFlow.p>-85.357</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-680.984630993451</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_GH1_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_dd077760-92ca-4392-98a9-0c7ae121d865">
+        <cim:SvPowerFlow.p>85.357</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>680.984630993451</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_GH1_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_0b4e5970-be19-4d16-a67e-5d7e16dbc784">
+        <cim:SvPowerFlow.p>-90</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-419.0153942196283</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_GH2_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_fefb08e2-6bdb-4421-8eb1-2d0801908e11">
+        <cim:SvPowerFlow.p>90</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>419.0153942196283</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_GH2_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_504a9f30-8b5e-4f6e-9603-e6fad7fbd6dd">
+        <cim:SvPowerFlow.p>-155.714</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-525.7718070734278</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_GH3_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_adf14718-7e93-4e8b-847a-ad69090289aa">
+        <cim:SvPowerFlow.p>155.714</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>525.7718070734278</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_GH3_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_ed01d222-e72e-4f07-93e4-a9a073896c5e">
+        <cim:SvPowerFlow.p>60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LD2_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4dcc7b3a-10cb-4574-b444-7f57c27daf99">
+        <cim:SvPowerFlow.p>-60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LD2_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_dcd614a2-49ac-41c0-b57b-3ecaa56aed05">
+        <cim:SvPowerFlow.p>60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LD3_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_40d0614a-1c47-4905-bcdd-922864560a5e">
+        <cim:SvPowerFlow.p>-60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LD3_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_83a800fb-896f-4379-9f95-abff9ed4662e">
+        <cim:SvPowerFlow.p>40</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LD4_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_201978df-4864-4c81-a54e-8325dc0edd99">
+        <cim:SvPowerFlow.p>-40</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LD4_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f923c809-7206-4034-9693-38432282ddc9">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>1920</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_SHUNT_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_994f2412-57b2-4aad-89a2-a62f76265546">
+        <cim:SvPowerFlow.p>-0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-1920</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_SHUNT_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_bf8be5df-5703-4701-a8c5-2e067c3417b1">
+        <cim:SvPowerFlow.p>80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>106.66666004392853</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LCC1_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_5dac76c0-18e4-484e-a2ea-dd4ed7a22013">
+        <cim:SvPowerFlow.p>-80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-106.66666004392853</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_LCC1_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_d5176d19-f0f2-40a8-8107-23431343d03a">
+        <cim:SvPowerFlow.p>250</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-299.5299308068917</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_COUPLER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_085e3e63-03d2-4a15-8d63-53f444599a5b">
+        <cim:SvPowerFlow.p>-250</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>299.5299308068917</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_COUPLER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f2b6053f-2b0e-4448-8515-8b66055c5a17">
+        <cim:SvPowerFlow.p>80.0553963249083</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5.30176309339936</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_2ab41df3-ada5-4c34-9768-375c1191dffe">
+        <cim:SvPowerFlow.p>-80.0553963249083</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5.30176309339936</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_e50efd98-2829-4c95-987d-df9a4e58fc69">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_66f43c58-0b0b-48c3-b3f0-dfe9b608ea95">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_9657326f-246d-49b5-8600-b73407dd86b5">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_0b8358ac-1562-4e34-ae75-21a2476b9a6d">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_051ef5c5-7d64-4771-aaf7-dee885d5408a">
+        <cim:SvPowerFlow.p>10</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-421.1965908508202</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_a8cc84de-3278-486e-90e1-82a7278395cb">
+        <cim:SvPowerFlow.p>-10</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>421.1965908508202</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f9a052e7-9c8e-4945-a02a-b298ba7c9b2b">
+        <cim:SvPowerFlow.p>-85.357</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-680.984630993451</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_76f6c176-a8f3-4c3d-901c-2b4d25d46fec">
+        <cim:SvPowerFlow.p>85.357</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>680.984630993451</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_52d05e4b-c020-4a7d-ae40-8a8f875262a6">
+        <cim:SvPowerFlow.p>-90</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-419.0153942196283</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_954f073e-fa46-4e00-9c40-e0174dc752a6">
+        <cim:SvPowerFlow.p>90</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>419.0153942196283</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_116409a4-28c6-4084-b0bd-5f5328a8e435">
+        <cim:SvPowerFlow.p>-155.714</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-525.7718070734278</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_d0d8e615-e1ff-4e65-8f50-7ecb7a288de4">
+        <cim:SvPowerFlow.p>155.714</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>525.7718070734278</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_901c174a-b17f-419e-a3a5-b891256cbdc8">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_22d3720f-eb3e-4856-a03a-3cfbdf05bc14">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_ad74b775-fce0-40a4-ba36-75154e1e7029">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_234cf06f-8475-4a8f-8bba-bd2af302f940">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_196615c6-46c4-4038-80d2-a7b9ee655b75">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_ce3a5cd8-020d-42ee-96f2-b8705d5c6d99">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_9b7e4f7a-11df-43db-a063-76b78c7626e3">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_e3f9fd2c-89e7-431e-a78e-563084e58fc7">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_c6a041df-9d46-4c42-8da9-1c872e37dd79">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_47d7faad-a967-409e-862a-cf0d012e9e9d">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_cedab57d-827f-47c8-bb35-f02d6516013c">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_0ee3bb37-e501-400a-8fcc-bb1e4491965c">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_54e347ae-cb25-44df-90ba-3a5d782a3d3a">
+        <cim:SvPowerFlow.p>60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_0115e9ef-5dd1-4b80-9a5c-28842f73c785">
+        <cim:SvPowerFlow.p>-60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4837ac5a-6eb5-4b50-94ec-6f0a6f59afb5">
+        <cim:SvPowerFlow.p>60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_8c887c0b-2160-43c4-a8c8-e56c1ed701ad">
+        <cim:SvPowerFlow.p>-60</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_836c8d42-eca3-4277-bed7-9d6db920a0d6">
+        <cim:SvPowerFlow.p>40</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_b537bc7c-0815-4942-a032-d31de0b1d79b">
+        <cim:SvPowerFlow.p>-40</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_2fb0651c-89a4-4e03-b9e5-22403c12345c">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>1920</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_8b1bf238-5d24-4ac8-96ba-c5dfb1733923">
+        <cim:SvPowerFlow.p>-0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-1920</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4c800464-606b-473a-a7be-492c57cce7c4">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_d77366fb-bfd3-4e20-a04a-e677f7affc55">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_1f60340a-60aa-4d3d-8947-be65816b1cba">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_dee32a1c-893a-4f38-bf53-b307130c0219">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>0</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_bffd72b6-0ef5-458a-9288-1c15e54a57c1">
+        <cim:SvPowerFlow.p>80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>106.66666004392853</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_0e1f8e66-a9cb-4fc5-833a-2920bc083d79">
+        <cim:SvPowerFlow.p>-80</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-106.66666004392853</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_95d1a592-e314-41f5-bed4-b2d722ba1e9a">
+        <cim:SvPowerFlow.p>250</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-299.5299308068917</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_23971b33-576f-44b5-94a6-0e9f268695a8">
+        <cim:SvPowerFlow.p>-250</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>299.5299308068917</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_14d7b215-4e0f-44b3-ad1a-e56276a1bc2e">
+        <cim:SvPowerFlow.p>-250</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>299.5299308068917</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_eef7e7f7-4ff3-4c07-a5e9-515fb87d10f9">
+        <cim:SvPowerFlow.p>250</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-299.5299308068917</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_50446b36-aeef-45f4-8b96-55d7afcdc0e4">
+        <cim:SvPowerFlow.p>-100</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-70</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_GTH1_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_6477e3a9-8d04-47af-b0fb-5e4de189f97b">
+        <cim:SvPowerFlow.p>100</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>70</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_GTH1_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_7bc4be5d-09a8-4fff-9df1-64438308aa8d">
+        <cim:SvPowerFlow.p>-9.78060539424139</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-120</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_VSC2_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4ce415c9-4732-4a45-8c4d-4742880217bd">
+        <cim:SvPowerFlow.p>9.78060539424139</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>120</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_VSC2_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_22b52e1a-b32a-48f3-a61b-e2e41f144632">
+        <cim:SvPowerFlow.p>110.80384259356623</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>190.00625224997205</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_LINES2S3_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_fe328547-c86c-4c7a-ad20-d81e1bcd8635">
+        <cim:SvPowerFlow.p>-110.80384259356623</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-190.00625224997205</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_LINES2S3_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f0c8b69d-dd47-486f-86d2-ea477c691978">
+        <cim:SvPowerFlow.p>-100</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-70</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_98894f7e-71b1-45cb-8ea8-259cb243d31d">
+        <cim:SvPowerFlow.p>100</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>70</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_21f0a299-e79b-4ea1-9108-36faa79b0fea">
+        <cim:SvPowerFlow.p>-9.78060539424139</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-120</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_1ff283a1-91e3-425e-a2fd-79da34d43bed">
+        <cim:SvPowerFlow.p>9.78060539424139</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>120</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_bc944ef3-6e4e-45f8-b81e-d22ef6f8d128">
+        <cim:SvPowerFlow.p>110.80384259356623</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>190.00625224997205</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f6893357-79ec-4e29-8e5e-443d3bdecbec">
+        <cim:SvPowerFlow.p>-110.80384259356623</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-190.00625224997205</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_2d85d58d-472a-4d3a-a52d-47521116a976">
+        <cim:SvPowerFlow.p>-110.80094827984762</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-184.4781124878878</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LINES2S3_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_578ff111-4f0e-4a08-ae6a-cdf2445dff46">
+        <cim:SvPowerFlow.p>110.80094827984762</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>184.4781124878878</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LINES2S3_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_74358a84-451e-48a0-b750-4186e0abe193">
+        <cim:SvPowerFlow.p>200</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LD5_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_ce69389b-8ae6-4d73-b778-748ed0ef4bfb">
+        <cim:SvPowerFlow.p>-200</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LD5_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_d1d1f349-eeec-4548-8187-56562a9ecd1c">
+        <cim:SvPowerFlow.p>-250.99439999999998</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>73.02174800800611</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_GTH2_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4dad6fba-f805-421e-9b1f-d726807fa978">
+        <cim:SvPowerFlow.p>250.99439999999998</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-73.02174800800611</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_GTH2_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_6227075c-b757-4d43-a670-e438903d9c0f">
+        <cim:SvPowerFlow.p>240.00360040308362</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>2.17505696046345</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LINES3S4_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_a34a2718-05b5-4c7e-9d6d-6cad7d032a32">
+        <cim:SvPowerFlow.p>-240.00360040308362</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-2.17505696046345</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LINES3S4_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_92e64c92-caf2-487b-aff3-5147ea46ad20">
+        <cim:SvPowerFlow.p>-78.21098549554061</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>104.28130751941823</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LCC2_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_53cc85f2-18e3-459f-baee-d993a69686e1">
+        <cim:SvPowerFlow.p>78.21098549554061</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-104.28130751941823</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_LCC2_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_490d1e6a-810a-4c90-a2ec-6b766595971f">
+        <cim:SvPowerFlow.p>-110.80094827984762</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-184.4781124878878</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_65db3926-5352-42fd-b0ca-7005cec0dcbd">
+        <cim:SvPowerFlow.p>110.80094827984762</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>184.4781124878878</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_b911989c-f045-4ac6-9bb6-1388afa3ac7a">
+        <cim:SvPowerFlow.p>200</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_50089d16-9e8c-4804-8dc7-fad7dd2dd08b">
+        <cim:SvPowerFlow.p>-200</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-5</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_769b6938-be43-4b86-b058-a8296bcead33">
+        <cim:SvPowerFlow.p>-250.99439999999998</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>73.02174800800611</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_80ab8d79-6530-4090-ad54-e219b41b605c">
+        <cim:SvPowerFlow.p>250.99439999999998</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-73.02174800800611</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_9993190b-d140-4b88-a151-7aed92a06df3">
+        <cim:SvPowerFlow.p>240.00360040308362</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>2.17505696046345</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_17838ea7-e4c5-433d-8070-7afeda7bbede">
+        <cim:SvPowerFlow.p>-240.00360040308362</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-2.17505696046345</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_898c6c04-d915-482e-a0bf-1b6305876c98">
+        <cim:SvPowerFlow.p>-78.21098549554061</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>104.28130751941823</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_f0c72f79-779a-4d31-a4a0-4db641f1b3e7">
+        <cim:SvPowerFlow.p>78.21098549554061</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-104.28130751941823</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_312e4405-2041-485a-82a7-9df028d14dc1">
+        <cim:SvPowerFlow.p>-239.99999999975134</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>2.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_LINES3S4_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_8cb2017c-63e7-4068-9c3a-4aeb51b5a15d">
+        <cim:SvPowerFlow.p>239.99999999975134</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-2.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_LINES3S4_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_66763451-ba75-40c7-999c-6005257cde41">
+        <cim:SvPowerFlow.p>240</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_LD6_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_9037f9ac-d17c-49e8-b684-e5743e785c7f">
+        <cim:SvPowerFlow.p>-240</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_LD6_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_e48f85d6-dd5b-47df-8869-b1115c1eb656">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-12.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_SVC_BREAKER_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_843b4e9a-882f-41a4-afe5-7040a46bb92e">
+        <cim:SvPowerFlow.p>-0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>12.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_SVC_BREAKER_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_9e65dc60-db2e-4050-9e8e-16e6028ca8ce">
+        <cim:SvPowerFlow.p>-239.99999999975134</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>2.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_87d4baf9-bd7a-46fa-9a27-3e5b973ede12">
+        <cim:SvPowerFlow.p>239.99999999975134</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-2.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_245bc94e-6c51-4c9f-9b87-87c7620b571b">
+        <cim:SvPowerFlow.p>240</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_4d2f26b9-5f98-4c8c-964f-68a8078e5e20">
+        <cim:SvPowerFlow.p>-240</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-10</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_c2769e53-0f11-444c-8343-55bac941c7fe">
+        <cim:SvPowerFlow.p>0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>-12.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_1"/>
+    </cim:SvPowerFlow>
+    <cim:SvPowerFlow rdf:ID="_57ad25c2-cb97-4948-aa4b-ea93e876fbc3">
+        <cim:SvPowerFlow.p>-0</cim:SvPowerFlow.p>
+        <cim:SvPowerFlow.q>12.54147188529146</cim:SvPowerFlow.q>
+        <cim:SvPowerFlow.Terminal rdf:resource="#_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_2"/>
+    </cim:SvPowerFlow>
+    <cim:SvShuntCompensatorSections rdf:ID="_da054a72-b751-42a3-9044-d4abc2536bd2">
+        <cim:SvShuntCompensatorSections.ShuntCompensator rdf:resource="#_SHUNT"/>
+        <cim:SvShuntCompensatorSections.sections>1</cim:SvShuntCompensatorSections.sections>
+    </cim:SvShuntCompensatorSections>
+    <cim:SvTapStep rdf:ID="_4c91402d-fc54-473a-9321-d1b94519e520">
+        <cim:SvTapStep.position>15</cim:SvTapStep.position>
+        <cim:SvTapStep.TapChanger rdf:resource="#_TWT_PT_PTC_1"/>
+    </cim:SvTapStep>
+    <cim:SvTapStep rdf:ID="_63ac7815-5843-42d2-9669-65f7bdf8930b">
+        <cim:SvTapStep.position>1</cim:SvTapStep.position>
+        <cim:SvTapStep.TapChanger rdf:resource="#_TWT_PT_RTC_1"/>
+    </cim:SvTapStep>
+    <cim:SvStatus rdf:ID="_73e4b4cc-3bb9-47a0-82dd-de6d6106879a">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LINE_S3S4"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_a1bcc972-9663-4612-baae-0155e65a84df">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_S1VL1_BBS"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_e68aa744-d672-4ede-b8c6-29ae57135a4a">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LCC2"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_a2b0a696-6fdb-4c2e-b693-798f45e5941c">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LCC1"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_0333d813-6ef7-48f0-93cd-8e8412dd88d8">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_TWT"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_76814992-666b-4ebe-92a8-169af7602583">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_S3VL1_BBS"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_0073e1ed-b98e-47a2-883e-d2cad5829986">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_SVC"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_f87865bf-347c-4fdd-80e1-fbe406fc2970">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_S1VL2_BBS1"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_a3468e02-7ba2-4918-a883-3f773722a776">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_GH2"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_acabab4e-cc9b-41df-9866-9ea8b4af5c00">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_GH1"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_56ff88dd-bf57-449e-a653-365105ebaa05">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_S1VL2_BBS2"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_575e06e8-850e-4ac7-8294-79b895cb533a">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_GH3"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_d048b314-44b8-4386-92e8-12c70555668c">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_S4VL1_BBS"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_879cbfa5-eba8-468a-909f-bd5fe5f7b796">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_GTH2"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_9c2da532-2318-4b49-aee4-d35605f0c9d7">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_GTH1"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_987fff5c-f564-4632-be41-8415af6b842b">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LD1"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_107acf8c-8bef-4e3d-ab17-0ab551234d19">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LD3"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_5469dd02-40c8-4ab8-a876-2a87007e2977">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LD2"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_f7cd9438-0564-4d22-8a96-1ca1bbfdeac2">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LD5"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_731e7a80-07af-4d8d-83a1-a38f1db0b431">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LD4"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_af828cc7-8286-446a-b1e8-03701a3181e3">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LD6"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_9c988e7b-81af-42ad-9413-91f997d2a304">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_SHUNT"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_552f3401-d3a5-4e43-8eb4-92e78c074c76">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_S2VL1_BBS"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_d859631a-a995-4df3-b7ea-5436127eea14">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_VSC1"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_5ddfc996-3344-4f67-b416-c97fa98699d2">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_VSC2"/>
+    </cim:SvStatus>
+    <cim:SvStatus rdf:ID="_1e3436f4-98f5-4696-9a52-a3156d4b76c0">
+        <cim:SvStatus.inService>true</cim:SvStatus.inService>
+        <cim:SvStatus.ConductingEquipment rdf:resource="#_LINE_S2S3"/>
+    </cim:SvStatus>
+    <cim:CsConverter rdf:about="#_LCC1">
+        <cim:ACDCConverter.poleLossP>0.88000001907349</cim:ACDCConverter.poleLossP>
+        <cim:ACDCConverter.idc>0</cim:ACDCConverter.idc>
+        <cim:ACDCConverter.uc>0</cim:ACDCConverter.uc>
+        <cim:ACDCConverter.udc>0</cim:ACDCConverter.udc>
+        <cim:CsConverter.alpha>0</cim:CsConverter.alpha>
+        <cim:CsConverter.gamma>0</cim:CsConverter.gamma>
+    </cim:CsConverter>
+    <cim:CsConverter rdf:about="#_LCC2">
+        <cim:ACDCConverter.poleLossP>0.86988963177395</cim:ACDCConverter.poleLossP>
+        <cim:ACDCConverter.idc>0</cim:ACDCConverter.idc>
+        <cim:ACDCConverter.uc>0</cim:ACDCConverter.uc>
+        <cim:ACDCConverter.udc>0</cim:ACDCConverter.udc>
+        <cim:CsConverter.alpha>0</cim:CsConverter.alpha>
+        <cim:CsConverter.gamma>0</cim:CsConverter.gamma>
+    </cim:CsConverter>
+    <cim:VsConverter rdf:about="#_VSC1">
+        <cim:ACDCConverter.poleLossP>0.11000000238419</cim:ACDCConverter.poleLossP>
+        <cim:ACDCConverter.idc>0</cim:ACDCConverter.idc>
+        <cim:ACDCConverter.uc>0</cim:ACDCConverter.uc>
+        <cim:ACDCConverter.udc>0</cim:ACDCConverter.udc>
+        <cim:VsConverter.delta>0</cim:VsConverter.delta>
+        <cim:VsConverter.uf>0</cim:VsConverter.uf>
+    </cim:VsConverter>
+    <cim:VsConverter rdf:about="#_VSC2">
+        <cim:ACDCConverter.poleLossP>0.10878327604513</cim:ACDCConverter.poleLossP>
+        <cim:ACDCConverter.idc>0</cim:ACDCConverter.idc>
+        <cim:ACDCConverter.uc>0</cim:ACDCConverter.uc>
+        <cim:ACDCConverter.udc>0</cim:ACDCConverter.udc>
+        <cim:VsConverter.delta>0</cim:VsConverter.delta>
+        <cim:VsConverter.uf>0</cim:VsConverter.uf>
+    </cim:VsConverter>
+</rdf:RDF>
