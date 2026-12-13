@@ -31,6 +31,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | OpenDSS script | `.dss` | `converters.arras.opendss` | ✔ | |
 | DIgSILENT PowerFactory DGS export | `.dgs` | `converters.arras.powerfactory` | ✔ | |
 | ETAP load flow report (Excel, CSV, or text export) | `.xlsx` | `converters.arras.etap` | ✔ | |
+| OpenSTEF load forecast (as a load player) | `.csv` | `converters.arras.openstef` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
