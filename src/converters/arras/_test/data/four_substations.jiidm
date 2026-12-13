@@ -1,0 +1,1148 @@
+{
+  "version" : "1.18",
+  "extensionVersions" : [ {
+    "extensionName" : "slackTerminal",
+    "version" : "1.5"
+  }, {
+    "extensionName" : "referenceTerminals",
+    "version" : "1.0"
+  } ],
+  "id" : "fourSubstations",
+  "caseDate" : "2017-06-25T17:43:00.000+01:00",
+  "forecastDistance" : 0,
+  "sourceFormat" : "test",
+  "minimumValidationLevel" : "STEADY_STATE_HYPOTHESIS",
+  "substations" : [ {
+    "id" : "S1",
+    "voltageLevels" : [ {
+      "id" : "S1VL1",
+      "nominalV" : 225.0,
+      "lowVoltageLimit" : 220.0,
+      "highVoltageLimit" : 240.0,
+      "topologyKind" : "NODE_BREAKER",
+      "nodeBreakerTopology" : {
+        "busbarSections" : [ {
+          "id" : "S1VL1_BBS",
+          "name" : "S1VL1_BBS",
+          "node" : 0
+        } ],
+        "switches" : [ {
+          "id" : "S1VL1_BBS_LD1_DISCONNECTOR",
+          "name" : "S1VL1_BBS_LD1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 1
+        }, {
+          "id" : "S1VL1_LD1_BREAKER",
+          "name" : "S1VL1_LD1_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 1,
+          "node2" : 2
+        }, {
+          "id" : "S1VL1_BBS_TWT_DISCONNECTOR",
+          "name" : "S1VL1_BBS_TWT_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 3
+        }, {
+          "id" : "S1VL1_TWT_BREAKER",
+          "name" : "S1VL1_TWT_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 3,
+          "node2" : 4
+        } ],
+        "buses" : [ {
+          "v" : 224.7643496519674,
+          "angle" : 2.4012701549491378,
+          "nodes" : [ 0, 1, 2, 3, 4 ]
+        } ]
+      },
+      "loads" : [ {
+        "id" : "LD1",
+        "loadType" : "UNDEFINED",
+        "p0" : 80.0,
+        "q0" : 10.0,
+        "node" : 2,
+        "p" : 80.0,
+        "q" : 10.0
+      } ]
+    }, {
+      "id" : "S1VL2",
+      "nominalV" : 400.0,
+      "lowVoltageLimit" : 390.0,
+      "highVoltageLimit" : 440.0,
+      "topologyKind" : "NODE_BREAKER",
+      "nodeBreakerTopology" : {
+        "busbarSections" : [ {
+          "id" : "S1VL2_BBS1",
+          "name" : "S1VL2_BBS1",
+          "node" : 0
+        }, {
+          "id" : "S1VL2_BBS2",
+          "name" : "S1VL2_BBS2",
+          "node" : 1
+        } ],
+        "switches" : [ {
+          "id" : "S1VL2_BBS1_TWT_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_TWT_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 2
+        }, {
+          "id" : "S1VL2_BBS2_TWT_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_TWT_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 1,
+          "node2" : 2
+        }, {
+          "id" : "S1VL2_TWT_BREAKER",
+          "name" : "S1VL2_TWT_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 2,
+          "node2" : 3
+        }, {
+          "id" : "S1VL2_BBS1_VSC1_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_VSC1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 0,
+          "node2" : 4
+        }, {
+          "id" : "S1VL2_BBS2_VSC1_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_VSC1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 1,
+          "node2" : 4
+        }, {
+          "id" : "S1VL2_VSC1_BREAKER",
+          "name" : "S1VL2_VSC1_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 4,
+          "node2" : 5
+        }, {
+          "id" : "S1VL2_BBS1_GH1_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_GH1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 6
+        }, {
+          "id" : "S1VL2_BBS1_GH2_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_GH2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 8
+        }, {
+          "id" : "S1VL2_BBS1_GH3_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_GH3_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 10
+        }, {
+          "id" : "S1VL2_BBS2_GH1_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_GH1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 1,
+          "node2" : 6
+        }, {
+          "id" : "S1VL2_BBS2_GH2_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_GH2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 1,
+          "node2" : 8
+        }, {
+          "id" : "S1VL2_BBS2_GH3_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_GH3_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 1,
+          "node2" : 10
+        }, {
+          "id" : "S1VL2_GH1_BREAKER",
+          "name" : "S1VL2_GH1_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 6,
+          "node2" : 7
+        }, {
+          "id" : "S1VL2_GH2_BREAKER",
+          "name" : "S1VL2_GH2_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 8,
+          "node2" : 9
+        }, {
+          "id" : "S1VL2_GH3_BREAKER",
+          "name" : "S1VL2_GH3_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 10,
+          "node2" : 11
+        }, {
+          "id" : "S1VL2_BBS1_LD2_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_LD2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 0,
+          "node2" : 12
+        }, {
+          "id" : "S1VL2_BBS1_LD3_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_LD3_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 0,
+          "node2" : 14
+        }, {
+          "id" : "S1VL2_BBS1_LD4_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_LD4_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 0,
+          "node2" : 16
+        }, {
+          "id" : "S1VL2_BBS2_LD2_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_LD2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 1,
+          "node2" : 12
+        }, {
+          "id" : "S1VL2_BBS2_LD3_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_LD3_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 1,
+          "node2" : 14
+        }, {
+          "id" : "S1VL2_BBS2_LD4_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_LD4_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 1,
+          "node2" : 16
+        }, {
+          "id" : "S1VL2_LD2_BREAKER",
+          "name" : "S1VL2_LD2_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 12,
+          "node2" : 13
+        }, {
+          "id" : "S1VL2_LD3_BREAKER",
+          "name" : "S1VL2_LD3_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 14,
+          "node2" : 15
+        }, {
+          "id" : "S1VL2_LD4_BREAKER",
+          "name" : "S1VL2_LD4_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 16,
+          "node2" : 17
+        }, {
+          "id" : "S1VL2_BBS1_SHUNT_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_SHUNT_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 18
+        }, {
+          "id" : "S1VL2_BBS2_SHUNT_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_SHUNT_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 1,
+          "node2" : 18
+        }, {
+          "id" : "S1VL2_SHUNT_BREAKER",
+          "name" : "S1VL2_SHUNT_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 18,
+          "node2" : 19
+        }, {
+          "id" : "S1VL2_BBS1_LCC1_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_LCC1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : true,
+          "node1" : 0,
+          "node2" : 20
+        }, {
+          "id" : "S1VL2_BBS2_LCC1_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_LCC1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 1,
+          "node2" : 20
+        }, {
+          "id" : "S1VL2_LCC1_BREAKER",
+          "name" : "S1VL2_LCC1_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 20,
+          "node2" : 21
+        }, {
+          "id" : "S1VL2_BBS1_COUPLER_DISCONNECTOR",
+          "name" : "S1VL2_BBS1_COUPLER_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 22
+        }, {
+          "id" : "S1VL2_BBS2_COUPLER_DISCONNECTOR",
+          "name" : "S1VL2_BBS2_COUPLER_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 1,
+          "node2" : 23
+        }, {
+          "id" : "S1VL2_COUPLER",
+          "name" : "S1VL2_COUPLER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 22,
+          "node2" : 23
+        } ],
+        "buses" : [ {
+          "v" : 400.0,
+          "angle" : 0.0,
+          "nodes" : [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23 ]
+        } ]
+      },
+      "generators" : [ {
+        "id" : "GH1",
+        "energySource" : "HYDRO",
+        "minP" : 0.0,
+        "maxP" : 100.0,
+        "targetP" : 85.357,
+        "localTargetV" : 400.0,
+        "localTargetQ" : 512.081,
+        "node" : 7,
+        "p" : -85.357,
+        "q" : -680.9846309934644,
+        "reactiveCapabilityCurve" : {
+          "points" : [ {
+            "p" : 0.0,
+            "minQ" : -769.3,
+            "maxQ" : 860.0
+          }, {
+            "p" : 100.0,
+            "minQ" : -864.55,
+            "maxQ" : 946.25
+          } ]
+        },
+        "voltageRegulation" : {
+          "mode" : "VOLTAGE",
+          "regulating" : true
+        }
+      }, {
+        "id" : "GH2",
+        "energySource" : "HYDRO",
+        "minP" : 0.0,
+        "maxP" : 200.0,
+        "targetP" : 90.0,
+        "localTargetV" : 400.0,
+        "localTargetQ" : 512.081,
+        "node" : 9,
+        "p" : -90.0,
+        "q" : -419.01539421963656,
+        "reactiveCapabilityCurve" : {
+          "points" : [ {
+            "p" : 0.0,
+            "minQ" : -556.8,
+            "maxQ" : 557.4
+          }, {
+            "p" : 200.0,
+            "minQ" : -553.514,
+            "maxQ" : 536.4
+          } ]
+        },
+        "voltageRegulation" : {
+          "mode" : "VOLTAGE",
+          "regulating" : true
+        }
+      }, {
+        "id" : "GH3",
+        "energySource" : "HYDRO",
+        "minP" : 0.0,
+        "maxP" : 200.0,
+        "targetP" : 155.714,
+        "localTargetV" : 400.0,
+        "localTargetQ" : 512.081,
+        "node" : 11,
+        "p" : -155.714,
+        "q" : -525.771807073438,
+        "reactiveCapabilityCurve" : {
+          "points" : [ {
+            "p" : 0.0,
+            "minQ" : -680.6,
+            "maxQ" : 688.1
+          }, {
+            "p" : 200.0,
+            "minQ" : -681.725,
+            "maxQ" : 716.3500004
+          } ]
+        },
+        "voltageRegulation" : {
+          "mode" : "VOLTAGE",
+          "regulating" : true
+        }
+      } ],
+      "loads" : [ {
+        "id" : "LD2",
+        "loadType" : "UNDEFINED",
+        "p0" : 60.0,
+        "q0" : 5.0,
+        "node" : 13,
+        "p" : 60.0,
+        "q" : 5.0
+      }, {
+        "id" : "LD3",
+        "loadType" : "UNDEFINED",
+        "p0" : 60.0,
+        "q0" : 5.0,
+        "node" : 15,
+        "p" : 60.0,
+        "q" : 5.0
+      }, {
+        "id" : "LD4",
+        "loadType" : "UNDEFINED",
+        "p0" : 40.0,
+        "q0" : 5.0,
+        "node" : 17,
+        "p" : 40.0,
+        "q" : 5.0
+      } ],
+      "shuntCompensators" : [ {
+        "id" : "SHUNT",
+        "sectionCount" : 1,
+        "solvedSectionCount" : 1,
+        "node" : 19,
+        "p" : 0.0,
+        "q" : 1920.0,
+        "shuntLinearModel" : {
+          "bPerSection" : -0.012,
+          "maximumSectionCount" : 1
+        }
+      } ],
+      "vscConverterStations" : [ {
+        "id" : "VSC1",
+        "name" : "VSC1",
+        "lossFactor" : 1.1,
+        "localTargetV" : 400.0,
+        "localTargetQ" : 500.0,
+        "node" : 5,
+        "p" : 10.0,
+        "q" : -421.1965908508285,
+        "reactiveCapabilityCurve" : {
+          "points" : [ {
+            "p" : -100.0,
+            "minQ" : -550.0,
+            "maxQ" : 570.0
+          }, {
+            "p" : 100.0,
+            "minQ" : -550.0,
+            "maxQ" : 570.0
+          } ]
+        },
+        "voltageRegulation" : {
+          "mode" : "VOLTAGE",
+          "regulating" : true
+        }
+      } ],
+      "lccConverterStations" : [ {
+        "id" : "LCC1",
+        "name" : "LCC1",
+        "lossFactor" : 1.1,
+        "powerFactor" : 0.6,
+        "node" : 21,
+        "p" : 80.0,
+        "q" : 106.66666004392853
+      } ]
+    } ],
+    "twoWindingsTransformers" : [ {
+      "id" : "TWT",
+      "r" : 2.0,
+      "x" : 14.745,
+      "b" : 3.2E-5,
+      "ratedU1" : 225.0,
+      "ratedU2" : 400.0,
+      "voltageLevelId1" : "S1VL1",
+      "node1" : 4,
+      "voltageLevelId2" : "S1VL2",
+      "node2" : 3,
+      "p1" : -79.99807790774747,
+      "q1" : -9.988463958071092,
+      "p2" : 80.05539632490795,
+      "q2" : 5.301763093439149,
+      "selectedOperationalLimitsGroupIds1" : [ "DEFAULT" ],
+      "selectedOperationalLimitsGroupIds2" : [ "DEFAULT" ],
+      "ratioTapChanger" : {
+        "tapPosition" : 1,
+        "solvedTapPosition" : 1,
+        "loadTapChangingCapabilities" : true,
+        "steps" : [ {
+          "rho" : 0.85
+        }, {
+          "rho" : 1.0
+        }, {
+          "rho" : 1.15
+        } ],
+        "voltageRegulation" : {
+          "targetValue" : 225.0,
+          "targetDeadband" : 0.0,
+          "mode" : "VOLTAGE",
+          "regulating" : true,
+          "terminalRef" : {
+            "id" : "TWT",
+            "side" : "ONE"
+          }
+        }
+      },
+      "phaseTapChanger" : {
+        "regulating" : false,
+        "tapPosition" : 15,
+        "solvedTapPosition" : 15,
+        "loadTapChangingCapabilities" : true,
+        "regulationMode" : "CURRENT_LIMITER",
+        "terminalRef" : {
+          "id" : "TWT",
+          "side" : "ONE"
+        },
+        "steps" : [ {
+          "r" : 39.78473,
+          "x" : 29.784725,
+          "rho" : 1.0,
+          "alpha" : -42.8
+        }, {
+          "r" : 31.720245,
+          "x" : 21.720242,
+          "rho" : 1.0,
+          "alpha" : -40.18
+        }, {
+          "r" : 23.655737,
+          "x" : 13.655735,
+          "rho" : 1.0,
+          "alpha" : -37.54
+        }, {
+          "r" : 16.263271,
+          "x" : 6.263268,
+          "rho" : 1.0,
+          "alpha" : -34.9
+        }, {
+          "r" : 9.542847,
+          "x" : 4.542842,
+          "rho" : 1.0,
+          "alpha" : -32.26
+        }, {
+          "r" : 3.4944773,
+          "x" : 3.4944773,
+          "rho" : 1.0,
+          "alpha" : -29.6
+        }, {
+          "r" : -1.8818557,
+          "x" : -1.8818527,
+          "rho" : 1.0,
+          "alpha" : -26.94
+        }, {
+          "r" : -7.258195,
+          "x" : -3.2581954,
+          "rho" : 1.0,
+          "alpha" : -24.26
+        }, {
+          "r" : -11.962485,
+          "x" : -7.962484,
+          "rho" : 1.0,
+          "alpha" : -21.58
+        }, {
+          "r" : -15.994745,
+          "x" : -11.994745,
+          "rho" : 1.0,
+          "alpha" : -18.9
+        }, {
+          "r" : -19.354952,
+          "x" : -15.354952,
+          "rho" : 1.0,
+          "alpha" : -16.22
+        }, {
+          "r" : -22.043127,
+          "x" : -22.043129,
+          "rho" : 1.0,
+          "alpha" : -13.52
+        }, {
+          "r" : -24.73129,
+          "x" : -24.731287,
+          "rho" : 1.0,
+          "alpha" : -10.82
+        }, {
+          "r" : -26.747417,
+          "x" : -26.747417,
+          "rho" : 1.0,
+          "alpha" : -8.12
+        }, {
+          "r" : -28.091503,
+          "x" : -28.091503,
+          "rho" : 1.0,
+          "alpha" : -5.42
+        }, {
+          "r" : -28.763538,
+          "x" : -28.763536,
+          "rho" : 1.0,
+          "alpha" : -2.7
+        }, {
+          "r" : -28.763538,
+          "x" : -28.763536,
+          "rho" : 1.0,
+          "alpha" : 0.0
+        }, {
+          "r" : -28.763538,
+          "x" : -28.763536,
+          "rho" : 1.0,
+          "alpha" : 2.7
+        }, {
+          "r" : -28.091503,
+          "x" : -28.091503,
+          "rho" : 1.0,
+          "alpha" : 5.42
+        }, {
+          "r" : -26.747417,
+          "x" : -26.747417,
+          "rho" : 1.0,
+          "alpha" : 8.12
+        }, {
+          "r" : -24.73129,
+          "x" : -24.731287,
+          "rho" : 1.0,
+          "alpha" : 10.82
+        }, {
+          "r" : -22.043127,
+          "x" : -22.043129,
+          "rho" : 1.0,
+          "alpha" : 13.52
+        }, {
+          "r" : -19.354952,
+          "x" : -19.354952,
+          "rho" : 1.0,
+          "alpha" : 16.22
+        }, {
+          "r" : -15.994745,
+          "x" : -15.994745,
+          "rho" : 1.0,
+          "alpha" : 18.9
+        }, {
+          "r" : -11.962485,
+          "x" : -11.962484,
+          "rho" : 1.0,
+          "alpha" : 21.58
+        }, {
+          "r" : -7.258195,
+          "x" : -7.2581954,
+          "rho" : 1.0,
+          "alpha" : 24.26
+        }, {
+          "r" : -1.8818557,
+          "x" : -1.8818527,
+          "rho" : 1.0,
+          "alpha" : 26.94
+        }, {
+          "r" : 3.4944773,
+          "x" : 3.4944773,
+          "rho" : 1.0,
+          "alpha" : 29.6
+        }, {
+          "r" : 9.542847,
+          "x" : 9.542842,
+          "rho" : 1.0,
+          "alpha" : 32.26
+        }, {
+          "r" : 16.263271,
+          "x" : 16.263268,
+          "rho" : 1.0,
+          "alpha" : 34.9
+        }, {
+          "r" : 23.655737,
+          "x" : 23.655735,
+          "rho" : 1.0,
+          "alpha" : 37.54
+        }, {
+          "r" : 31.720245,
+          "x" : 31.720242,
+          "rho" : 1.0,
+          "alpha" : 40.18
+        }, {
+          "r" : 39.78473,
+          "x" : 39.784725,
+          "rho" : 1.0,
+          "alpha" : 42.8
+        } ]
+      },
+      "operationalLimitsGroups1" : [ {
+        "id" : "DEFAULT",
+        "currentLimits" : {
+          "detectionKind" : "HIGH",
+          "permanentLimit" : 1031.0
+        }
+      } ],
+      "operationalLimitsGroups2" : [ {
+        "id" : "DEFAULT",
+        "currentLimits" : {
+          "detectionKind" : "HIGH",
+          "permanentLimit" : 1031.0
+        }
+      } ]
+    } ]
+  }, {
+    "id" : "S2",
+    "voltageLevels" : [ {
+      "id" : "S2VL1",
+      "nominalV" : 400.0,
+      "lowVoltageLimit" : 390.0,
+      "highVoltageLimit" : 440.0,
+      "topologyKind" : "NODE_BREAKER",
+      "nodeBreakerTopology" : {
+        "busbarSections" : [ {
+          "id" : "S2VL1_BBS",
+          "name" : "S2VL1_BBS",
+          "node" : 0
+        } ],
+        "switches" : [ {
+          "id" : "S2VL1_BBS_GTH1_DISCONNECTOR",
+          "name" : "S2VL1_BBS_GTH1_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 1
+        }, {
+          "id" : "S2VL1_GTH1_BREAKER",
+          "name" : "S2VL1_GTH1_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 1,
+          "node2" : 2
+        }, {
+          "id" : "S2VL1_BBS_VSC2_DISCONNECTOR",
+          "name" : "S2VL1_BBS_VSC2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 3
+        }, {
+          "id" : "S2VL1_VSC2_BREAKER",
+          "name" : "S2VL1_VSC2_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 3,
+          "node2" : 4
+        }, {
+          "id" : "S2VL1_BBS_LINES2S3_DISCONNECTOR",
+          "name" : "S2VL1_BBS_LINES2S3_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 5
+        }, {
+          "id" : "S2VL1_LINES2S3_BREAKER",
+          "name" : "S2VL1_LINES2S3_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 5,
+          "node2" : 6
+        } ],
+        "buses" : [ {
+          "v" : 408.84563238409237,
+          "angle" : 0.0,
+          "nodes" : [ 0, 1, 2, 3, 4, 5, 6 ]
+        } ]
+      },
+      "generators" : [ {
+        "id" : "GTH1",
+        "energySource" : "THERMAL",
+        "minP" : 0.0,
+        "maxP" : 100.0,
+        "targetP" : 100.0,
+        "localTargetV" : 400.0,
+        "localTargetQ" : 70.0,
+        "node" : 2,
+        "p" : -100.0,
+        "q" : -70.0,
+        "reactiveCapabilityCurve" : {
+          "points" : [ {
+            "p" : 0.0,
+            "minQ" : -76.8,
+            "maxQ" : 77.4
+          }, {
+            "p" : 100.0,
+            "minQ" : -73.514,
+            "maxQ" : 76.4
+          } ]
+        }
+      } ],
+      "vscConverterStations" : [ {
+        "id" : "VSC2",
+        "name" : "VSC2",
+        "lossFactor" : 1.1,
+        "localTargetV" : 0.0,
+        "localTargetQ" : 120.0,
+        "node" : 4,
+        "p" : -9.780605394241391,
+        "q" : -120.0,
+        "minMaxReactiveLimits" : {
+          "minQ" : -400.0,
+          "maxQ" : 500.0
+        }
+      } ]
+    } ]
+  }, {
+    "id" : "S3",
+    "voltageLevels" : [ {
+      "id" : "S3VL1",
+      "nominalV" : 400.0,
+      "lowVoltageLimit" : 390.0,
+      "highVoltageLimit" : 440.0,
+      "topologyKind" : "NODE_BREAKER",
+      "nodeBreakerTopology" : {
+        "busbarSections" : [ {
+          "id" : "S3VL1_BBS",
+          "name" : "S3VL1_BBS",
+          "node" : 0
+        } ],
+        "switches" : [ {
+          "id" : "S3VL1_BBS_LINES2S3_DISCONNECTOR",
+          "name" : "S3VL1_BBS_LINES2S3_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 1
+        }, {
+          "id" : "S3VL1_LINES2S3_BREAKER",
+          "name" : "S3VL1_LINES2S3_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 1,
+          "node2" : 2
+        }, {
+          "id" : "S3VL1_BBS_LD5_DISCONNECTOR",
+          "name" : "S3VL1_BBS_LD5_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 3
+        }, {
+          "id" : "S3VL1_LD5_BREAKER",
+          "name" : "S3VL1_LD5_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 3,
+          "node2" : 4
+        }, {
+          "id" : "S3VL1_BBS_GTH2_DISCONNECTOR",
+          "name" : "S3VL1_BBS_GTH2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 5
+        }, {
+          "id" : "S3VL1_GTH2_BREAKER",
+          "name" : "S3VL1_GTH2_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 5,
+          "node2" : 6
+        }, {
+          "id" : "S3VL1_BBS_LINES3S4_DISCONNECTOR",
+          "name" : "S3VL1_BBS_LINES3S4_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 7
+        }, {
+          "id" : "S3VL1_LINES3S4_BREAKER",
+          "name" : "S3VL1_LINES3S4_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 7,
+          "node2" : 8
+        }, {
+          "id" : "S3VL1_BBS_LCC2_DISCONNECTOR",
+          "name" : "S3VL1_BBS_LCC2_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 9
+        }, {
+          "id" : "S3VL1_LCC2_BREAKER",
+          "name" : "S3VL1_LCC2_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 9,
+          "node2" : 10
+        } ],
+        "buses" : [ {
+          "v" : 400.0,
+          "angle" : -0.7408121855556705,
+          "nodes" : [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+        } ]
+      },
+      "generators" : [ {
+        "id" : "GTH2",
+        "energySource" : "THERMAL",
+        "minP" : 0.0,
+        "maxP" : 400.0,
+        "targetP" : 250.9944,
+        "localTargetV" : 400.0,
+        "localTargetQ" : 71.8487,
+        "node" : 6,
+        "p" : -250.99439999999998,
+        "q" : 73.0187874383934,
+        "reactiveCapabilityCurve" : {
+          "points" : [ {
+            "p" : 0.0,
+            "minQ" : -169.3,
+            "maxQ" : 200.0
+          }, {
+            "p" : 400.0,
+            "minQ" : -174.55,
+            "maxQ" : 176.25
+          } ]
+        },
+        "voltageRegulation" : {
+          "mode" : "VOLTAGE",
+          "regulating" : true
+        }
+      } ],
+      "loads" : [ {
+        "id" : "LD5",
+        "loadType" : "UNDEFINED",
+        "p0" : 200.0,
+        "q0" : 5.0,
+        "node" : 4,
+        "p" : 200.0,
+        "q" : 5.0
+      } ],
+      "lccConverterStations" : [ {
+        "id" : "LCC2",
+        "name" : "LCC2",
+        "lossFactor" : 1.1,
+        "powerFactor" : 0.6,
+        "node" : 10,
+        "p" : -78.21098549554061,
+        "q" : 104.28130751941819
+      } ]
+    } ]
+  }, {
+    "id" : "S4",
+    "voltageLevels" : [ {
+      "id" : "S4VL1",
+      "nominalV" : 400.0,
+      "lowVoltageLimit" : 390.0,
+      "highVoltageLimit" : 440.0,
+      "topologyKind" : "NODE_BREAKER",
+      "nodeBreakerTopology" : {
+        "busbarSections" : [ {
+          "id" : "S4VL1_BBS",
+          "name" : "S4VL1_BBS",
+          "node" : 0
+        } ],
+        "switches" : [ {
+          "id" : "S4VL1_BBS_LINES3S4_DISCONNECTOR",
+          "name" : "S4VL1_BBS_LINES3S4_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 5
+        }, {
+          "id" : "S4VL1_LINES3S4_BREAKER",
+          "name" : "S4VL1_LINES3S4_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 5,
+          "node2" : 6
+        }, {
+          "id" : "S4VL1_BBS_LD6_DISCONNECTOR",
+          "name" : "S4VL1_BBS_LD6_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 1
+        }, {
+          "id" : "S4VL1_LD6_BREAKER",
+          "name" : "S4VL1_LD6_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 1,
+          "node2" : 2
+        }, {
+          "id" : "S4VL1_BBS_SVC_DISCONNECTOR",
+          "name" : "S4VL1_BBS_SVC_DISCONNECTOR",
+          "kind" : "DISCONNECTOR",
+          "open" : false,
+          "node1" : 0,
+          "node2" : 3
+        }, {
+          "id" : "S4VL1_SVC_BREAKER",
+          "name" : "S4VL1_SVC_BREAKER",
+          "kind" : "BREAKER",
+          "retained" : true,
+          "open" : false,
+          "node1" : 3,
+          "node2" : 4
+        } ],
+        "buses" : [ {
+          "v" : 400.0,
+          "angle" : -1.866755823820148,
+          "nodes" : [ 0, 1, 2, 3, 4, 5, 6 ]
+        } ]
+      },
+      "loads" : [ {
+        "id" : "LD6",
+        "loadType" : "UNDEFINED",
+        "p0" : 240.0,
+        "q0" : 10.0,
+        "node" : 2,
+        "p" : 240.0,
+        "q" : 10.0
+      } ],
+      "staticVarCompensators" : [ {
+        "id" : "SVC",
+        "bMin" : -0.05,
+        "bMax" : 0.05,
+        "localTargetV" : 400.0,
+        "node" : 4,
+        "p" : 0.0,
+        "q" : -12.541471885291458,
+        "voltageRegulation" : {
+          "mode" : "VOLTAGE",
+          "regulating" : true
+        }
+      } ]
+    } ]
+  } ],
+  "lines" : [ {
+    "id" : "LINE_S2S3",
+    "r" : 0.009999999,
+    "x" : 19.100000024,
+    "voltageLevelId1" : "S2VL1",
+    "node1" : 6,
+    "voltageLevelId2" : "S3VL1",
+    "node2" : 2,
+    "p1" : 110.8024730589928,
+    "q1" : 190.00312505887553,
+    "p2" : -110.79957883251052,
+    "q2" : -184.47515191827506
+  }, {
+    "id" : "LINE_S3S4",
+    "r" : 0.009999999,
+    "x" : 13.100000024,
+    "voltageLevelId1" : "S3VL1",
+    "node1" : 8,
+    "voltageLevelId2" : "S4VL1",
+    "node2" : 6,
+    "p1" : 240.00360040308357,
+    "q1" : 2.1750569604634507,
+    "p2" : -239.9999999997513,
+    "q2" : 2.5414718852914575,
+    "selectedOperationalLimitsGroupIds1" : [ "DEFAULT" ],
+    "selectedOperationalLimitsGroupIds2" : [ "DEFAULT" ],
+    "operationalLimitsGroups1" : [ {
+      "id" : "DEFAULT",
+      "currentLimits" : {
+        "detectionKind" : "HIGH",
+        "permanentLimit" : 931.0
+      }
+    } ],
+    "operationalLimitsGroups2" : [ {
+      "id" : "DEFAULT",
+      "currentLimits" : {
+        "detectionKind" : "HIGH",
+        "permanentLimit" : 931.0,
+        "temporaryLimits" : [ {
+          "name" : "IST",
+          "value" : 1640.0,
+          "fictitious" : true
+        }, {
+          "name" : "LD71",
+          "acceptableDuration" : 60
+        } ]
+      }
+    } ]
+  } ],
+  "hvdcLines" : [ {
+    "id" : "HVDC1",
+    "name" : "HVDC1",
+    "r" : 1.0,
+    "nominalV" : 400.0,
+    "convertersMode" : "SIDE_1_RECTIFIER_SIDE_2_INVERTER",
+    "activePowerSetpoint" : 10.0,
+    "maxP" : 300.0,
+    "converterStation1" : "VSC1",
+    "converterStation2" : "VSC2"
+  }, {
+    "id" : "HVDC2",
+    "name" : "HVDC2",
+    "r" : 1.0,
+    "nominalV" : 400.0,
+    "convertersMode" : "SIDE_1_RECTIFIER_SIDE_2_INVERTER",
+    "activePowerSetpoint" : 80.0,
+    "maxP" : 300.0,
+    "converterStation1" : "LCC1",
+    "converterStation2" : "LCC2"
+  } ],
+  "extensions" : [ {
+    "id" : "S2VL1",
+    "slackTerminal" : {
+      "id" : "S2VL1_BBS"
+    }
+  }, {
+    "id" : "S1VL2",
+    "slackTerminal" : {
+      "id" : "S1VL2_BBS1"
+    }
+  }, {
+    "id" : "fourSubstations",
+    "referenceTerminals" : {
+      "referenceTerminals" : [ {
+        "id" : "S2VL1_BBS"
+      }, {
+        "id" : "S1VL2_BBS1"
+      } ]
+    }
+  } ]
+}
