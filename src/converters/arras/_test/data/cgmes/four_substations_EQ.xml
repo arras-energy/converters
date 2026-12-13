@@ -1,0 +1,2545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:fourSubstations_N_EQUIPMENT_2017-06-25T16:43:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2017-06-25T16:43:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>EQ Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.profile>http://entsoe.eu/CIM/EquipmentCore/3/1</md:Model.profile>
+        <md:Model.profile>http://entsoe.eu/CIM/EquipmentOperation/3/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:ConnectivityNode rdf:ID="_S1VL1_VL_0_CN">
+        <cim:IdentifiedObject.name>0</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL1_VL_1_CN">
+        <cim:IdentifiedObject.name>1</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL1_VL_2_CN">
+        <cim:IdentifiedObject.name>2</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL1_VL_3_CN">
+        <cim:IdentifiedObject.name>3</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL1_VL_4_CN">
+        <cim:IdentifiedObject.name>4</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_0_CN">
+        <cim:IdentifiedObject.name>0</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_1_CN">
+        <cim:IdentifiedObject.name>1</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_2_CN">
+        <cim:IdentifiedObject.name>2</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_3_CN">
+        <cim:IdentifiedObject.name>3</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_4_CN">
+        <cim:IdentifiedObject.name>4</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_5_CN">
+        <cim:IdentifiedObject.name>5</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_6_CN">
+        <cim:IdentifiedObject.name>6</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_7_CN">
+        <cim:IdentifiedObject.name>7</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_8_CN">
+        <cim:IdentifiedObject.name>8</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_9_CN">
+        <cim:IdentifiedObject.name>9</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_10_CN">
+        <cim:IdentifiedObject.name>10</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_11_CN">
+        <cim:IdentifiedObject.name>11</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_12_CN">
+        <cim:IdentifiedObject.name>12</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_13_CN">
+        <cim:IdentifiedObject.name>13</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_14_CN">
+        <cim:IdentifiedObject.name>14</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_15_CN">
+        <cim:IdentifiedObject.name>15</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_16_CN">
+        <cim:IdentifiedObject.name>16</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_17_CN">
+        <cim:IdentifiedObject.name>17</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_18_CN">
+        <cim:IdentifiedObject.name>18</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_19_CN">
+        <cim:IdentifiedObject.name>19</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_20_CN">
+        <cim:IdentifiedObject.name>20</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_21_CN">
+        <cim:IdentifiedObject.name>21</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_22_CN">
+        <cim:IdentifiedObject.name>22</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S1VL2_VL_23_CN">
+        <cim:IdentifiedObject.name>23</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_0_CN">
+        <cim:IdentifiedObject.name>0</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_1_CN">
+        <cim:IdentifiedObject.name>1</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_2_CN">
+        <cim:IdentifiedObject.name>2</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_3_CN">
+        <cim:IdentifiedObject.name>3</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_4_CN">
+        <cim:IdentifiedObject.name>4</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_5_CN">
+        <cim:IdentifiedObject.name>5</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S2VL1_VL_6_CN">
+        <cim:IdentifiedObject.name>6</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_0_CN">
+        <cim:IdentifiedObject.name>0</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_1_CN">
+        <cim:IdentifiedObject.name>1</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_2_CN">
+        <cim:IdentifiedObject.name>2</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_3_CN">
+        <cim:IdentifiedObject.name>3</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_4_CN">
+        <cim:IdentifiedObject.name>4</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_5_CN">
+        <cim:IdentifiedObject.name>5</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_6_CN">
+        <cim:IdentifiedObject.name>6</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_7_CN">
+        <cim:IdentifiedObject.name>7</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_8_CN">
+        <cim:IdentifiedObject.name>8</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_9_CN">
+        <cim:IdentifiedObject.name>9</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S3VL1_VL_10_CN">
+        <cim:IdentifiedObject.name>10</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_0_CN">
+        <cim:IdentifiedObject.name>0</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_1_CN">
+        <cim:IdentifiedObject.name>1</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_2_CN">
+        <cim:IdentifiedObject.name>2</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_3_CN">
+        <cim:IdentifiedObject.name>3</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_4_CN">
+        <cim:IdentifiedObject.name>4</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_5_CN">
+        <cim:IdentifiedObject.name>5</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="_S4VL1_VL_6_CN">
+        <cim:IdentifiedObject.name>6</cim:IdentifiedObject.name>
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+    </cim:ConnectivityNode>
+    <cim:Terminal rdf:ID="_LINE_S3S4_ACLS_T_1">
+        <cim:IdentifiedObject.name>LINE_S3S4</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LINE_S3S4"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_8_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LINE_S3S4_ACLS_T_2">
+        <cim:IdentifiedObject.name>LINE_S3S4</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LINE_S3S4"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_BBS_BS_T_1">
+        <cim:IdentifiedObject.name>S1VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_BBS"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LCC2_DCCS_T_1">
+        <cim:IdentifiedObject.name>LCC2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LCC2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_10_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LCC1_DCCS_T_1">
+        <cim:IdentifiedObject.name>LCC1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LCC1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_21_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_TWT_PT_T_1">
+        <cim:IdentifiedObject.name>TWT</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_TWT"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_TWT_PT_T_2">
+        <cim:IdentifiedObject.name>TWT</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_TWT"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_BS_T_1">
+        <cim:IdentifiedObject.name>S3VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_SVC_SVC_T_1">
+        <cim:IdentifiedObject.name>SVC</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_SVC"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_BS_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_GH2_SM_T_1">
+        <cim:IdentifiedObject.name>GH2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_GH2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_9_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_GH1_SM_T_1">
+        <cim:IdentifiedObject.name>GH1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_GH1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_7_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_BS_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_GH3_SM_T_1">
+        <cim:IdentifiedObject.name>GH3</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_GH3"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_11_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_BS_T_1">
+        <cim:IdentifiedObject.name>S4VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_GTH2_SM_T_1">
+        <cim:IdentifiedObject.name>GTH2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_GTH2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_GTH1_SM_T_1">
+        <cim:IdentifiedObject.name>GTH1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_GTH1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LD1_EC_T_1">
+        <cim:IdentifiedObject.name>LD1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LD1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LD3_EC_T_1">
+        <cim:IdentifiedObject.name>LD3</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LD3"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_15_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LD2_EC_T_1">
+        <cim:IdentifiedObject.name>LD2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LD2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_13_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LD5_EC_T_1">
+        <cim:IdentifiedObject.name>LD5</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LD5"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LD4_EC_T_1">
+        <cim:IdentifiedObject.name>LD4</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LD4"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_17_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LD6_EC_T_1">
+        <cim:IdentifiedObject.name>LD6</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LD6"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_SHUNT_SC_T_1">
+        <cim:IdentifiedObject.name>SHUNT</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_SHUNT"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_19_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_BS_T_1">
+        <cim:IdentifiedObject.name>S2VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_VSC1_DCCS_T_1">
+        <cim:IdentifiedObject.name>VSC1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_VSC1"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_VSC2_DCCS_T_1">
+        <cim:IdentifiedObject.name>VSC2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_VSC2"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LINE_S2S3_ACLS_T_1">
+        <cim:IdentifiedObject.name>LINE_S2S3</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LINE_S2S3"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_LINE_S2S3_ACLS_T_2">
+        <cim:IdentifiedObject.name>LINE_S2S3</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LINE_S2S3"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_LD1_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL1_LD1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_LD1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_LD1_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL1_LD1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_LD1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_TWT_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL1_TWT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_TWT_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_TWT_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL1_TWT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_TWT_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_TWT_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_TWT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_TWT_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_TWT_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_TWT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_TWT_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_VSC1_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_VSC1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_VSC1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_VSC1_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_VSC1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_VSC1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_GH1_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_GH1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_GH1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_GH1_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_GH1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_GH1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_7_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_GH2_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_GH2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_GH2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_8_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_GH2_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_GH2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_GH2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_9_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_GH3_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_GH3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_GH3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_10_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_GH3_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_GH3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_GH3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_11_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LD2_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_LD2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LD2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_12_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LD2_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_LD2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LD2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_13_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LD3_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_LD3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LD3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_14_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LD3_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_LD3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LD3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_15_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LD4_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_LD4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LD4_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_16_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LD4_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_LD4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LD4_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_17_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_SHUNT_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_SHUNT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_SHUNT_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_18_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_SHUNT_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_SHUNT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_SHUNT_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_19_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LCC1_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_LCC1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LCC1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_20_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_LCC1_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_LCC1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_LCC1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_21_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_COUPLER_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_COUPLER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_COUPLER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_22_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_COUPLER_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_COUPLER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_COUPLER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_23_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_GTH1_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S2VL1_GTH1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_GTH1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_GTH1_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S2VL1_GTH1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_GTH1_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_VSC2_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S2VL1_VSC2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_VSC2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_VSC2_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S2VL1_VSC2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_VSC2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_LINES2S3_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S2VL1_LINES2S3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_LINES2S3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_LINES2S3_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S2VL1_LINES2S3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_LINES2S3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LINES2S3_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_LINES2S3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LINES2S3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LINES2S3_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_LINES2S3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LINES2S3_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LD5_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_LD5_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LD5_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LD5_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_LD5_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LD5_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_GTH2_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_GTH2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_GTH2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_GTH2_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_GTH2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_GTH2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LINES3S4_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_LINES3S4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LINES3S4_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_7_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LINES3S4_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_LINES3S4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LINES3S4_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_8_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_LINES3S4_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S4VL1_LINES3S4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_LINES3S4_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_LINES3S4_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S4VL1_LINES3S4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_LINES3S4_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LCC2_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_LCC2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LCC2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_9_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_LCC2_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_LCC2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_LCC2_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_10_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_LD6_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S4VL1_LD6_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_LD6_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_LD6_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S4VL1_LD6_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_LD6_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_SVC_BREAKER_SW_T_1">
+        <cim:IdentifiedObject.name>S4VL1_SVC_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_SVC_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_SVC_BREAKER_SW_T_2">
+        <cim:IdentifiedObject.name>S4VL1_SVC_BREAKER</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_SVC_BREAKER"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL1_BBS_LD1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_BBS_LD1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL1_BBS_LD1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_BBS_LD1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL1_BBS_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_BBS_TWT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL1_BBS_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL1_BBS_TWT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_TWT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_TWT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_TWT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_TWT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_2_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_VSC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_VSC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_VSC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_VSC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_VSC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_VSC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_VSC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_VSC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_4_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_GH1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_GH1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_GH2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_GH2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_8_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_GH3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_GH3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_10_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_GH1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_GH1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_6_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_GH2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_GH2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_8_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_GH3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_GH3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_10_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LD2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LD2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_12_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LD3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LD3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_14_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LD4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LD4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_16_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LD2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LD2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_12_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LD3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LD3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_14_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LD4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LD4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_16_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_SHUNT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_SHUNT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_SHUNT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_SHUNT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_18_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_SHUNT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_SHUNT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_SHUNT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_SHUNT_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_18_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LCC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LCC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LCC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_LCC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_20_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LCC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LCC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LCC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_LCC1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_20_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_COUPLER_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_COUPLER_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_COUPLER_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS1_COUPLER_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_22_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_COUPLER_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_COUPLER_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_COUPLER_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S1VL2_BBS2_COUPLER_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S1VL2_VL_23_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S2VL1_BBS_GTH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS_GTH1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S2VL1_BBS_GTH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS_GTH1_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S2VL1_BBS_VSC2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS_VSC2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S2VL1_BBS_VSC2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS_VSC2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S2VL1_BBS_LINES2S3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS_LINES2S3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S2VL1_BBS_LINES2S3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S2VL1_BBS_LINES2S3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S2VL1_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LINES2S3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LINES2S3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LINES2S3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LINES2S3_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LD5_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LD5_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LD5_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LD5_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_BBS_GTH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_GTH2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_BBS_GTH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_GTH2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LINES3S4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LINES3S4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LINES3S4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LINES3S4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_7_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S4VL1_BBS_LINES3S4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS_LINES3S4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S4VL1_BBS_LINES3S4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS_LINES3S4_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_5_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LCC2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LCC2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LCC2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S3VL1_BBS_LCC2_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S3VL1_VL_9_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S4VL1_BBS_LD6_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS_LD6_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S4VL1_BBS_LD6_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS_LD6_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_1_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_1">
+        <cim:IdentifiedObject.name>S4VL1_BBS_SVC_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS_SVC_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_0_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_2">
+        <cim:IdentifiedObject.name>S4VL1_BBS_SVC_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_S4VL1_BBS_SVC_DISCONNECTOR"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#_S4VL1_VL_3_CN"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Breaker rdf:ID="_S1VL1_LD1_BREAKER">
+        <cim:IdentifiedObject.name>S1VL1_LD1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL1_TWT_BREAKER">
+        <cim:IdentifiedObject.name>S1VL1_TWT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_TWT_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_TWT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_VSC1_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_VSC1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_GH1_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_GH1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_GH2_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_GH2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_GH3_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_GH3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_LD2_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_LD2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_LD3_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_LD3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_LD4_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_LD4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_SHUNT_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_SHUNT_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_LCC1_BREAKER">
+        <cim:IdentifiedObject.name>S1VL2_LCC1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S1VL2_COUPLER">
+        <cim:IdentifiedObject.name>S1VL2_COUPLER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S2VL1_GTH1_BREAKER">
+        <cim:IdentifiedObject.name>S2VL1_GTH1_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S2VL1_VSC2_BREAKER">
+        <cim:IdentifiedObject.name>S2VL1_VSC2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S2VL1_LINES2S3_BREAKER">
+        <cim:IdentifiedObject.name>S2VL1_LINES2S3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S3VL1_LINES2S3_BREAKER">
+        <cim:IdentifiedObject.name>S3VL1_LINES2S3_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S3VL1_LD5_BREAKER">
+        <cim:IdentifiedObject.name>S3VL1_LD5_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S3VL1_GTH2_BREAKER">
+        <cim:IdentifiedObject.name>S3VL1_GTH2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S3VL1_LINES3S4_BREAKER">
+        <cim:IdentifiedObject.name>S3VL1_LINES3S4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S4VL1_LINES3S4_BREAKER">
+        <cim:IdentifiedObject.name>S4VL1_LINES3S4_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S3VL1_LCC2_BREAKER">
+        <cim:IdentifiedObject.name>S3VL1_LCC2_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S4VL1_LD6_BREAKER">
+        <cim:IdentifiedObject.name>S4VL1_LD6_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Breaker rdf:ID="_S4VL1_SVC_BREAKER">
+        <cim:IdentifiedObject.name>S4VL1_SVC_BREAKER</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>true</cim:Switch.retained>
+    </cim:Breaker>
+    <cim:Disconnector rdf:ID="_S1VL1_BBS_LD1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL1_BBS_LD1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL1_BBS_TWT_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL1_BBS_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_TWT_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_TWT_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_TWT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_VSC1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_VSC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_VSC1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_VSC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_GH1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_GH2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_GH3_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_GH3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_GH1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_GH2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_GH3_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_GH3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_LD2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_LD3_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_LD4_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LD4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_LD2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_LD3_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_LD4_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LD4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_SHUNT_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_SHUNT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_SHUNT_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_SHUNT_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_LCC1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_LCC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_LCC1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_LCC1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS1_COUPLER_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS1_COUPLER_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S1VL2_BBS2_COUPLER_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S1VL2_BBS2_COUPLER_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S2VL1_BBS_GTH1_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S2VL1_BBS_GTH1_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S2VL1_BBS_VSC2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S2VL1_BBS_VSC2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S2VL1_BBS_LINES2S3_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S2VL1_BBS_LINES2S3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S3VL1_BBS_LINES2S3_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LINES2S3_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S3VL1_BBS_LD5_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LD5_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S3VL1_BBS_GTH2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S3VL1_BBS_GTH2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S3VL1_BBS_LINES3S4_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LINES3S4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S4VL1_BBS_LINES3S4_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S4VL1_BBS_LINES3S4_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S3VL1_BBS_LCC2_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S3VL1_BBS_LCC2_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S4VL1_BBS_LD6_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S4VL1_BBS_LD6_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:ID="_S4VL1_BBS_SVC_DISCONNECTOR">
+        <cim:IdentifiedObject.name>S4VL1_BBS_SVC_DISCONNECTOR</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.retained>false</cim:Switch.retained>
+    </cim:Disconnector>
+    <cim:GeographicalRegion rdf:ID="_default+region_GR">
+        <cim:IdentifiedObject.name>default region</cim:IdentifiedObject.name>
+    </cim:GeographicalRegion>
+    <cim:SubGeographicalRegion rdf:ID="_default+region_SGR">
+        <cim:IdentifiedObject.name>default region</cim:IdentifiedObject.name>
+        <cim:SubGeographicalRegion.Region rdf:resource="#_default+region_GR"/>
+    </cim:SubGeographicalRegion>
+    <cim:Substation rdf:ID="_S1">
+        <cim:IdentifiedObject.name>S1</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S2">
+        <cim:IdentifiedObject.name>S2</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S3">
+        <cim:IdentifiedObject.name>S3</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S4">
+        <cim:IdentifiedObject.name>S4</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:BaseVoltage rdf:ID="_225_BV">
+        <cim:IdentifiedObject.name>225</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>225</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:BaseVoltage rdf:ID="_400_BV">
+        <cim:IdentifiedObject.name>400</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>400</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:VoltageLevel rdf:ID="_S1VL1">
+        <cim:IdentifiedObject.name>S1VL1</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.lowVoltageLimit>220</cim:VoltageLevel.lowVoltageLimit>
+        <cim:VoltageLevel.highVoltageLimit>240</cim:VoltageLevel.highVoltageLimit>
+        <cim:VoltageLevel.Substation rdf:resource="#_S1"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_225_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_S1VL2">
+        <cim:IdentifiedObject.name>S1VL2</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.lowVoltageLimit>390</cim:VoltageLevel.lowVoltageLimit>
+        <cim:VoltageLevel.highVoltageLimit>440</cim:VoltageLevel.highVoltageLimit>
+        <cim:VoltageLevel.Substation rdf:resource="#_S1"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_S2VL1">
+        <cim:IdentifiedObject.name>S2VL1</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.lowVoltageLimit>390</cim:VoltageLevel.lowVoltageLimit>
+        <cim:VoltageLevel.highVoltageLimit>440</cim:VoltageLevel.highVoltageLimit>
+        <cim:VoltageLevel.Substation rdf:resource="#_S2"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_S3VL1">
+        <cim:IdentifiedObject.name>S3VL1</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.lowVoltageLimit>390</cim:VoltageLevel.lowVoltageLimit>
+        <cim:VoltageLevel.highVoltageLimit>440</cim:VoltageLevel.highVoltageLimit>
+        <cim:VoltageLevel.Substation rdf:resource="#_S3"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_S4VL1">
+        <cim:IdentifiedObject.name>S4VL1</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.lowVoltageLimit>390</cim:VoltageLevel.lowVoltageLimit>
+        <cim:VoltageLevel.highVoltageLimit>440</cim:VoltageLevel.highVoltageLimit>
+        <cim:VoltageLevel.Substation rdf:resource="#_S4"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:VoltageLevel>
+    <cim:BusbarSection rdf:ID="_S1VL1_BBS">
+        <cim:IdentifiedObject.name>S1VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL1"/>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_225_BV"/>
+    </cim:BusbarSection>
+    <cim:BusbarSection rdf:ID="_S1VL2_BBS1">
+        <cim:IdentifiedObject.name>S1VL2_BBS1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:BusbarSection>
+    <cim:BusbarSection rdf:ID="_S1VL2_BBS2">
+        <cim:IdentifiedObject.name>S1VL2_BBS2</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:BusbarSection>
+    <cim:BusbarSection rdf:ID="_S2VL1_BBS">
+        <cim:IdentifiedObject.name>S2VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:BusbarSection>
+    <cim:BusbarSection rdf:ID="_S3VL1_BBS">
+        <cim:IdentifiedObject.name>S3VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:BusbarSection>
+    <cim:BusbarSection rdf:ID="_S4VL1_BBS">
+        <cim:IdentifiedObject.name>S4VL1_BBS</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:BusbarSection>
+    <cim:EnergyConsumer rdf:ID="_LD1">
+        <cim:IdentifiedObject.name>LD1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL1"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_LD2">
+        <cim:IdentifiedObject.name>LD2</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_LD3">
+        <cim:IdentifiedObject.name>LD3</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_LD4">
+        <cim:IdentifiedObject.name>LD4</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_LD5">
+        <cim:IdentifiedObject.name>LD5</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_LD6">
+        <cim:IdentifiedObject.name>LD6</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+    </cim:EnergyConsumer>
+    <cim:LoadArea rdf:ID="_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM_N_LA">
+        <cim:IdentifiedObject.name>urn:uuid:fourSubstations_N_EQUIP</cim:IdentifiedObject.name>
+    </cim:LoadArea>
+    <cim:SubLoadArea rdf:ID="_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM_N_SLA">
+        <cim:IdentifiedObject.name>urn:uuid:fourSubstations_N_EQUIP</cim:IdentifiedObject.name>
+        <cim:SubLoadArea.LoadArea rdf:resource="#_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM_N_LA"/>
+    </cim:SubLoadArea>
+    <cim:RegulatingControl rdf:ID="_GH1_RC">
+        <cim:IdentifiedObject.name>RC_GH1</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_GH1_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:CurveData rdf:ID="_GH1_SM_0_RCC_CP">
+        <cim:CurveData.xvalue>0</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-769.3</cim:CurveData.y1value>
+        <cim:CurveData.y2value>860</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GH1_SM_RCC"/>
+    </cim:CurveData>
+    <cim:CurveData rdf:ID="_GH1_SM_1_RCC_CP">
+        <cim:CurveData.xvalue>100</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-864.55</cim:CurveData.y1value>
+        <cim:CurveData.y2value>946.25</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GH1_SM_RCC"/>
+    </cim:CurveData>
+    <cim:ReactiveCapabilityCurve rdf:ID="_GH1_SM_RCC">
+        <cim:IdentifiedObject.name>RCC_GH1</cim:IdentifiedObject.name>
+        <cim:Curve.curveStyle rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CurveStyle.straightLineYValues"/>
+        <cim:Curve.xUnit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.W"/>
+        <cim:Curve.y1Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+        <cim:Curve.y2Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+    </cim:ReactiveCapabilityCurve>
+    <cim:SynchronousMachine rdf:ID="_GH1">
+        <cim:IdentifiedObject.name>GH1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_GH1_HGU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_GH1_RC"/>
+        <cim:SynchronousMachine.InitialReactiveCapabilityCurve rdf:resource="#_GH1_SM_RCC"/>
+        <cim:RotatingMachine.ratedS>951.5193442594848</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generator"/>
+    </cim:SynchronousMachine>
+    <cim:HydroGeneratingUnit rdf:ID="_GH1_HGU">
+        <cim:IdentifiedObject.name>GU_GH1</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>0</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>100</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>85.357</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1"/>
+    </cim:HydroGeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_GH2_RC">
+        <cim:IdentifiedObject.name>RC_GH2</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_GH2_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:CurveData rdf:ID="_GH2_SM_0_RCC_CP">
+        <cim:CurveData.xvalue>0</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-556.8</cim:CurveData.y1value>
+        <cim:CurveData.y2value>557.4</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GH2_SM_RCC"/>
+    </cim:CurveData>
+    <cim:CurveData rdf:ID="_GH2_SM_1_RCC_CP">
+        <cim:CurveData.xvalue>200</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-553.514</cim:CurveData.y1value>
+        <cim:CurveData.y2value>536.4</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GH2_SM_RCC"/>
+    </cim:CurveData>
+    <cim:ReactiveCapabilityCurve rdf:ID="_GH2_SM_RCC">
+        <cim:IdentifiedObject.name>RCC_GH2</cim:IdentifiedObject.name>
+        <cim:Curve.curveStyle rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CurveStyle.straightLineYValues"/>
+        <cim:Curve.xUnit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.W"/>
+        <cim:Curve.y1Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+        <cim:Curve.y2Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+    </cim:ReactiveCapabilityCurve>
+    <cim:SynchronousMachine rdf:ID="_GH2">
+        <cim:IdentifiedObject.name>GH2</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_GH2_HGU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_GH2_RC"/>
+        <cim:SynchronousMachine.InitialReactiveCapabilityCurve rdf:resource="#_GH2_SM_RCC"/>
+        <cim:RotatingMachine.ratedS>588.5386548018745</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generator"/>
+    </cim:SynchronousMachine>
+    <cim:HydroGeneratingUnit rdf:ID="_GH2_HGU">
+        <cim:IdentifiedObject.name>GU_GH2</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>0</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>200</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>90</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1"/>
+    </cim:HydroGeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_GH3_RC">
+        <cim:IdentifiedObject.name>RC_GH3</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_GH3_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:CurveData rdf:ID="_GH3_SM_0_RCC_CP">
+        <cim:CurveData.xvalue>0</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-680.6</cim:CurveData.y1value>
+        <cim:CurveData.y2value>688.1</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GH3_SM_RCC"/>
+    </cim:CurveData>
+    <cim:CurveData rdf:ID="_GH3_SM_1_RCC_CP">
+        <cim:CurveData.xvalue>200</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-681.725</cim:CurveData.y1value>
+        <cim:CurveData.y2value>716.3500004</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GH3_SM_RCC"/>
+    </cim:CurveData>
+    <cim:ReactiveCapabilityCurve rdf:ID="_GH3_SM_RCC">
+        <cim:IdentifiedObject.name>RCC_GH3</cim:IdentifiedObject.name>
+        <cim:Curve.curveStyle rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CurveStyle.straightLineYValues"/>
+        <cim:Curve.xUnit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.W"/>
+        <cim:Curve.y1Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+        <cim:Curve.y2Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+    </cim:ReactiveCapabilityCurve>
+    <cim:SynchronousMachine rdf:ID="_GH3">
+        <cim:IdentifiedObject.name>GH3</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_GH3_HGU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_GH3_RC"/>
+        <cim:SynchronousMachine.InitialReactiveCapabilityCurve rdf:resource="#_GH3_SM_RCC"/>
+        <cim:RotatingMachine.ratedS>743.745469279027</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generator"/>
+    </cim:SynchronousMachine>
+    <cim:HydroGeneratingUnit rdf:ID="_GH3_HGU">
+        <cim:IdentifiedObject.name>GU_GH3</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>0</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>200</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>155.714</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1"/>
+    </cim:HydroGeneratingUnit>
+    <cim:CurveData rdf:ID="_GTH1_SM_0_RCC_CP">
+        <cim:CurveData.xvalue>0</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-76.8</cim:CurveData.y1value>
+        <cim:CurveData.y2value>77.4</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GTH1_SM_RCC"/>
+    </cim:CurveData>
+    <cim:CurveData rdf:ID="_GTH1_SM_1_RCC_CP">
+        <cim:CurveData.xvalue>100</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-73.514</cim:CurveData.y1value>
+        <cim:CurveData.y2value>76.4</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GTH1_SM_RCC"/>
+    </cim:CurveData>
+    <cim:ReactiveCapabilityCurve rdf:ID="_GTH1_SM_RCC">
+        <cim:IdentifiedObject.name>RCC_GTH1</cim:IdentifiedObject.name>
+        <cim:Curve.curveStyle rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CurveStyle.straightLineYValues"/>
+        <cim:Curve.xUnit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.W"/>
+        <cim:Curve.y1Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+        <cim:Curve.y2Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+    </cim:ReactiveCapabilityCurve>
+    <cim:SynchronousMachine rdf:ID="_GTH1">
+        <cim:IdentifiedObject.name>GTH1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2VL1"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_GTH1_TGU"/>
+        <cim:SynchronousMachine.InitialReactiveCapabilityCurve rdf:resource="#_GTH1_SM_RCC"/>
+        <cim:RotatingMachine.ratedS>125.84498400810419</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generator"/>
+    </cim:SynchronousMachine>
+    <cim:ThermalGeneratingUnit rdf:ID="_GTH1_TGU">
+        <cim:IdentifiedObject.name>GU_GTH1</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>0</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>100</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>100</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2"/>
+    </cim:ThermalGeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_GTH2_RC">
+        <cim:IdentifiedObject.name>RC_GTH2</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_GTH2_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:CurveData rdf:ID="_GTH2_SM_0_RCC_CP">
+        <cim:CurveData.xvalue>0</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-169.3</cim:CurveData.y1value>
+        <cim:CurveData.y2value>200</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GTH2_SM_RCC"/>
+    </cim:CurveData>
+    <cim:CurveData rdf:ID="_GTH2_SM_1_RCC_CP">
+        <cim:CurveData.xvalue>400</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-174.55</cim:CurveData.y1value>
+        <cim:CurveData.y2value>176.25</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_GTH2_SM_RCC"/>
+    </cim:CurveData>
+    <cim:ReactiveCapabilityCurve rdf:ID="_GTH2_SM_RCC">
+        <cim:IdentifiedObject.name>RCC_GTH2</cim:IdentifiedObject.name>
+        <cim:Curve.curveStyle rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CurveStyle.straightLineYValues"/>
+        <cim:Curve.xUnit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.W"/>
+        <cim:Curve.y1Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+        <cim:Curve.y2Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+    </cim:ReactiveCapabilityCurve>
+    <cim:SynchronousMachine rdf:ID="_GTH2">
+        <cim:IdentifiedObject.name>GTH2</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3VL1"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_GTH2_TGU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_GTH2_RC"/>
+        <cim:SynchronousMachine.InitialReactiveCapabilityCurve rdf:resource="#_GTH2_SM_RCC"/>
+        <cim:RotatingMachine.ratedS>437.10875363003197</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generator"/>
+    </cim:SynchronousMachine>
+    <cim:ThermalGeneratingUnit rdf:ID="_GTH2_TGU">
+        <cim:IdentifiedObject.name>GU_GTH2</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>0</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>400</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>250.9944</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3"/>
+    </cim:ThermalGeneratingUnit>
+    <cim:LinearShuntCompensator rdf:ID="_SHUNT">
+        <cim:IdentifiedObject.name>SHUNT</cim:IdentifiedObject.name>
+        <cim:ShuntCompensator.normalSections>1</cim:ShuntCompensator.normalSections>
+        <cim:ShuntCompensator.maximumSections>1</cim:ShuntCompensator.maximumSections>
+        <cim:ShuntCompensator.nomU>400</cim:ShuntCompensator.nomU>
+        <cim:LinearShuntCompensator.bPerSection>-0.012</cim:LinearShuntCompensator.bPerSection>
+        <cim:LinearShuntCompensator.gPerSection>0</cim:LinearShuntCompensator.gPerSection>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1VL2"/>
+    </cim:LinearShuntCompensator>
+    <cim:RegulatingControl rdf:ID="_SVC_RC">
+        <cim:IdentifiedObject.name>RC_SVC</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_SVC_SVC_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:StaticVarCompensator rdf:ID="_SVC">
+        <cim:IdentifiedObject.name>SVC</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4VL1"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_SVC_RC"/>
+        <cim:StaticVarCompensator.inductiveRating>-20</cim:StaticVarCompensator.inductiveRating>
+        <cim:StaticVarCompensator.capacitiveRating>20</cim:StaticVarCompensator.capacitiveRating>
+        <cim:StaticVarCompensator.slope>0</cim:StaticVarCompensator.slope>
+        <cim:StaticVarCompensator.sVCControlMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SVCControlMode.voltage"/>
+        <cim:StaticVarCompensator.voltageSetPoint>400</cim:StaticVarCompensator.voltageSetPoint>
+    </cim:StaticVarCompensator>
+    <cim:ACLineSegment rdf:ID="_LINE_S2S3">
+        <cim:IdentifiedObject.name>LINE_S2S3</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.009999999</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>19.100000024</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_LINE_S3S4">
+        <cim:IdentifiedObject.name>LINE_S3S4</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.009999999</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>13.100000024</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:ACLineSegment>
+    <cim:OperationalLimitSet rdf:ID="_LINE_S3S4_ACLS_T_1_DEFAULT_OLS">
+        <cim:IdentifiedObject.name>DEFAULT</cim:IdentifiedObject.name>
+        <cim:OperationalLimitSet.Terminal rdf:resource="#_LINE_S3S4_ACLS_T_1"/>
+    </cim:OperationalLimitSet>
+    <cim:OperationalLimitType rdf:ID="_PATL_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM">
+        <cim:IdentifiedObject.name>PATL</cim:IdentifiedObject.name>
+        <cim:OperationalLimitType.direction rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#OperationalLimitDirectionKind.absoluteValue"/>
+        <entsoe:OperationalLimitType.limitType rdf:resource="http://entsoe.eu/CIM/SchemaExtension/3/1#LimitTypeKind.patl"/>
+    </cim:OperationalLimitType>
+    <cim:CurrentLimit rdf:ID="_LINE_S3S4_ACLS_T_1_DEFAULT_OLS_CurrentLimit_PATL_OLV">
+        <cim:IdentifiedObject.name>PATL</cim:IdentifiedObject.name>
+        <cim:CurrentLimit.value>931</cim:CurrentLimit.value>
+        <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_LINE_S3S4_ACLS_T_1_DEFAULT_OLS"/>
+        <cim:OperationalLimit.OperationalLimitType rdf:resource="#_PATL_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM"/>
+    </cim:CurrentLimit>
+    <cim:OperationalLimitSet rdf:ID="_LINE_S3S4_ACLS_T_2_DEFAULT_OLS">
+        <cim:IdentifiedObject.name>DEFAULT</cim:IdentifiedObject.name>
+        <cim:OperationalLimitSet.Terminal rdf:resource="#_LINE_S3S4_ACLS_T_2"/>
+    </cim:OperationalLimitSet>
+    <cim:CurrentLimit rdf:ID="_LINE_S3S4_ACLS_T_2_DEFAULT_OLS_CurrentLimit_PATL_OLV">
+        <cim:IdentifiedObject.name>PATL</cim:IdentifiedObject.name>
+        <cim:CurrentLimit.value>931</cim:CurrentLimit.value>
+        <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_LINE_S3S4_ACLS_T_2_DEFAULT_OLS"/>
+        <cim:OperationalLimit.OperationalLimitType rdf:resource="#_PATL_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM"/>
+    </cim:CurrentLimit>
+    <cim:OperationalLimitType rdf:ID="_TATL_2147483647_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM">
+        <cim:IdentifiedObject.name>TATL 2147483647</cim:IdentifiedObject.name>
+        <cim:OperationalLimitType.direction rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#OperationalLimitDirectionKind.absoluteValue"/>
+        <entsoe:OperationalLimitType.limitType rdf:resource="http://entsoe.eu/CIM/SchemaExtension/3/1#LimitTypeKind.tatl"/>
+        <cim:OperationalLimitType.acceptableDuration>2147483647</cim:OperationalLimitType.acceptableDuration>
+    </cim:OperationalLimitType>
+    <cim:CurrentLimit rdf:ID="_LINE_S3S4_ACLS_T_2_DEFAULT_OLS_CurrentLimit_TATL_2147483647_OLV">
+        <cim:IdentifiedObject.name>IST</cim:IdentifiedObject.name>
+        <cim:CurrentLimit.value>1640</cim:CurrentLimit.value>
+        <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_LINE_S3S4_ACLS_T_2_DEFAULT_OLS"/>
+        <cim:OperationalLimit.OperationalLimitType rdf:resource="#_TATL_2147483647_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM"/>
+    </cim:CurrentLimit>
+    <cim:OperationalLimitType rdf:ID="_TATL_60_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM">
+        <cim:IdentifiedObject.name>TATL 60</cim:IdentifiedObject.name>
+        <cim:OperationalLimitType.direction rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#OperationalLimitDirectionKind.absoluteValue"/>
+        <entsoe:OperationalLimitType.limitType rdf:resource="http://entsoe.eu/CIM/SchemaExtension/3/1#LimitTypeKind.tatl"/>
+        <cim:OperationalLimitType.acceptableDuration>60</cim:OperationalLimitType.acceptableDuration>
+    </cim:OperationalLimitType>
+    <cim:CurrentLimit rdf:ID="_LINE_S3S4_ACLS_T_2_DEFAULT_OLS_CurrentLimit_TATL_60_OLV">
+        <cim:IdentifiedObject.name>LD71</cim:IdentifiedObject.name>
+        <cim:CurrentLimit.value>340282300000000000000000000000000000000</cim:CurrentLimit.value>
+        <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_LINE_S3S4_ACLS_T_2_DEFAULT_OLS"/>
+        <cim:OperationalLimit.OperationalLimitType rdf:resource="#_TATL_60_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM"/>
+    </cim:CurrentLimit>
+    <cim:PowerTransformer rdf:ID="_TWT">
+        <cim:IdentifiedObject.name>TWT</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1"/>
+    </cim:PowerTransformer>
+    <cim:PowerTransformerEnd rdf:ID="_TWT_TW1">
+        <cim:IdentifiedObject.name>TWT_1</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>1</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0.6328125</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>4.66541015625</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0.00010113580247</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>225</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_TWT"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_TWT_PT_T_1"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_225_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformerEnd rdf:ID="_TWT_TW2">
+        <cim:IdentifiedObject.name>TWT_2</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>2</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>400</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_TWT"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_TWT_PT_T_2"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:TapChangerControl rdf:ID="_TWT_PTC_1_RC">
+        <cim:IdentifiedObject.name>TWT_PTC_RC</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.activePower"/>
+        <cim:RegulatingControl.Terminal rdf:resource="#_TWT_PT_T_1"/>
+    </cim:TapChangerControl>
+    <cim:PhaseTapChangerTabular rdf:ID="_TWT_PT_PTC_1">
+        <cim:IdentifiedObject.name>TWT_PTC</cim:IdentifiedObject.name>
+        <cim:PhaseTapChanger.TransformerEnd rdf:resource="#_TWT_TW1"/>
+        <cim:TapChanger.lowStep>0</cim:TapChanger.lowStep>
+        <cim:TapChanger.highStep>32</cim:TapChanger.highStep>
+        <cim:TapChanger.normalStep>16</cim:TapChanger.normalStep>
+        <cim:TapChanger.neutralStep>16</cim:TapChanger.neutralStep>
+        <cim:TapChanger.neutralU>225</cim:TapChanger.neutralU>
+        <cim:TapChanger.ltcFlag>true</cim:TapChanger.ltcFlag>
+        <cim:PhaseTapChangerTabular.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+        <cim:TapChanger.TapChangerControl rdf:resource="#_TWT_PTC_1_RC"/>
+    </cim:PhaseTapChangerTabular>
+    <cim:PhaseTapChangerTable rdf:ID="_TWT_PT_1_PTC_T">
+        <cim:IdentifiedObject.name>TWT_TABLE</cim:IdentifiedObject.name>
+    </cim:PhaseTapChangerTable>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_0_PTCS">
+        <cim:TapChangerTablePoint.r>39.78473</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>29.784725</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>0</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>42.8</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_1_PTCS">
+        <cim:TapChangerTablePoint.r>31.720245</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>21.720242</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>1</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>40.18</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_2_PTCS">
+        <cim:TapChangerTablePoint.r>23.655737</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>13.655735</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>2</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>37.54</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_3_PTCS">
+        <cim:TapChangerTablePoint.r>16.263271</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>6.263268</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>3</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>34.9</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_4_PTCS">
+        <cim:TapChangerTablePoint.r>9.542847</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>4.542842</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>4</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>32.26</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_5_PTCS">
+        <cim:TapChangerTablePoint.r>3.4944773</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>3.4944773</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>5</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>29.6</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_6_PTCS">
+        <cim:TapChangerTablePoint.r>-1.8818557</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-1.8818527</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>6</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>26.94</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_7_PTCS">
+        <cim:TapChangerTablePoint.r>-7.258195</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-3.2581954</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>7</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>24.26</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_8_PTCS">
+        <cim:TapChangerTablePoint.r>-11.962485</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-7.962484</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>8</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>21.58</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_9_PTCS">
+        <cim:TapChangerTablePoint.r>-15.994745</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-11.994745</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>9</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>18.9</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_10_PTCS">
+        <cim:TapChangerTablePoint.r>-19.354952</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-15.354952</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>10</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>16.22</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_11_PTCS">
+        <cim:TapChangerTablePoint.r>-22.043127</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-22.043129</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>11</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>13.52</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_12_PTCS">
+        <cim:TapChangerTablePoint.r>-24.73129</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-24.731287</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>12</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>10.82</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_13_PTCS">
+        <cim:TapChangerTablePoint.r>-26.747417</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-26.747417</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>13</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>8.12</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_14_PTCS">
+        <cim:TapChangerTablePoint.r>-28.091503</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-28.091503</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>14</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>5.42</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_15_PTCS">
+        <cim:TapChangerTablePoint.r>-28.763538</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-28.763536</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>15</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>2.7</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_16_PTCS">
+        <cim:TapChangerTablePoint.r>-28.763538</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-28.763536</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>16</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-0</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_17_PTCS">
+        <cim:TapChangerTablePoint.r>-28.763538</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-28.763536</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>17</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-2.7</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_18_PTCS">
+        <cim:TapChangerTablePoint.r>-28.091503</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-28.091503</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>18</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-5.42</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_19_PTCS">
+        <cim:TapChangerTablePoint.r>-26.747417</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-26.747417</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>19</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-8.12</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_20_PTCS">
+        <cim:TapChangerTablePoint.r>-24.73129</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-24.731287</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>20</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-10.82</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_21_PTCS">
+        <cim:TapChangerTablePoint.r>-22.043127</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-22.043129</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>21</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-13.52</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_22_PTCS">
+        <cim:TapChangerTablePoint.r>-19.354952</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-19.354952</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>22</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-16.22</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_23_PTCS">
+        <cim:TapChangerTablePoint.r>-15.994745</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-15.994745</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>23</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-18.9</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_24_PTCS">
+        <cim:TapChangerTablePoint.r>-11.962485</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-11.962484</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>24</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-21.58</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_25_PTCS">
+        <cim:TapChangerTablePoint.r>-7.258195</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-7.2581954</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>25</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-24.26</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_26_PTCS">
+        <cim:TapChangerTablePoint.r>-1.8818557</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>-1.8818527</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>26</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-26.94</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_27_PTCS">
+        <cim:TapChangerTablePoint.r>3.4944773</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>3.4944773</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>27</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-29.6</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_28_PTCS">
+        <cim:TapChangerTablePoint.r>9.542847</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>9.542842</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>28</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-32.26</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_29_PTCS">
+        <cim:TapChangerTablePoint.r>16.263271</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>16.263268</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>29</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-34.9</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_30_PTCS">
+        <cim:TapChangerTablePoint.r>23.655737</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>23.655735</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>30</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-37.54</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_31_PTCS">
+        <cim:TapChangerTablePoint.r>31.720245</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>31.720242</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>31</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-40.18</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:PhaseTapChangerTablePoint rdf:ID="_TWT_PT_1_32_PTCS">
+        <cim:TapChangerTablePoint.r>39.78473</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>39.784725</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>32</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:PhaseTapChangerTablePoint.angle>-42.8</cim:PhaseTapChangerTablePoint.angle>
+        <cim:PhaseTapChangerTablePoint.PhaseTapChangerTable rdf:resource="#_TWT_PT_1_PTC_T"/>
+    </cim:PhaseTapChangerTablePoint>
+    <cim:TapChangerControl rdf:ID="_TWT_RTC_1_RC">
+        <cim:IdentifiedObject.name>TWT_RTC_RC</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+        <cim:RegulatingControl.Terminal rdf:resource="#_TWT_PT_T_1"/>
+    </cim:TapChangerControl>
+    <cim:RatioTapChanger rdf:ID="_TWT_PT_RTC_1">
+        <cim:IdentifiedObject.name>TWT_RTC</cim:IdentifiedObject.name>
+        <cim:RatioTapChanger.TransformerEnd rdf:resource="#_TWT_TW1"/>
+        <cim:RatioTapChanger.stepVoltageIncrement>-15.34526854219949</cim:RatioTapChanger.stepVoltageIncrement>
+        <cim:TapChanger.lowStep>0</cim:TapChanger.lowStep>
+        <cim:TapChanger.highStep>2</cim:TapChanger.highStep>
+        <cim:TapChanger.normalStep>1</cim:TapChanger.normalStep>
+        <cim:TapChanger.neutralStep>1</cim:TapChanger.neutralStep>
+        <cim:TapChanger.neutralU>225</cim:TapChanger.neutralU>
+        <cim:TapChanger.ltcFlag>true</cim:TapChanger.ltcFlag>
+        <cim:RatioTapChanger.tculControlMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#TransformerControlMode.volt"/>
+        <cim:RatioTapChanger.RatioTapChangerTable rdf:resource="#_TWT_PT_1_RTC_T"/>
+        <cim:TapChanger.TapChangerControl rdf:resource="#_TWT_RTC_1_RC"/>
+    </cim:RatioTapChanger>
+    <cim:RatioTapChangerTable rdf:ID="_TWT_PT_1_RTC_T">
+        <cim:IdentifiedObject.name>TWT_TABLE</cim:IdentifiedObject.name>
+    </cim:RatioTapChangerTable>
+    <cim:RatioTapChangerTablePoint rdf:ID="_TWT_PT_1_0_RTCS">
+        <cim:TapChangerTablePoint.r>0</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>0</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>0</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1.17647058823529</cim:TapChangerTablePoint.ratio>
+        <cim:RatioTapChangerTablePoint.RatioTapChangerTable rdf:resource="#_TWT_PT_1_RTC_T"/>
+    </cim:RatioTapChangerTablePoint>
+    <cim:RatioTapChangerTablePoint rdf:ID="_TWT_PT_1_1_RTCS">
+        <cim:TapChangerTablePoint.r>0</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>0</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>1</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1</cim:TapChangerTablePoint.ratio>
+        <cim:RatioTapChangerTablePoint.RatioTapChangerTable rdf:resource="#_TWT_PT_1_RTC_T"/>
+    </cim:RatioTapChangerTablePoint>
+    <cim:RatioTapChangerTablePoint rdf:ID="_TWT_PT_1_2_RTCS">
+        <cim:TapChangerTablePoint.r>0</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>0</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>2</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>0.8695652173913</cim:TapChangerTablePoint.ratio>
+        <cim:RatioTapChangerTablePoint.RatioTapChangerTable rdf:resource="#_TWT_PT_1_RTC_T"/>
+    </cim:RatioTapChangerTablePoint>
+    <cim:OperationalLimitSet rdf:ID="_TWT_PT_T_1_DEFAULT_OLS">
+        <cim:IdentifiedObject.name>DEFAULT</cim:IdentifiedObject.name>
+        <cim:OperationalLimitSet.Terminal rdf:resource="#_TWT_PT_T_1"/>
+    </cim:OperationalLimitSet>
+    <cim:CurrentLimit rdf:ID="_TWT_PT_T_1_DEFAULT_OLS_CurrentLimit_PATL_OLV">
+        <cim:IdentifiedObject.name>PATL</cim:IdentifiedObject.name>
+        <cim:CurrentLimit.value>1031</cim:CurrentLimit.value>
+        <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_TWT_PT_T_1_DEFAULT_OLS"/>
+        <cim:OperationalLimit.OperationalLimitType rdf:resource="#_PATL_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM"/>
+    </cim:CurrentLimit>
+    <cim:OperationalLimitSet rdf:ID="_TWT_PT_T_2_DEFAULT_OLS">
+        <cim:IdentifiedObject.name>DEFAULT</cim:IdentifiedObject.name>
+        <cim:OperationalLimitSet.Terminal rdf:resource="#_TWT_PT_T_2"/>
+    </cim:OperationalLimitSet>
+    <cim:CurrentLimit rdf:ID="_TWT_PT_T_2_DEFAULT_OLS_CurrentLimit_PATL_OLV">
+        <cim:IdentifiedObject.name>PATL</cim:IdentifiedObject.name>
+        <cim:CurrentLimit.value>1031</cim:CurrentLimit.value>
+        <cim:OperationalLimit.OperationalLimitSet rdf:resource="#_TWT_PT_T_2_DEFAULT_OLS"/>
+        <cim:OperationalLimit.OperationalLimitType rdf:resource="#_PATL_OLT_fourSubstations_N_EQUIPMENT_2017-06-25T16%3A43%3A00Z_1_1D__FM"/>
+    </cim:CurrentLimit>
+    <cim:DCConverterUnit rdf:ID="_HVDC1_DCLS_DCCU_1">
+        <cim:IdentifiedObject.name>HVDC1_1</cim:IdentifiedObject.name>
+        <cim:DCConverterUnit.operationMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#DCConverterOperatingModeKind.monopolarGroundReturn"/>
+        <cim:DCConverterUnit.Substation rdf:resource="#_S1"/>
+    </cim:DCConverterUnit>
+    <cim:DCNode rdf:ID="_HVDC1_DCLS_DCNODE_1">
+        <cim:IdentifiedObject.name>HVDC1_1</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC1_DCLS_DCCU_1"/>
+    </cim:DCNode>
+    <cim:DCNode rdf:ID="_HVDC1_DCLS_DCNODE_1G">
+        <cim:IdentifiedObject.name>HVDC1_1G</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC1_DCLS_DCCU_1"/>
+    </cim:DCNode>
+    <cim:DCConverterUnit rdf:ID="_HVDC1_DCLS_DCCU_2">
+        <cim:IdentifiedObject.name>HVDC1_2</cim:IdentifiedObject.name>
+        <cim:DCConverterUnit.operationMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#DCConverterOperatingModeKind.monopolarGroundReturn"/>
+        <cim:DCConverterUnit.Substation rdf:resource="#_S2"/>
+    </cim:DCConverterUnit>
+    <cim:DCNode rdf:ID="_HVDC1_DCLS_DCNODE_2">
+        <cim:IdentifiedObject.name>HVDC1_2</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC1_DCLS_DCCU_2"/>
+    </cim:DCNode>
+    <cim:DCNode rdf:ID="_HVDC1_DCLS_DCNODE_2G">
+        <cim:IdentifiedObject.name>HVDC1_2G</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC1_DCLS_DCCU_2"/>
+    </cim:DCNode>
+    <cim:DCGround rdf:ID="_HVDC1_DCLS_DCG_1G">
+        <cim:IdentifiedObject.name>HVDC1_1G</cim:IdentifiedObject.name>
+        <cim:DCGround.r>0</cim:DCGround.r>
+    </cim:DCGround>
+    <cim:DCGround rdf:ID="_HVDC1_DCLS_DCG_2G">
+        <cim:IdentifiedObject.name>HVDC1_2G</cim:IdentifiedObject.name>
+        <cim:DCGround.r>0</cim:DCGround.r>
+    </cim:DCGround>
+    <cim:DCTerminal rdf:ID="_HVDC1_DCLS_T_1">
+        <cim:IdentifiedObject.name>HVDC1 1</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC1"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:ID="_HVDC1_DCLS_DCT_1G">
+        <cim:IdentifiedObject.name>HVDC1 1G</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC1_DCLS_DCG_1G"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_1G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:ID="_HVDC1_DCLS_T_2">
+        <cim:IdentifiedObject.name>HVDC1 2</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC1"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:ID="_HVDC1_DCLS_DCT_2G">
+        <cim:IdentifiedObject.name>HVDC1 2G</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC1_DCLS_DCG_2G"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_2G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:CurveData rdf:ID="_VSC1_DCCS_0_RCC_CP">
+        <cim:CurveData.xvalue>-100</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-550</cim:CurveData.y1value>
+        <cim:CurveData.y2value>570</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_VSC1_DCCS_RCC"/>
+    </cim:CurveData>
+    <cim:CurveData rdf:ID="_VSC1_DCCS_1_RCC_CP">
+        <cim:CurveData.xvalue>100</cim:CurveData.xvalue>
+        <cim:CurveData.y1value>-550</cim:CurveData.y1value>
+        <cim:CurveData.y2value>570</cim:CurveData.y2value>
+        <cim:CurveData.Curve rdf:resource="#_VSC1_DCCS_RCC"/>
+    </cim:CurveData>
+    <cim:VsCapabilityCurve rdf:ID="_VSC1_DCCS_RCC">
+        <cim:IdentifiedObject.name>RCC_VSC1</cim:IdentifiedObject.name>
+        <cim:Curve.curveStyle rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CurveStyle.straightLineYValues"/>
+        <cim:Curve.xUnit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.W"/>
+        <cim:Curve.y1Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+        <cim:Curve.y2Unit rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitSymbol.VAr"/>
+    </cim:VsCapabilityCurve>
+    <cim:ACDCConverterDCTerminal rdf:ID="_VSC1_DCCS_ACDCCDCT_1">
+        <cim:IdentifiedObject.name>VSC1 2</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_VSC1"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_VSC1_DCCS_ACDCCDCT_2">
+        <cim:IdentifiedObject.name>VSC1 3</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_VSC1"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_1G"/>
+        <cim:ACDCTerminal.sequenceNumber>3</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_VSC2_DCCS_ACDCCDCT_1">
+        <cim:IdentifiedObject.name>VSC2 2</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_VSC2"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_VSC2_DCCS_ACDCCDCT_2">
+        <cim:IdentifiedObject.name>VSC2 3</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_VSC2"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC1_DCLS_DCNODE_2G"/>
+        <cim:ACDCTerminal.sequenceNumber>3</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCLineSegment rdf:ID="_HVDC1">
+        <cim:IdentifiedObject.name>HVDC1</cim:IdentifiedObject.name>
+        <cim:DCLineSegment.resistance>1</cim:DCLineSegment.resistance>
+    </cim:DCLineSegment>
+    <cim:VsConverter rdf:ID="_VSC1">
+        <cim:IdentifiedObject.name>VSC1</cim:IdentifiedObject.name>
+        <cim:ACDCConverter.ratedUdc>400</cim:ACDCConverter.ratedUdc>
+        <cim:ACDCConverter.idleLoss>0</cim:ACDCConverter.idleLoss>
+        <cim:ACDCConverter.switchingLoss>0</cim:ACDCConverter.switchingLoss>
+        <cim:ACDCConverter.resistiveLoss>0</cim:ACDCConverter.resistiveLoss>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_HVDC1_DCLS_DCCU_1"/>
+        <cim:VsConverter.CapabilityCurve rdf:resource="#_VSC1_DCCS_RCC"/>
+    </cim:VsConverter>
+    <cim:VsConverter rdf:ID="_VSC2">
+        <cim:IdentifiedObject.name>VSC2</cim:IdentifiedObject.name>
+        <cim:ACDCConverter.ratedUdc>400</cim:ACDCConverter.ratedUdc>
+        <cim:ACDCConverter.idleLoss>0</cim:ACDCConverter.idleLoss>
+        <cim:ACDCConverter.switchingLoss>0</cim:ACDCConverter.switchingLoss>
+        <cim:ACDCConverter.resistiveLoss>0</cim:ACDCConverter.resistiveLoss>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_HVDC1_DCLS_DCCU_2"/>
+    </cim:VsConverter>
+    <cim:DCConverterUnit rdf:ID="_HVDC2_DCLS_DCCU_1">
+        <cim:IdentifiedObject.name>HVDC2_1</cim:IdentifiedObject.name>
+        <cim:DCConverterUnit.operationMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#DCConverterOperatingModeKind.monopolarGroundReturn"/>
+        <cim:DCConverterUnit.Substation rdf:resource="#_S1"/>
+    </cim:DCConverterUnit>
+    <cim:DCNode rdf:ID="_HVDC2_DCLS_DCNODE_1">
+        <cim:IdentifiedObject.name>HVDC2_1</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC2_DCLS_DCCU_1"/>
+    </cim:DCNode>
+    <cim:DCNode rdf:ID="_HVDC2_DCLS_DCNODE_1G">
+        <cim:IdentifiedObject.name>HVDC2_1G</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC2_DCLS_DCCU_1"/>
+    </cim:DCNode>
+    <cim:DCConverterUnit rdf:ID="_HVDC2_DCLS_DCCU_2">
+        <cim:IdentifiedObject.name>HVDC2_2</cim:IdentifiedObject.name>
+        <cim:DCConverterUnit.operationMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#DCConverterOperatingModeKind.monopolarGroundReturn"/>
+        <cim:DCConverterUnit.Substation rdf:resource="#_S3"/>
+    </cim:DCConverterUnit>
+    <cim:DCNode rdf:ID="_HVDC2_DCLS_DCNODE_2">
+        <cim:IdentifiedObject.name>HVDC2_2</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC2_DCLS_DCCU_2"/>
+    </cim:DCNode>
+    <cim:DCNode rdf:ID="_HVDC2_DCLS_DCNODE_2G">
+        <cim:IdentifiedObject.name>HVDC2_2G</cim:IdentifiedObject.name>
+        <cim:DCNode.DCEquipmentContainer rdf:resource="#_HVDC2_DCLS_DCCU_2"/>
+    </cim:DCNode>
+    <cim:DCGround rdf:ID="_HVDC2_DCLS_DCG_1G">
+        <cim:IdentifiedObject.name>HVDC2_1G</cim:IdentifiedObject.name>
+        <cim:DCGround.r>0</cim:DCGround.r>
+    </cim:DCGround>
+    <cim:DCGround rdf:ID="_HVDC2_DCLS_DCG_2G">
+        <cim:IdentifiedObject.name>HVDC2_2G</cim:IdentifiedObject.name>
+        <cim:DCGround.r>0</cim:DCGround.r>
+    </cim:DCGround>
+    <cim:DCTerminal rdf:ID="_HVDC2_DCLS_T_1">
+        <cim:IdentifiedObject.name>HVDC2 1</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC2"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:ID="_HVDC2_DCLS_DCT_1G">
+        <cim:IdentifiedObject.name>HVDC2 1G</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC2_DCLS_DCG_1G"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_1G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:ID="_HVDC2_DCLS_T_2">
+        <cim:IdentifiedObject.name>HVDC2 2</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC2"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:ID="_HVDC2_DCLS_DCT_2G">
+        <cim:IdentifiedObject.name>HVDC2 2G</cim:IdentifiedObject.name>
+        <cim:DCTerminal.DCConductingEquipment rdf:resource="#_HVDC2_DCLS_DCG_2G"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_2G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_LCC1_DCCS_ACDCCDCT_1">
+        <cim:IdentifiedObject.name>LCC1 2</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_LCC1"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_LCC1_DCCS_ACDCCDCT_2">
+        <cim:IdentifiedObject.name>LCC1 3</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_LCC1"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_1G"/>
+        <cim:ACDCTerminal.sequenceNumber>3</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_LCC2_DCCS_ACDCCDCT_1">
+        <cim:IdentifiedObject.name>LCC2 2</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_LCC2"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:ID="_LCC2_DCCS_ACDCCDCT_2">
+        <cim:IdentifiedObject.name>LCC2 3</cim:IdentifiedObject.name>
+        <cim:ACDCConverterDCTerminal.DCConductingEquipment rdf:resource="#_LCC2"/>
+        <cim:DCBaseTerminal.DCNode rdf:resource="#_HVDC2_DCLS_DCNODE_2G"/>
+        <cim:ACDCTerminal.sequenceNumber>3</cim:ACDCTerminal.sequenceNumber>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCLineSegment rdf:ID="_HVDC2">
+        <cim:IdentifiedObject.name>HVDC2</cim:IdentifiedObject.name>
+        <cim:DCLineSegment.resistance>1</cim:DCLineSegment.resistance>
+    </cim:DCLineSegment>
+    <cim:CsConverter rdf:ID="_LCC1">
+        <cim:IdentifiedObject.name>LCC1</cim:IdentifiedObject.name>
+        <cim:ACDCConverter.ratedUdc>400</cim:ACDCConverter.ratedUdc>
+        <cim:ACDCConverter.idleLoss>0</cim:ACDCConverter.idleLoss>
+        <cim:ACDCConverter.switchingLoss>0</cim:ACDCConverter.switchingLoss>
+        <cim:ACDCConverter.resistiveLoss>0</cim:ACDCConverter.resistiveLoss>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_HVDC2_DCLS_DCCU_1"/>
+    </cim:CsConverter>
+    <cim:CsConverter rdf:ID="_LCC2">
+        <cim:IdentifiedObject.name>LCC2</cim:IdentifiedObject.name>
+        <cim:ACDCConverter.ratedUdc>400</cim:ACDCConverter.ratedUdc>
+        <cim:ACDCConverter.idleLoss>0</cim:ACDCConverter.idleLoss>
+        <cim:ACDCConverter.switchingLoss>0</cim:ACDCConverter.switchingLoss>
+        <cim:ACDCConverter.resistiveLoss>0</cim:ACDCConverter.resistiveLoss>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_HVDC2_DCLS_DCCU_2"/>
+    </cim:CsConverter>
+</rdf:RDF>

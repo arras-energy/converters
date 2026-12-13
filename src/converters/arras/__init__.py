@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, dynawo, cyme, synergee, dew
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, dynawo, cim, cyme, synergee, dew
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -42,6 +42,8 @@ Formats
 | `iidm` | `.iidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (XML) |
 | `jiidm` | `.jiidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (JSON) |
 | `dynawo` | `.jobs` | `converters.arras.dynawo` | ✔ | — | Dynawo job: its IIDM network, as `module pypower` objects (dynamic models are listed in the notes) |
+| `cim` | `.xml` | `converters.arras.cim` | ✔ | — | CIM network: CGMES profiles (with the other profile files of the model beside it), as `module pypower` objects, or a distribution CIM file (CIMHub, GridAPPS-D), as `module powerflow` objects |
+| `cgmes` | `.zip` | `converters.arras.cim` | ✔ | — | CIM network: an archive of CGMES profiles (or distribution CIM files) |
 | `mdb` | `.mdb` | `converters.arras.cyme` | ✔ | — | CYME (CYMDIST) network database, as `module powerflow` objects |
 | `synergee` | `.mdb` | `converters.arras.synergee` | ✔ | — | SynerGEE (Synergi Electric) model database and its equipment warehouse, as `module powerflow` objects |
 | `dew` | `.dew` | `converters.arras.dew` | ✔ | — | EDD DEW/ISM model file with its equipment database (`.xlsx`), as `module powerflow` objects |
@@ -69,7 +71,7 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
    that was not converted for RAW, EPC, AUX, PY, MATPOWER, pandapower,
-   IIDM, Dynawo, CYME, SynerGEE, and DEW files.
+   IIDM, Dynawo, CIM, CYME, SynerGEE, and DEW files.
 
 What is not promised
 --------------------
@@ -99,7 +101,10 @@ What is not promised
   PowSyBl; element ids are not kept (`converters.arras.powsybl`). A
   Dynawo job gives only its network: dynamic models and their parameters
   are not converted (`converters.arras.dynawo`).
-- RAW, EPC, AUX, PY, MATPOWER, pandapower, IIDM, and Dynawo files need `module pypower`, which the `arras-pypower`
+- CGMES networks become `module pypower` objects through IIDM's grid
+  model; distribution CIM networks become `module powerflow` objects
+  (`converters.arras.cim`).
+- RAW, EPC, AUX, PY, MATPOWER, pandapower, IIDM, Dynawo, and CGMES files need `module pypower`, which the `arras-pypower`
   distribution provides; `Model.load_module()` installs it when no
   installed package provides it and `Model.module_installer` is set.
 
@@ -126,6 +131,8 @@ flowchart LR
     PP[".json (pandapower)"] --> pandapower[converters.arras.pandapower] --> P
     IIDM[".xiidm .iidm .jiidm"] --> powsybl[converters.arras.powsybl] --> P
     JOBS[".jobs + .iidm (Dynawo)"] --> dynawo[converters.arras.dynawo] --> P
+    CGMES[".xml .zip (CGMES)"] --> cim[converters.arras.cim] --> P
+    CIMD[".xml (distribution CIM)"] --> cim --> M
     MDB[".mdb (CYME)"] --> cyme[converters.arras.cyme] --> M
     SYN[".mdb (SynerGEE)"] --> synergee[converters.arras.synergee] --> M
     DEW[".dew + .xlsx (DEW)"] --> dew[converters.arras.dew] --> M
@@ -156,7 +163,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, dynawo, cyme, synergee, dew
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, dynawo, cim, cyme, synergee, dew
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -171,6 +178,8 @@ FORMATS = {
     "iidm": {"extension": ".iidm", "module": powsybl, "read": powsybl.read, "write": None},
     "jiidm": {"extension": ".jiidm", "module": powsybl, "read": powsybl.read, "write": None},
     "dynawo": {"extension": ".jobs", "module": dynawo, "read": dynawo.read, "write": None},
+    "cim": {"extension": ".xml", "module": cim, "read": cim.read, "write": None},
+    "cgmes": {"extension": ".zip", "module": cim, "read": cim.read, "write": None},
     "mdb": {"extension": ".mdb", "module": cyme, "read": cyme.read, "write": None},
     "synergee": {"extension": ".mdb", "module": synergee, "read": synergee.read, "write": None},
     "dew": {"extension": ".dew", "module": dew, "read": dew.read, "write": None},
@@ -179,7 +188,7 @@ FORMATS = {
 (`None` when the format cannot be written); `format_of()` takes the first
 format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "powsybl", "dynawo", "cyme", "synergee", "dew", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "powsybl", "dynawo", "cim", "cyme", "synergee", "dew", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -213,8 +222,8 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     Returns
     -------
     - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, PY,
-      MATPOWER, pandapower, IIDM, Dynawo, CYME, SynerGEE, and DEW), else
-      `None`
+      MATPOWER, pandapower, IIDM, Dynawo, CIM, CYME, SynerGEE, and DEW),
+      else `None`
 
     Exceptions
     ----------
@@ -254,7 +263,7 @@ def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable
     ----------
     - `arras.model.ModelError`: the format is not supported or cannot be
       written (`raw`, `epc`, `aux`, `pandapower`, `xiidm`, `iidm`, `jiidm`,
-      `dynawo`, `mdb`, `synergee`, `dew`)
+      `dynawo`, `cim`, `cgmes`, `mdb`, `synergee`, `dew`)
     """
     fmt, spec = _spec(file, format)
     if spec["write"] is None:

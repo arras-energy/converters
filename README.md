@@ -23,6 +23,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | pandapower network | `.json` | `converters.arras.pandapower` | ✔ | |
 | PowSyBl IIDM network (XML or JSON) | `.xiidm` `.iidm` `.jiidm` | `converters.arras.powsybl` | ✔ | |
 | Dynawo job (its IIDM network) | `.jobs` | `converters.arras.dynawo` | ✔ | |
+| CIM network: CGMES profiles, or distribution CIM (CIMHub, GridAPPS-D) | `.xml` `.zip` | `converters.arras.cim` | ✔ | |
 | CYME (CYMDIST) network database | `.mdb` | `converters.arras.cyme` | ✔ | |
 | SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
 | EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
@@ -33,9 +34,9 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
     ca.read(m, "case14.py")        # the extension gives the format
     ca.write(m, "case14.glm")
 
-RAW, EPC, AUX, PY, MATPOWER, pandapower, IIDM, and Dynawo files become `module pypower` objects, which need the
+RAW, EPC, AUX, PY, MATPOWER, pandapower, IIDM, Dynawo, and CGMES files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)
-distribution. CYME and SynerGEE databases become `module powerflow`
+distribution. CYME and SynerGEE databases (and distribution CIM files) become `module powerflow`
 objects, which need the
 [`arras-powerflow`](https://github.com/arras-energy/arras-powerflow)
 distribution; they are read with the pure-Python `access-parser` package

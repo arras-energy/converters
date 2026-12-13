@@ -1,0 +1,805 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:ieee14cdf_N_EQUIPMENT_1993-08-19T00:00:00Z_1_1D__FM">
+        <md:Model.scenarioTime>1993-08-19T00:00:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>EQ Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.profile>http://entsoe.eu/CIM/EquipmentCore/3/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:Terminal rdf:ID="_L10-11-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L10-11-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L10-11-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L10-11-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L10-11-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L10-11-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L13-14-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L13-14-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L13-14-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L13-14-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L13-14-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L13-14-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L1-2-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L1-2-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L1-2-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L1-2-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L1-2-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L1-2-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L4-5-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L4-5-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L4-5-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L4-5-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L4-5-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L4-5-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B9-SH_SC_T_1">
+        <cim:IdentifiedObject.name>B9-SH</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B9-SH"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B11-L_EC_T_1">
+        <cim:IdentifiedObject.name>B11-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B11-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L6-12-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L6-12-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L6-12-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L6-12-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L6-12-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L6-12-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B13-L_EC_T_1">
+        <cim:IdentifiedObject.name>B13-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B13-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B9-L_EC_T_1">
+        <cim:IdentifiedObject.name>B9-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B9-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B5-L_EC_T_1">
+        <cim:IdentifiedObject.name>B5-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B5-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B3-L_EC_T_1">
+        <cim:IdentifiedObject.name>B3-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B3-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L2-5-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L2-5-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L2-5-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L2-5-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L2-5-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L2-5-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B3-G_SM_T_1">
+        <cim:IdentifiedObject.name>B3-G</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B3-G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L2-3-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L2-3-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L2-3-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L2-3-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L2-3-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L2-3-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L7-8-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L7-8-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L7-8-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L7-8-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L7-8-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L7-8-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B1-G_SM_T_1">
+        <cim:IdentifiedObject.name>B1-G</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B1-G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_T5-6-1_PT_T_1">
+        <cim:IdentifiedObject.name>T5-6-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_T5-6-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_T5-6-1_PT_T_2">
+        <cim:IdentifiedObject.name>T5-6-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_T5-6-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L9-14-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L9-14-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L9-14-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L9-14-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L9-14-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L9-14-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L1-5-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L1-5-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L1-5-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L1-5-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L1-5-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L1-5-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L9-10-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L9-10-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L9-10-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L9-10-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L9-10-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L9-10-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L6-11-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L6-11-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L6-11-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L6-11-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L6-11-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L6-11-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B10-L_EC_T_1">
+        <cim:IdentifiedObject.name>B10-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B10-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L6-13-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L6-13-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L6-13-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L6-13-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L6-13-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L6-13-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B12-L_EC_T_1">
+        <cim:IdentifiedObject.name>B12-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B12-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B14-L_EC_T_1">
+        <cim:IdentifiedObject.name>B14-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B14-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L3-4-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L3-4-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L3-4-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L3-4-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L3-4-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L3-4-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_T4-7-1_PT_T_1">
+        <cim:IdentifiedObject.name>T4-7-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_T4-7-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_T4-7-1_PT_T_2">
+        <cim:IdentifiedObject.name>T4-7-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_T4-7-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L12-13-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L12-13-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L12-13-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L12-13-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L12-13-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L12-13-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B6-L_EC_T_1">
+        <cim:IdentifiedObject.name>B6-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B6-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B8-G_SM_T_1">
+        <cim:IdentifiedObject.name>B8-G</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B8-G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B4-L_EC_T_1">
+        <cim:IdentifiedObject.name>B4-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B4-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B6-G_SM_T_1">
+        <cim:IdentifiedObject.name>B6-G</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B6-G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B2-L_EC_T_1">
+        <cim:IdentifiedObject.name>B2-L</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B2-L"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_B2-G_SM_T_1">
+        <cim:IdentifiedObject.name>B2-G</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_B2-G"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L2-4-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L2-4-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L2-4-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L2-4-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L2-4-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L2-4-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L7-9-1_ACLS_T_1">
+        <cim:IdentifiedObject.name>L7-9-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L7-9-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_L7-9-1_ACLS_T_2">
+        <cim:IdentifiedObject.name>L7-9-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_L7-9-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_T4-9-1_PT_T_1">
+        <cim:IdentifiedObject.name>T4-9-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_T4-9-1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_T4-9-1_PT_T_2">
+        <cim:IdentifiedObject.name>T4-9-1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_T4-9-1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:GeographicalRegion rdf:ID="_default+region_GR">
+        <cim:IdentifiedObject.name>default region</cim:IdentifiedObject.name>
+    </cim:GeographicalRegion>
+    <cim:SubGeographicalRegion rdf:ID="_default+region_SGR">
+        <cim:IdentifiedObject.name>default region</cim:IdentifiedObject.name>
+        <cim:SubGeographicalRegion.Region rdf:resource="#_default+region_GR"/>
+    </cim:SubGeographicalRegion>
+    <cim:Substation rdf:ID="_S1">
+        <cim:IdentifiedObject.name>S1</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S10">
+        <cim:IdentifiedObject.name>S10</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S11">
+        <cim:IdentifiedObject.name>S11</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S12">
+        <cim:IdentifiedObject.name>S12</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S13">
+        <cim:IdentifiedObject.name>S13</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S14">
+        <cim:IdentifiedObject.name>S14</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S2">
+        <cim:IdentifiedObject.name>S2</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S3">
+        <cim:IdentifiedObject.name>S3</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S4">
+        <cim:IdentifiedObject.name>S4</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S5">
+        <cim:IdentifiedObject.name>S5</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_S8">
+        <cim:IdentifiedObject.name>S8</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_default+region_SGR"/>
+    </cim:Substation>
+    <cim:BaseVoltage rdf:ID="_12_BV">
+        <cim:IdentifiedObject.name>12</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>12</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:BaseVoltage rdf:ID="_135_BV">
+        <cim:IdentifiedObject.name>135</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>135</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:BaseVoltage rdf:ID="_14_BV">
+        <cim:IdentifiedObject.name>14</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>14</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:BaseVoltage rdf:ID="_20_BV">
+        <cim:IdentifiedObject.name>20</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>20</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:VoltageLevel rdf:ID="_VL1">
+        <cim:IdentifiedObject.name>VL1</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S1"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL2">
+        <cim:IdentifiedObject.name>VL2</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S2"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL3">
+        <cim:IdentifiedObject.name>VL3</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S3"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL4">
+        <cim:IdentifiedObject.name>VL4</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S4"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL5">
+        <cim:IdentifiedObject.name>VL5</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S5"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL6">
+        <cim:IdentifiedObject.name>VL6</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S5"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL7">
+        <cim:IdentifiedObject.name>VL7</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S4"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_14_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL8">
+        <cim:IdentifiedObject.name>VL8</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S8"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_20_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL9">
+        <cim:IdentifiedObject.name>VL9</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S4"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL10">
+        <cim:IdentifiedObject.name>VL10</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S10"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL11">
+        <cim:IdentifiedObject.name>VL11</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S11"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL12">
+        <cim:IdentifiedObject.name>VL12</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S12"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL13">
+        <cim:IdentifiedObject.name>VL13</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S13"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VL14">
+        <cim:IdentifiedObject.name>VL14</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_S14"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:VoltageLevel>
+    <cim:EnergyConsumer rdf:ID="_B2-L">
+        <cim:IdentifiedObject.name>B2-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL2"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B3-L">
+        <cim:IdentifiedObject.name>B3-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL3"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B4-L">
+        <cim:IdentifiedObject.name>B4-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL4"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B5-L">
+        <cim:IdentifiedObject.name>B5-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL5"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B6-L">
+        <cim:IdentifiedObject.name>B6-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL6"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B9-L">
+        <cim:IdentifiedObject.name>B9-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL9"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B10-L">
+        <cim:IdentifiedObject.name>B10-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL10"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B11-L">
+        <cim:IdentifiedObject.name>B11-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL11"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B12-L">
+        <cim:IdentifiedObject.name>B12-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL12"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B13-L">
+        <cim:IdentifiedObject.name>B13-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL13"/>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:ID="_B14-L">
+        <cim:IdentifiedObject.name>B14-L</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL14"/>
+    </cim:EnergyConsumer>
+    <cim:RegulatingControl rdf:ID="_B1-G_RC">
+        <cim:IdentifiedObject.name>RC_B1-G</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_B1-G_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:SynchronousMachine rdf:ID="_B1-G">
+        <cim:IdentifiedObject.name>B1-G</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL1"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_B1-G_GU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_B1-G_RC"/>
+        <cim:SynchronousMachine.minQ>-340282300000000000000000000000000000000</cim:SynchronousMachine.minQ>
+        <cim:SynchronousMachine.maxQ>340282300000000000000000000000000000000</cim:SynchronousMachine.maxQ>
+        <cim:RotatingMachine.ratedS>3.402823E38</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generatorOrMotor"/>
+    </cim:SynchronousMachine>
+    <cim:GeneratingUnit rdf:ID="_B1-G_GU">
+        <cim:IdentifiedObject.name>GU_B1-G</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>-9999</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>9999</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>232.4</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S1"/>
+    </cim:GeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_B2-G_RC">
+        <cim:IdentifiedObject.name>RC_B2-G</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_B2-G_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:SynchronousMachine rdf:ID="_B2-G">
+        <cim:IdentifiedObject.name>B2-G</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL2"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_B2-G_GU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_B2-G_RC"/>
+        <cim:SynchronousMachine.minQ>-40</cim:SynchronousMachine.minQ>
+        <cim:SynchronousMachine.maxQ>50</cim:SynchronousMachine.maxQ>
+        <cim:RotatingMachine.ratedS>9999</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generatorOrMotor"/>
+    </cim:SynchronousMachine>
+    <cim:GeneratingUnit rdf:ID="_B2-G_GU">
+        <cim:IdentifiedObject.name>GU_B2-G</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>-9999</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>9999</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>40</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S2"/>
+    </cim:GeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_B3-G_RC">
+        <cim:IdentifiedObject.name>RC_B3-G</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_B3-G_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:SynchronousMachine rdf:ID="_B3-G">
+        <cim:IdentifiedObject.name>B3-G</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL3"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_B3-G_GU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_B3-G_RC"/>
+        <cim:SynchronousMachine.minQ>0</cim:SynchronousMachine.minQ>
+        <cim:SynchronousMachine.maxQ>40</cim:SynchronousMachine.maxQ>
+        <cim:RotatingMachine.ratedS>9999</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generatorOrMotor"/>
+    </cim:SynchronousMachine>
+    <cim:GeneratingUnit rdf:ID="_B3-G_GU">
+        <cim:IdentifiedObject.name>GU_B3-G</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>-9999</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>9999</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>0</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S3"/>
+    </cim:GeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_B6-G_RC">
+        <cim:IdentifiedObject.name>RC_B6-G</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_B6-G_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:SynchronousMachine rdf:ID="_B6-G">
+        <cim:IdentifiedObject.name>B6-G</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL6"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_B6-G_GU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_B6-G_RC"/>
+        <cim:SynchronousMachine.minQ>-6</cim:SynchronousMachine.minQ>
+        <cim:SynchronousMachine.maxQ>24</cim:SynchronousMachine.maxQ>
+        <cim:RotatingMachine.ratedS>9999</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generatorOrMotor"/>
+    </cim:SynchronousMachine>
+    <cim:GeneratingUnit rdf:ID="_B6-G_GU">
+        <cim:IdentifiedObject.name>GU_B6-G</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>-9999</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>9999</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>0</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S5"/>
+    </cim:GeneratingUnit>
+    <cim:RegulatingControl rdf:ID="_B8-G_RC">
+        <cim:IdentifiedObject.name>RC_B8-G</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_B8-G_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:SynchronousMachine rdf:ID="_B8-G">
+        <cim:IdentifiedObject.name>B8-G</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL8"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_B8-G_GU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_B8-G_RC"/>
+        <cim:SynchronousMachine.minQ>-6</cim:SynchronousMachine.minQ>
+        <cim:SynchronousMachine.maxQ>24</cim:SynchronousMachine.maxQ>
+        <cim:RotatingMachine.ratedS>9999</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generatorOrMotor"/>
+    </cim:SynchronousMachine>
+    <cim:GeneratingUnit rdf:ID="_B8-G_GU">
+        <cim:IdentifiedObject.name>GU_B8-G</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>-9999</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>9999</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>0</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S8"/>
+    </cim:GeneratingUnit>
+    <cim:LinearShuntCompensator rdf:ID="_B9-SH">
+        <cim:IdentifiedObject.name>B9-SH</cim:IdentifiedObject.name>
+        <cim:ShuntCompensator.normalSections>1</cim:ShuntCompensator.normalSections>
+        <cim:ShuntCompensator.maximumSections>1</cim:ShuntCompensator.maximumSections>
+        <cim:ShuntCompensator.nomU>12</cim:ShuntCompensator.nomU>
+        <cim:LinearShuntCompensator.bPerSection>0.13194444444444</cim:LinearShuntCompensator.bPerSection>
+        <cim:LinearShuntCompensator.gPerSection>0</cim:LinearShuntCompensator.gPerSection>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VL9"/>
+    </cim:LinearShuntCompensator>
+    <cim:ACLineSegment rdf:ID="_L1-2-1">
+        <cim:IdentifiedObject.name>L1-2-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>3.532005</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>10.7837325</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.00028971193416</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L1-5-1">
+        <cim:IdentifiedObject.name>L1-5-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>9.8469675</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>40.64904</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.00026995884774</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L2-3-1">
+        <cim:IdentifiedObject.name>L2-3-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>8.5639275</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>36.0800325</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.00024032921811</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L2-4-1">
+        <cim:IdentifiedObject.name>L2-4-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>10.5905475</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>32.13432</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.0001865569273</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L2-5-1">
+        <cim:IdentifiedObject.name>L2-5-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>10.3791375</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>31.68963</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.00018984910837</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L3-4-1">
+        <cim:IdentifiedObject.name>L3-4-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>12.2125725</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>31.17021749999999</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.00007023319616</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L4-5-1">
+        <cim:IdentifiedObject.name>L4-5-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>2.4330375</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>7.6745475</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L6-11-1">
+        <cim:IdentifiedObject.name>L6-11-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.1367712</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.286416</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L6-12-1">
+        <cim:IdentifiedObject.name>L6-12-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.1769904</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.3683664</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L6-13-1">
+        <cim:IdentifiedObject.name>L6-13-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.095256</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.1875888</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L7-8-1">
+        <cim:IdentifiedObject.name>L7-8-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.49322</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>-0.26067764602293</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_20_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L7-9-1">
+        <cim:IdentifiedObject.name>L7-9-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.1848168</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>-0.12882770294434</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_14_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L9-10-1">
+        <cim:IdentifiedObject.name>L9-10-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.0458064</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.12168</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L9-14-1">
+        <cim:IdentifiedObject.name>L9-14-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.1830384</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.3893472</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L10-11-1">
+        <cim:IdentifiedObject.name>L10-11-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.118152</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.2765808</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L12-13-1">
+        <cim:IdentifiedObject.name>L12-13-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.3181248</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.2878272</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_L13-14-1">
+        <cim:IdentifiedObject.name>L13-14-1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>0.2461392</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>0.5011488</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:ACLineSegment>
+    <cim:PowerTransformer rdf:ID="_T4-7-1">
+        <cim:IdentifiedObject.name>T4-7-1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4"/>
+    </cim:PowerTransformer>
+    <cim:PowerTransformerEnd rdf:ID="_T4-7-1_TW1">
+        <cim:IdentifiedObject.name>T4-7-1_1</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>1</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>36.45363298608</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>132.03</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_T4-7-1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_T4-7-1_PT_T_1"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformerEnd rdf:ID="_T4-7-1_TW2">
+        <cim:IdentifiedObject.name>T4-7-1_2</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>2</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>14</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_T4-7-1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_T4-7-1_PT_T_2"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_14_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformer rdf:ID="_T4-9-1">
+        <cim:IdentifiedObject.name>T4-9-1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S4"/>
+    </cim:PowerTransformer>
+    <cim:PowerTransformerEnd rdf:ID="_T4-9-1_TW1">
+        <cim:IdentifiedObject.name>T4-9-1_1</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>1</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>95.17665970660498</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>130.815</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_T4-9-1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_T4-9-1_PT_T_1"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformerEnd rdf:ID="_T4-9-1_TW2">
+        <cim:IdentifiedObject.name>T4-9-1_2</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>2</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>12</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_T4-9-1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_T4-9-1_PT_T_2"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformer rdf:ID="_T5-6-1">
+        <cim:IdentifiedObject.name>T5-6-1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_S5"/>
+    </cim:PowerTransformer>
+    <cim:PowerTransformerEnd rdf:ID="_T5-6-1_TW1">
+        <cim:IdentifiedObject.name>T5-6-1_1</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>1</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>39.89646058248002</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>125.82000000000001</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_T5-6-1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_T5-6-1_PT_T_1"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_135_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformerEnd rdf:ID="_T5-6-1_TW2">
+        <cim:IdentifiedObject.name>T5-6-1_2</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>2</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>12</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_T5-6-1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_T5-6-1_PT_T_2"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_12_BV"/>
+    </cim:PowerTransformerEnd>
+</rdf:RDF>
