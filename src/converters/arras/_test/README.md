@@ -5,7 +5,7 @@ Run from the repository root:
     pip install -e ".[test]"
     pip install --no-deps "arras @ git+https://github.com/arras-energy/arras" \
         "arras-pypower @ git+https://github.com/arras-energy/arras-pypower" \
-        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, MATPOWER, and pandapower tests; arras-powerflow: CYME, SynerGEE, and DEW tests
+        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, MATPOWER, pandapower, and IIDM tests; arras-powerflow: CYME, SynerGEE, and DEW tests
     pip install flask numpy scipy pandas "pypower8 @ git+https://github.com/eudoxys/pypower8"   # their other requirements
     pytest src/converters/arras/_test
 
@@ -31,6 +31,7 @@ of every module in the module registry.
 | `test_gldjson.py` | `converters.arras.gldjson`: JSON sections, `FSO_MINIMAL`, round trip from a file, text, and dict, same output as `Model.to_json()` and `Model.write_json()`, errors |
 | `test_ppcase.py` | `converters.arras.ppcase` and `_pypower`: IEEE 14-bus case, round trip of every table (with `gencost` and `dcline`) through PY and GLM, bus numbers filled from references, the case file is never run, errors |
 | `test_matpower.py` | `converters.arras.matpower` and `_matpower`: MATPOWER's IEEE 14-bus case against `case14.py` and its power flow against PYPOWER's (with `pypower8`), a case with DC lines, a version 1 case (column defaults, `Inf`, commas, continuation lines, arithmetic, statements not run), comments and block comments, notes, round trip through MATPOWER and GLM, `.m` format, errors |
+| `test_powsybl.py` | `converters.arras.powsybl` and `_iidm`: six IIDM networks (XML 1.0 and 1.18, JSON) from `data/make_iidm.py`, their PYPOWER power flows (with `pypower8`) against the OpenLoadFlow voltages in the files (within 2e-6 pu and 2e-5 degrees, 0.01 degrees in an island whose OpenLoadFlow slack has no regulating generator); bus-breaker and node-breaker buses, lines, two- and three-winding transformers, phase shifters, magnetizing admittance, generators, SVCs, batteries, linear and non-linear shunts, boundary and tie lines, VSC and LCC HVDC lines, islands and slack buses, remote regulation, notes, XML and JSON layouts, `.xiidm`/`.iidm`/`.jiidm` formats, errors |
 | `test_psse.py` | `converters.arras.psse`: IEEE 14-bus (revision 33) and a revision 35 case, round trip through GLM, errors |
 | `test_pslf.py` | `converters.arras.pslf` and `_pslf`: IEEE 14-bus EPC case against `case14.py`, a case with every converted record type with values worked out by hand, continuation lines and header counts, round trip through GLM, errors |
 | `test_powerworld.py` | `converters.arras.powerworld`: IEEE 14-bus (legacy headers) read to the same tables as `case14.py`, a concise-header case (split sections, wrapped records, `same`, transformer-base impedances and taps, breakers, remote regulation, SUBDATA and SCRIPT skipped), round trip through GLM, errors |

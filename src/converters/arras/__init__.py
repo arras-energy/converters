@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, cyme, synergee, dew
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, cyme, synergee, dew
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -38,6 +38,9 @@ Formats
 | `py` | `.py` | `converters.arras.ppcase` | ✔ | ✔ | PYPOWER case file, as `module pypower` objects |
 | `matpower` | `.m` | `converters.arras.matpower` | ✔ | ✔ | MATPOWER case file (versions 1 and 2), as `module pypower` objects |
 | `pandapower` | `.json` | `converters.arras.pandapower` | ✔ | — | pandapower network (`pandapower.to_json()`), as `module pypower` objects |
+| `xiidm` | `.xiidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (XML), as `module pypower` objects |
+| `iidm` | `.iidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (XML) |
+| `jiidm` | `.jiidm` | `converters.arras.powsybl` | ✔ | — | PowSyBl IIDM network (JSON) |
 | `mdb` | `.mdb` | `converters.arras.cyme` | ✔ | — | CYME (CYMDIST) network database, as `module powerflow` objects |
 | `synergee` | `.mdb` | `converters.arras.synergee` | ✔ | — | SynerGEE (Synergi Electric) model database and its equipment warehouse, as `module powerflow` objects |
 | `dew` | `.dew` | `converters.arras.dew` | ✔ | — | EDD DEW/ISM model file with its equipment database (`.xlsx`), as `module powerflow` objects |
@@ -65,7 +68,7 @@ Given a model and a file, `read()` and `write()` are expected to satisfy:
    catch the same exception.
 5. `read()` returns `None` for GLM and JSON, and the list of notes on data
    that was not converted for RAW, EPC, AUX, PY, MATPOWER, pandapower,
-   CYME, SynerGEE, and DEW files.
+   IIDM, CYME, SynerGEE, and DEW files.
 
 What is not promised
 --------------------
@@ -91,7 +94,9 @@ What is not promised
   written by DEW (`converters.arras.dew`).
 - MATPOWER case files are parsed, not run: only literal assignments are
   read (`converters.arras.matpower`).
-- RAW, EPC, AUX, PY, MATPOWER, and pandapower files need `module pypower`, which the `arras-pypower`
+- IIDM networks are read from XML or JSON (not binary IIDM) without
+  PowSyBl; element ids are not kept (`converters.arras.powsybl`).
+- RAW, EPC, AUX, PY, MATPOWER, pandapower, and IIDM files need `module pypower`, which the `arras-pypower`
   distribution provides; `Model.load_module()` installs it when no
   installed package provides it and `Model.module_installer` is set.
 
@@ -116,6 +121,7 @@ flowchart LR
     PY[".py"] <--> ppcase[converters.arras.ppcase] <--> P
     MAT[".m"] <--> matpower[converters.arras.matpower] <--> P
     PP[".json (pandapower)"] --> pandapower[converters.arras.pandapower] --> P
+    IIDM[".xiidm .iidm .jiidm"] --> powsybl[converters.arras.powsybl] --> P
     MDB[".mdb (CYME)"] --> cyme[converters.arras.cyme] --> M
     SYN[".mdb (SynerGEE)"] --> synergee[converters.arras.synergee] --> M
     DEW[".dew + .xlsx (DEW)"] --> dew[converters.arras.dew] --> M
@@ -146,7 +152,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, cyme, synergee, dew
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, powsybl, cyme, synergee, dew
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -157,6 +163,9 @@ FORMATS = {
     "py": {"extension": ".py", "module": ppcase, "read": ppcase.read, "write": ppcase.write},
     "matpower": {"extension": ".m", "module": matpower, "read": matpower.read, "write": matpower.write},
     "pandapower": {"extension": ".json", "module": pandapower, "read": pandapower.read, "write": None},
+    "xiidm": {"extension": ".xiidm", "module": powsybl, "read": powsybl.read, "write": None},
+    "iidm": {"extension": ".iidm", "module": powsybl, "read": powsybl.read, "write": None},
+    "jiidm": {"extension": ".jiidm", "module": powsybl, "read": powsybl.read, "write": None},
     "mdb": {"extension": ".mdb", "module": cyme, "read": cyme.read, "write": None},
     "synergee": {"extension": ".mdb", "module": synergee, "read": synergee.read, "write": None},
     "dew": {"extension": ".dew", "module": dew, "read": dew.read, "write": None},
@@ -165,7 +174,7 @@ FORMATS = {
 (`None` when the format cannot be written); `format_of()` takes the first
 format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "cyme", "synergee", "dew", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "powsybl", "cyme", "synergee", "dew", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -199,7 +208,7 @@ def read(model:Model, file:str, format:str|None=None) -> list[str]|None: # pylin
     Returns
     -------
     - `list[str]|None`: notes on data not converted (RAW, EPC, AUX, PY,
-      MATPOWER, pandapower, CYME, SynerGEE, and DEW), else `None`
+      MATPOWER, pandapower, IIDM, CYME, SynerGEE, and DEW), else `None`
 
     Exceptions
     ----------
@@ -238,7 +247,8 @@ def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable
     Exceptions
     ----------
     - `arras.model.ModelError`: the format is not supported or cannot be
-      written (`raw`, `epc`, `aux`, `pandapower`, `mdb`, `synergee`, `dew`)
+      written (`raw`, `epc`, `aux`, `pandapower`, `xiidm`, `iidm`, `jiidm`,
+      `mdb`, `synergee`, `dew`)
     """
     fmt, spec = _spec(file, format)
     if spec["write"] is None:

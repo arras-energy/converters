@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iidm:network xmlns:iidm="http://www.powsybl.org/schema/iidm/1_18" xmlns:reft="http://www.powsybl.org/schema/iidm/ext/reference_terminals/1_0" xmlns:slt="http://www.powsybl.org/schema/iidm/ext/slack_terminal/1_5" id="ieee14cdf" caseDate="1993-08-19T00:00:00.000Z" forecastDistance="0" sourceFormat="IEEE-CDF" minimumValidationLevel="STEADY_STATE_HYPOTHESIS">
+    <iidm:substation id="S1">
+        <iidm:voltageLevel id="VL1" nominalV="135.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B1" name="Bus 1     HV" v="143.1" angle="0.0"/>
+            </iidm:busBreakerTopology>
+            <iidm:generator id="B1-G" energySource="OTHER" minP="-9999.0" maxP="9999.0" targetP="232.4" localTargetV="143.1" localTargetQ="-16.9" bus="B1" connectableBus="B1" p="-232.39999999999998" q="16.549301366989972">
+                <iidm:minMaxReactiveLimits minQ="-1.7976931348623157E308" maxQ="1.7976931348623157E308"/>
+                <iidm:voltageRegulation mode="VOLTAGE" regulating="true"/>
+            </iidm:generator>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S2">
+        <iidm:voltageLevel id="VL2" nominalV="135.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B2" name="Bus 2     HV" v="141.075" angle="-4.982589074354751"/>
+            </iidm:busBreakerTopology>
+            <iidm:generator id="B2-G" energySource="OTHER" minP="-9999.0" maxP="9999.0" targetP="40.0" localTargetV="141.075" localTargetQ="42.4" bus="B2" connectableBus="B2" p="-40.0" q="-43.55709612100396">
+                <iidm:minMaxReactiveLimits minQ="-40.0" maxQ="50.0"/>
+                <iidm:voltageRegulation mode="VOLTAGE" regulating="true"/>
+            </iidm:generator>
+            <iidm:load id="B2-L" loadType="UNDEFINED" p0="21.7" q0="12.7" bus="B2" connectableBus="B2" p="21.7" q="12.7"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S3">
+        <iidm:voltageLevel id="VL3" nominalV="135.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B3" name="Bus 3     HV" v="136.35" angle="-12.725099814010985"/>
+            </iidm:busBreakerTopology>
+            <iidm:generator id="B3-G" energySource="OTHER" minP="-9999.0" maxP="9999.0" targetP="0.0" localTargetV="136.35" localTargetQ="23.4" bus="B3" connectableBus="B3" p="-0.0" q="-25.075346598492327">
+                <iidm:minMaxReactiveLimits minQ="0.0" maxQ="40.0"/>
+                <iidm:voltageRegulation mode="VOLTAGE" regulating="true"/>
+            </iidm:generator>
+            <iidm:load id="B3-L" loadType="UNDEFINED" p0="94.2" q0="19.0" bus="B3" connectableBus="B3" p="94.2" q="19.0"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S4">
+        <iidm:voltageLevel id="VL4" nominalV="135.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B4" name="Bus 4     HV" v="137.38556561953214" angle="-10.312901052562866"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B4-L" loadType="UNDEFINED" p0="47.8" q0="-3.9" bus="B4" connectableBus="B4" p="47.8" q="-3.9"/>
+        </iidm:voltageLevel>
+        <iidm:voltageLevel id="VL7" nominalV="14.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B7" name="Bus 7     ZV" v="14.861273491137895" angle="-13.359627417769582"/>
+            </iidm:busBreakerTopology>
+        </iidm:voltageLevel>
+        <iidm:voltageLevel id="VL9" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B9" name="Bus 9     LV" v="12.671180682731096" angle="-14.938521430069274"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B9-L" loadType="UNDEFINED" p0="29.5" q0="16.6" bus="B9" connectableBus="B9" p="29.5" q="16.6"/>
+            <iidm:shuntCompensator id="B9-SH" sectionCount="1" solvedSectionCount="1" bus="B9" connectableBus="B9" p="0.0" q="-21.184844291624557">
+                <iidm:shuntLinearModel bPerSection="0.13194444444444445" maximumSectionCount="1"/>
+            </iidm:shuntCompensator>
+        </iidm:voltageLevel>
+        <iidm:twoWindingsTransformer id="T4-7-1" r="0.0" x="0.4098752" ratedU1="132.03" ratedU2="14.0" voltageLevelId1="VL4" bus1="B4" connectableBus1="B4" voltageLevelId2="VL7" bus2="B7" connectableBus2="B7" p1="28.0741769094134" q1="-9.681065585614435" p2="-28.074176909413413" q2="11.384279905054182"/>
+        <iidm:twoWindingsTransformer id="T4-9-1" r="0.0" x="0.8008992" ratedU1="130.815" ratedU2="12.0" voltageLevelId1="VL4" bus1="B4" connectableBus1="B4" voltageLevelId2="VL9" bus2="B9" connectableBus2="B9" p1="16.07975827678772" q1="-0.42761114882992723" p2="-16.07975827678772" q2="1.7323220785599631"/>
+    </iidm:substation>
+    <iidm:substation id="S5">
+        <iidm:voltageLevel id="VL5" nominalV="135.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B5" name="Bus 5     HV" v="137.63437146556905" angle="-8.773853860529305"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B5-L" loadType="UNDEFINED" p0="7.6" q0="1.6" bus="B5" connectableBus="B5" p="7.6" q="1.6"/>
+        </iidm:voltageLevel>
+        <iidm:voltageLevel id="VL6" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B6" name="Bus 6     LV" v="12.84" angle="-14.220946465037791"/>
+            </iidm:busBreakerTopology>
+            <iidm:generator id="B6-G" energySource="OTHER" minP="-9999.0" maxP="9999.0" targetP="0.0" localTargetV="12.84" localTargetQ="12.2" bus="B6" connectableBus="B6" p="-0.0" q="-12.730941845481683">
+                <iidm:minMaxReactiveLimits minQ="-6.0" maxQ="24.0"/>
+                <iidm:voltageRegulation mode="VOLTAGE" regulating="true"/>
+            </iidm:generator>
+            <iidm:load id="B6-L" loadType="UNDEFINED" p0="11.2" q0="7.5" bus="B6" connectableBus="B6" p="11.2" q="7.5"/>
+        </iidm:voltageLevel>
+        <iidm:twoWindingsTransformer id="T5-6-1" r="0.0" x="0.36290880000000003" ratedU1="125.82000000000001" ratedU2="12.0" voltageLevelId1="VL5" bus1="B5" connectableBus1="B5" voltageLevelId2="VL6" bus2="B6" connectableBus2="B6" p1="44.0873213006752" q1="12.470681220263227" p2="-44.0873213006752" q2="-8.049519469462957"/>
+    </iidm:substation>
+    <iidm:substation id="S8">
+        <iidm:voltageLevel id="VL8" nominalV="20.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B8" name="Bus 8     TV" v="21.8" angle="-13.359627417769582"/>
+            </iidm:busBreakerTopology>
+            <iidm:generator id="B8-G" energySource="OTHER" minP="-9999.0" maxP="9999.0" targetP="0.0" localTargetV="21.8" localTargetQ="17.4" bus="B8" connectableBus="B8" p="-0.0" q="-17.623449765203894">
+                <iidm:minMaxReactiveLimits minQ="-6.0" maxQ="24.0"/>
+                <iidm:voltageRegulation mode="VOLTAGE" regulating="true"/>
+            </iidm:generator>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S10">
+        <iidm:voltageLevel id="VL10" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B10" name="Bus 10    LV" v="12.611815529365703" angle="-15.097288575832833"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B10-L" loadType="UNDEFINED" p0="9.0" q0="5.8" bus="B10" connectableBus="B10" p="9.0" q="5.8"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S11">
+        <iidm:voltageLevel id="VL11" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B11" name="Bus 11    LV" v="12.68287823835132" angle="-14.790622077947063"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B11-L" loadType="UNDEFINED" p0="3.5" q0="1.8" bus="B11" connectableBus="B11" p="3.5" q="1.8"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S12">
+        <iidm:voltageLevel id="VL12" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B12" name="Bus 12    LV" v="12.662262761785314" angle="-15.075584524860767"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B12-L" loadType="UNDEFINED" p0="6.1" q0="1.6" bus="B12" connectableBus="B12" p="6.1" q="1.6"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S13">
+        <iidm:voltageLevel id="VL13" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B13" name="Bus 13    LV" v="12.604580569749213" angle="-15.156276351448811"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B13-L" loadType="UNDEFINED" p0="13.5" q0="5.8" bus="B13" connectableBus="B13" p="13.5" q="5.8"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:substation id="S14">
+        <iidm:voltageLevel id="VL14" nominalV="12.0" topologyKind="BUS_BREAKER">
+            <iidm:busBreakerTopology>
+                <iidm:bus id="B14" name="Bus 14    LV" v="12.426359374343717" angle="-16.033644618134208"/>
+            </iidm:busBreakerTopology>
+            <iidm:load id="B14-L" loadType="UNDEFINED" p0="14.9" q0="5.0" bus="B14" connectableBus="B14" p="14.9" q="5.0"/>
+        </iidm:voltageLevel>
+    </iidm:substation>
+    <iidm:line id="L1-2-1" r="3.5320050000000003" x="10.7837325" b1="1.448559670781893E-4" b2="1.448559670781893E-4" voltageLevelId1="VL1" bus1="B1" connectableBus1="B1" voltageLevelId2="VL2" bus2="B2" connectableBus2="B2" p1="156.88288848767445" q1="-20.404291206444793" p2="-152.5852882649956" q2="27.676248903859328"/>
+    <iidm:line id="L1-5-1" r="9.8469675" x="40.64904" b1="1.3497942386831276E-4" b2="1.3497942386831276E-4" voltageLevelId1="VL1" bus1="B1" connectableBus1="B1" voltageLevelId2="VL5" bus2="B5" connectableBus2="B5" p1="75.51038140370761" q1="3.8549898394548165" p2="-72.74750885002159" q2="2.2293598375120083"/>
+    <iidm:line id="L2-3-1" r="8.563927499999998" x="36.0800325" b1="1.2016460905349794E-4" b2="1.2016460905349794E-4" voltageLevelId1="VL2" bus1="B2" connectableBus1="B2" voltageLevelId2="VL3" bus2="B3" connectableBus2="B3" p1="73.23757872818511" q1="3.560203000863459" p2="-70.91430942584095" q2="1.602232689125432"/>
+    <iidm:line id="L2-4-1" r="10.5905475" x="32.13432" b1="9.327846364883403E-5" b2="9.327846364883403E-5" voltageLevelId1="VL2" bus1="B2" connectableBus1="B2" voltageLevelId2="VL4" bus2="B4" connectableBus2="B4" p1="56.13149586511555" q1="-1.5503519689544025" p2="-54.454838037993106" q2="3.0206890101929345"/>
+    <iidm:line id="L2-5-1" r="10.379137499999999" x="31.68963" b1="9.492455418381344E-5" b2="9.492455418381344E-5" voltageLevelId1="VL2" bus1="B2" connectableBus1="B2" voltageLevelId2="VL5" bus2="B5" connectableBus2="B5" p1="41.51621490329666" q1="1.1709961852355681" p2="-40.61246156045794" q2="-2.099032335996285"/>
+    <iidm:line id="L3-4-1" r="12.2125725" x="31.170217499999993" b1="3.511659807956104E-5" b2="3.511659807956104E-5" voltageLevelId1="VL3" bus1="B3" connectableBus1="B3" voltageLevelId2="VL4" bus2="B4" connectableBus2="B4" p1="-23.28568995104934" q1="4.4731139093668935" p2="23.65913489167912" q2="-4.835650828497996"/>
+    <iidm:line id="L4-5-1" r="2.4330375" x="7.6745475" voltageLevelId1="VL4" bus1="B4" connectableBus1="B4" voltageLevelId2="VL5" bus2="B5" connectableBus2="B5" p1="-61.15823079905448" q1="15.823641699935449" p2="61.67265039414396" q2="-14.201004310481302"/>
+    <iidm:line id="L6-11-1" r="0.13677119999999998" x="0.286416" voltageLevelId1="VL6" bus1="B6" connectableBus1="B6" voltageLevelId2="VL11" bus2="B11" connectableBus2="B11" p1="7.353277079563034" q1="3.5604722180268444" p2="-7.29790375928726" q2="-3.4445135593317806"/>
+    <iidm:line id="L6-12-1" r="0.1769904" x="0.3683664" voltageLevelId1="VL6" bus1="B6" connectableBus1="B6" voltageLevelId2="VL12" bus2="B12" connectableBus2="B12" p1="7.786066989778606" q1="2.5034141304568513" p2="-7.714257746623307" q2="-2.353959061776122"/>
+    <iidm:line id="L6-13-1" r="0.09525600000000001" x="0.18758879999999997" voltageLevelId1="VL6" bus1="B6" connectableBus1="B6" voltageLevelId2="VL13" bus2="B13" connectableBus2="B13" p1="17.747976863909468" q1="7.216574966460944" p2="-17.535891472276038" q2="-6.798912623783881"/>
+    <iidm:line id="L7-8-1" r="0.0" x="0.49322000000000005" b1="-0.8689254867430936" b2="0.6082478407201655" voltageLevelId1="VL7" bus1="B7" connectableBus1="B7" voltageLevelId2="VL8" bus2="B8" connectableBus2="B8" p1="0.0" q1="-17.16296899200688" p2="0.0" q2="17.623449765203894"/>
+    <iidm:line id="L7-9-1" r="0.0" x="0.1848168" b1="0.7729662176660504" b2="-0.9017939206103922" voltageLevelId1="VL7" bus1="B7" connectableBus1="B7" voltageLevelId2="VL9" bus2="B9" connectableBus2="B9" p1="28.07417752768322" q1="5.778690302641192" p2="-28.074177527683226" q2="-4.976621520673432"/>
+    <iidm:line id="L9-10-1" r="0.04580639999999999" x="0.12168" voltageLevelId1="VL9" bus1="B9" connectableBus1="B9" voltageLevelId2="VL10" bus2="B10" connectableBus2="B10" p1="5.227552244098898" q1="4.219138494185548" p2="-5.214677392294337" q2="-4.184937771850518"/>
+    <iidm:line id="L9-14-1" r="0.18303840000000002" x="0.3893472" voltageLevelId1="VL9" bus1="B9" connectableBus1="B9" voltageLevelId2="VL14" bus2="B14" connectableBus2="B14" p1="9.42638093835537" q1="3.610006655121457" p2="-9.310226846195011" q2="-3.3629313389518765"/>
+    <iidm:line id="L10-11-1" r="0.118152" x="0.27658079999999996" voltageLevelId1="VL10" bus1="B10" connectableBus1="B10" voltageLevelId2="VL11" bus2="B11" connectableBus2="B11" p1="-3.785322734273975" q1="-1.6150621594822154" p2="3.797904012173542" q2="1.644513543347811"/>
+    <iidm:line id="L12-13-1" r="0.3181248" x="0.28782719999999995" voltageLevelId1="VL12" bus1="B12" connectableBus1="B12" voltageLevelId2="VL13" bus2="B13" connectableBus2="B13" p1="1.6142577578786275" q1="0.7539590592204758" p2="-1.6079594999682156" q2="-0.7482606353967428"/>
+    <iidm:line id="L13-14-1" r="0.2461392" x="0.5011488" voltageLevelId1="VL13" bus1="B13" connectableBus1="B13" voltageLevelId2="VL14" bus2="B14" connectableBus2="B14" p1="5.643851138427167" q1="1.7471732617033102" p2="-5.589773219929938" q2="-1.6370685568801928"/>
+    <iidm:extension id="ieee14cdf">
+        <reft:referenceTerminals>
+            <reft:referenceTerminal id="B1-G"/>
+        </reft:referenceTerminals>
+    </iidm:extension>
+    <iidm:extension id="VL1">
+        <slt:slackTerminal id="B1-G"/>
+    </iidm:extension>
+</iidm:network>
