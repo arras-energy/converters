@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:fourSubstations_N_STEADY_STATE_HYPOTHESIS_2017-06-25T16:43:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2017-06-25T16:43:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>SSH Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.DependentOn rdf:resource="urn:uuid:fourSubstations_N_EQUIPMENT_2017-06-25T16:43:00Z_1_1D__FM"/>
+        <md:Model.profile>http://entsoe.eu/CIM/SteadyStateHypothesis/1/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:EnergyConsumer rdf:about="#_LD1">
+        <cim:EnergyConsumer.p>80</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>10</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:about="#_LD2">
+        <cim:EnergyConsumer.p>60</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>5</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:about="#_LD3">
+        <cim:EnergyConsumer.p>60</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>5</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:about="#_LD4">
+        <cim:EnergyConsumer.p>40</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>5</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:about="#_LD5">
+        <cim:EnergyConsumer.p>200</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>5</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:EnergyConsumer rdf:about="#_LD6">
+        <cim:EnergyConsumer.p>240</cim:EnergyConsumer.p>
+        <cim:EnergyConsumer.q>10</cim:EnergyConsumer.q>
+    </cim:EnergyConsumer>
+    <cim:PhaseTapChangerTabular rdf:about="#_TWT_PT_PTC_1">
+        <cim:TapChanger.controlEnabled>false</cim:TapChanger.controlEnabled>
+        <cim:TapChanger.step>15</cim:TapChanger.step>
+    </cim:PhaseTapChangerTabular>
+    <cim:RatioTapChanger rdf:about="#_TWT_PT_RTC_1">
+        <cim:TapChanger.controlEnabled>true</cim:TapChanger.controlEnabled>
+        <cim:TapChanger.step>1</cim:TapChanger.step>
+    </cim:RatioTapChanger>
+    <cim:SynchronousMachine rdf:about="#_GH1">
+        <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+        <cim:RotatingMachine.p>-85.357</cim:RotatingMachine.p>
+        <cim:RotatingMachine.q>-512.081</cim:RotatingMachine.q>
+        <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+        <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineOperatingMode.generator"/>
+    </cim:SynchronousMachine>
+    <cim:SynchronousMachine rdf:about="#_GH2">
+        <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+        <cim:RotatingMachine.p>-90</cim:RotatingMachine.p>
+        <cim:RotatingMachine.q>-512.081</cim:RotatingMachine.q>
+        <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+        <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineOperatingMode.generator"/>
+    </cim:SynchronousMachine>
+    <cim:SynchronousMachine rdf:about="#_GH3">
+        <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+        <cim:RotatingMachine.p>-155.714</cim:RotatingMachine.p>
+        <cim:RotatingMachine.q>-512.081</cim:RotatingMachine.q>
+        <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+        <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineOperatingMode.generator"/>
+    </cim:SynchronousMachine>
+    <cim:SynchronousMachine rdf:about="#_GTH1">
+        <cim:RegulatingCondEq.controlEnabled>false</cim:RegulatingCondEq.controlEnabled>
+        <cim:RotatingMachine.p>-100</cim:RotatingMachine.p>
+        <cim:RotatingMachine.q>-70</cim:RotatingMachine.q>
+        <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+        <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineOperatingMode.generator"/>
+    </cim:SynchronousMachine>
+    <cim:SynchronousMachine rdf:about="#_GTH2">
+        <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+        <cim:RotatingMachine.p>-250.9944</cim:RotatingMachine.p>
+        <cim:RotatingMachine.q>-71.8487</cim:RotatingMachine.q>
+        <cim:SynchronousMachine.referencePriority>0</cim:SynchronousMachine.referencePriority>
+        <cim:SynchronousMachine.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineOperatingMode.generator"/>
+    </cim:SynchronousMachine>
+    <cim:LinearShuntCompensator rdf:about="#_SHUNT">
+        <cim:ShuntCompensator.sections>1</cim:ShuntCompensator.sections>
+        <cim:RegulatingCondEq.controlEnabled>false</cim:RegulatingCondEq.controlEnabled>
+    </cim:LinearShuntCompensator>
+    <cim:StaticVarCompensator rdf:about="#_SVC">
+        <cim:RegulatingCondEq.controlEnabled>true</cim:RegulatingCondEq.controlEnabled>
+        <cim:StaticVarCompensator.q>0</cim:StaticVarCompensator.q>
+    </cim:StaticVarCompensator>
+    <cim:RegulatingControl rdf:about="#_GH1_RC">
+        <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>400</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:RegulatingControl>
+    <cim:RegulatingControl rdf:about="#_GTH2_RC">
+        <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>400</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:RegulatingControl>
+    <cim:RegulatingControl rdf:about="#_GH3_RC">
+        <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>400</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:RegulatingControl>
+    <cim:RegulatingControl rdf:about="#_GH2_RC">
+        <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>400</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:RegulatingControl>
+    <cim:TapChangerControl rdf:about="#_TWT_PTC_1_RC">
+        <cim:RegulatingControl.discrete>true</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>false</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>0</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.M"/>
+    </cim:TapChangerControl>
+    <cim:RegulatingControl rdf:about="#_SVC_RC">
+        <cim:RegulatingControl.discrete>false</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>400</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:RegulatingControl>
+    <cim:TapChangerControl rdf:about="#_TWT_RTC_1_RC">
+        <cim:RegulatingControl.discrete>true</cim:RegulatingControl.discrete>
+        <cim:RegulatingControl.enabled>true</cim:RegulatingControl.enabled>
+        <cim:RegulatingControl.targetDeadband>0</cim:RegulatingControl.targetDeadband>
+        <cim:RegulatingControl.targetValue>225</cim:RegulatingControl.targetValue>
+        <cim:RegulatingControl.targetValueUnitMultiplier rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#UnitMultiplier.k"/>
+    </cim:TapChangerControl>
+    <cim:CsConverter rdf:about="#_LCC1">
+        <cim:ACDCConverter.targetPpcc>80</cim:ACDCConverter.targetPpcc>
+        <cim:ACDCConverter.targetUdc>0</cim:ACDCConverter.targetUdc>
+        <cim:ACDCConverter.p>80</cim:ACDCConverter.p>
+        <cim:ACDCConverter.q>106.66666004392854</cim:ACDCConverter.q>
+        <cim:CsConverter.targetAlpha>0</cim:CsConverter.targetAlpha>
+        <cim:CsConverter.targetGamma>0</cim:CsConverter.targetGamma>
+        <cim:CsConverter.targetIdc>0</cim:CsConverter.targetIdc>
+        <cim:CsConverter.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CsOperatingModeKind.rectifier"/>
+        <cim:CsConverter.pPccControl rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CsPpccControlKind.activePower"/>
+    </cim:CsConverter>
+    <cim:CsConverter rdf:about="#_LCC2">
+        <cim:ACDCConverter.targetPpcc>0</cim:ACDCConverter.targetPpcc>
+        <cim:ACDCConverter.targetUdc>399.80220000004766</cim:ACDCConverter.targetUdc>
+        <cim:ACDCConverter.p>-78.21098551910856</cim:ACDCConverter.p>
+        <cim:ACDCConverter.q>104.28130755084214</cim:ACDCConverter.q>
+        <cim:CsConverter.targetAlpha>0</cim:CsConverter.targetAlpha>
+        <cim:CsConverter.targetGamma>0</cim:CsConverter.targetGamma>
+        <cim:CsConverter.targetIdc>0</cim:CsConverter.targetIdc>
+        <cim:CsConverter.operatingMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CsOperatingModeKind.inverter"/>
+        <cim:CsConverter.pPccControl rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#CsPpccControlKind.dcVoltage"/>
+    </cim:CsConverter>
+    <cim:VsConverter rdf:about="#_VSC1">
+        <cim:ACDCConverter.targetPpcc>10</cim:ACDCConverter.targetPpcc>
+        <cim:ACDCConverter.targetUdc>0</cim:ACDCConverter.targetUdc>
+        <cim:ACDCConverter.p>10</cim:ACDCConverter.p>
+        <cim:ACDCConverter.q>-500</cim:ACDCConverter.q>
+        <cim:VsConverter.droop>0</cim:VsConverter.droop>
+        <cim:VsConverter.droopCompensation>0</cim:VsConverter.droopCompensation>
+        <cim:VsConverter.qShare>0</cim:VsConverter.qShare>
+        <cim:VsConverter.targetQpcc>0</cim:VsConverter.targetQpcc>
+        <cim:VsConverter.targetUpcc>400</cim:VsConverter.targetUpcc>
+        <cim:VsConverter.pPccControl rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#VsPpccControlKind.pPcc"/>
+        <cim:VsConverter.qPccControl rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#VsQpccControlKind.voltagePcc"/>
+    </cim:VsConverter>
+    <cim:VsConverter rdf:about="#_VSC2">
+        <cim:ACDCConverter.targetPpcc>0</cim:ACDCConverter.targetPpcc>
+        <cim:ACDCConverter.targetUdc>399.975275000006</cim:ACDCConverter.targetUdc>
+        <cim:ACDCConverter.p>-9.78060539424139</cim:ACDCConverter.p>
+        <cim:ACDCConverter.q>-120</cim:ACDCConverter.q>
+        <cim:VsConverter.droop>0</cim:VsConverter.droop>
+        <cim:VsConverter.droopCompensation>0</cim:VsConverter.droopCompensation>
+        <cim:VsConverter.qShare>0</cim:VsConverter.qShare>
+        <cim:VsConverter.targetQpcc>-120</cim:VsConverter.targetQpcc>
+        <cim:VsConverter.targetUpcc>0</cim:VsConverter.targetUpcc>
+        <cim:VsConverter.pPccControl rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#VsPpccControlKind.udc"/>
+        <cim:VsConverter.qPccControl rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#VsQpccControlKind.reactivePcc"/>
+    </cim:VsConverter>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC1_DCCS_ACDCCDCT_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC1_DCCS_ACDCCDCT_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC2_DCCS_ACDCCDCT_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC1_DCCS_ACDCCDCT_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_DCT_1G">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_DCT_2G">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC1_DCCS_ACDCCDCT_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC1_DCCS_ACDCCDCT_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC2_DCCS_ACDCCDCT_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC1_DCCS_ACDCCDCT_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_DCT_1G">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_DCT_2G">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:DCTerminal>
+    <cim:Breaker rdf:about="#_S1VL1_LD1_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL1_TWT_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_TWT_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_VSC1_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_GH1_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_GH2_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_GH3_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_LD2_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_LD3_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_LD4_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_SHUNT_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_LCC1_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S1VL2_COUPLER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S2VL1_GTH1_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S2VL1_VSC2_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S2VL1_LINES2S3_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S3VL1_LINES2S3_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S3VL1_LD5_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S3VL1_GTH2_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S3VL1_LINES3S4_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S4VL1_LINES3S4_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S3VL1_LCC2_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S4VL1_LD6_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Breaker rdf:about="#_S4VL1_SVC_BREAKER">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Breaker>
+    <cim:Disconnector rdf:about="#_S1VL1_BBS_LD1_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL1_BBS_TWT_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_TWT_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_TWT_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_VSC1_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_VSC1_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_GH1_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_GH2_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_GH3_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_GH1_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_GH2_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_GH3_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_LD2_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_LD3_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_LD4_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_LD2_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_LD3_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_LD4_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_SHUNT_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_SHUNT_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_LCC1_DISCONNECTOR">
+        <cim:Switch.open>true</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_LCC1_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS1_COUPLER_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S1VL2_BBS2_COUPLER_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S2VL1_BBS_GTH1_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S2VL1_BBS_VSC2_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S2VL1_BBS_LINES2S3_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S3VL1_BBS_LINES2S3_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S3VL1_BBS_LD5_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S3VL1_BBS_GTH2_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S3VL1_BBS_LINES3S4_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S4VL1_BBS_LINES3S4_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S3VL1_BBS_LCC2_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S4VL1_BBS_LD6_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Disconnector rdf:about="#_S4VL1_BBS_SVC_DISCONNECTOR">
+        <cim:Switch.open>false</cim:Switch.open>
+    </cim:Disconnector>
+    <cim:Terminal rdf:about="#_LINE_S3S4_ACLS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LINE_S3S4_ACLS_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_BS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LCC2_DCCS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LCC1_DCCS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_TWT_PT_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_TWT_PT_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_BS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_SVC_SVC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_BS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GH2_SM_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GH1_SM_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_BS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GH3_SM_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_BS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GTH2_SM_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GTH1_SM_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD1_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD3_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD2_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD5_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD4_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD6_EC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_SHUNT_SC_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_BS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_VSC1_DCCS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_VSC2_DCCS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LINE_S2S3_ACLS_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LINE_S2S3_ACLS_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_LD1_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_LD1_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_TWT_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_TWT_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_TWT_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_TWT_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_VSC1_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_VSC1_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH1_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH1_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH2_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH2_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH3_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH3_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD2_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD2_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD3_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD3_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD4_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD4_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_SHUNT_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_SHUNT_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LCC1_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LCC1_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_COUPLER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_COUPLER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_GTH1_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_GTH1_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_VSC2_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_VSC2_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_LINES2S3_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_LINES2S3_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES2S3_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES2S3_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LD5_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LD5_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_GTH2_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_GTH2_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES3S4_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES3S4_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LINES3S4_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LINES3S4_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LCC2_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LCC2_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LD6_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LD6_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_SVC_BREAKER_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_SVC_BREAKER_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_1">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_2">
+        <cim:ACDCTerminal.connected>true</cim:ACDCTerminal.connected>
+    </cim:Terminal>
+</rdf:RDF>

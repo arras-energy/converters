@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:sim1_N_TOPOLOGY_2013-01-15T17:45:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2013-01-15T17:45:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>TP Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.DependentOn rdf:resource="urn:uuid:sim1_N_EQUIPMENT_2013-01-15T17:45:00Z_1_1D__FM"/>
+        <md:Model.profile>http://entsoe.eu/CIM/Topology/4/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:TopologicalNode rdf:ID="_NGEN">
+        <cim:IdentifiedObject.name>NGEN</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_VLGEN"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_24_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_NHV1">
+        <cim:IdentifiedObject.name>NHV1</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_VLHV1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_NHV2">
+        <cim:IdentifiedObject.name>NHV2</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_VLHV2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_NLOAD">
+        <cim:IdentifiedObject.name>NLOAD</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_VLLOAD"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_150_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_NHV1_NHV2_1_ACLS_TN">
+        <cim:IdentifiedObject.name>NHV1_XNODE1_NODE</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_NHV1_XNODE1_ACLS_FICT_VL"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_NHV1_NHV2_2_ACLS_TN">
+        <cim:IdentifiedObject.name>NHV1_XNODE2_NODE</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_NHV1_XNODE2_ACLS_FICT_VL"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:TopologicalNode>
+    <cim:Terminal rdf:about="#_LOAD_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NLOAD"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NGEN_NHV1_PT_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NGEN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NGEN_NHV1_PT_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE1_NHV2_ACLS_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE1_NHV2_ACLS_BT">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_1_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV2_NLOAD_PT_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV2_NLOAD_PT_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NLOAD"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE2_ACLS_EI_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_2_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE1_ACLS_EI_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_1_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE1_NHV2_ACLS_EI_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_1_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GEN_SM_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NGEN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE2_ACLS_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE2_ACLS_BT">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_2_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE1_ACLS_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_NHV1_XNODE1_ACLS_BT">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_1_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE2_NHV2_ACLS_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE2_NHV2_ACLS_BT">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_2_ACLS_TN"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_XNODE2_NHV2_ACLS_EI_T">
+        <cim:Terminal.TopologicalNode rdf:resource="#_NHV1_NHV2_2_ACLS_TN"/>
+    </cim:Terminal>
+</rdf:RDF>

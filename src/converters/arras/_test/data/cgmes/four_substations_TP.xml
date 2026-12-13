@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:fourSubstations_N_TOPOLOGY_2017-06-25T16:43:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2017-06-25T16:43:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>TP Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.DependentOn rdf:resource="urn:uuid:fourSubstations_N_EQUIPMENT_2017-06-25T16:43:00Z_1_1D__FM"/>
+        <md:Model.profile>http://entsoe.eu/CIM/Topology/4/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:TopologicalNode rdf:ID="_S1VL1_0">
+        <cim:IdentifiedObject.name>S1VL1_0</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_225_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL1_2">
+        <cim:IdentifiedObject.name>S1VL1_2</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_225_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL1_4">
+        <cim:IdentifiedObject.name>S1VL1_4</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_225_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_0">
+        <cim:IdentifiedObject.name>S1VL2_0</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_1">
+        <cim:IdentifiedObject.name>S1VL2_1</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_3">
+        <cim:IdentifiedObject.name>S1VL2_3</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_5">
+        <cim:IdentifiedObject.name>S1VL2_5</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_7">
+        <cim:IdentifiedObject.name>S1VL2_7</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_9">
+        <cim:IdentifiedObject.name>S1VL2_9</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_11">
+        <cim:IdentifiedObject.name>S1VL2_11</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_13">
+        <cim:IdentifiedObject.name>S1VL2_13</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_15">
+        <cim:IdentifiedObject.name>S1VL2_15</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_17">
+        <cim:IdentifiedObject.name>S1VL2_17</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_19">
+        <cim:IdentifiedObject.name>S1VL2_19</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S1VL2_21">
+        <cim:IdentifiedObject.name>S1VL2_21</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S1VL2"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S2VL1_0">
+        <cim:IdentifiedObject.name>S2VL1_0</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S2VL1_2">
+        <cim:IdentifiedObject.name>S2VL1_2</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S2VL1_4">
+        <cim:IdentifiedObject.name>S2VL1_4</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S2VL1_6">
+        <cim:IdentifiedObject.name>S2VL1_6</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S2VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S3VL1_0">
+        <cim:IdentifiedObject.name>S3VL1_0</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S3VL1_2">
+        <cim:IdentifiedObject.name>S3VL1_2</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S3VL1_4">
+        <cim:IdentifiedObject.name>S3VL1_4</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S3VL1_6">
+        <cim:IdentifiedObject.name>S3VL1_6</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S3VL1_8">
+        <cim:IdentifiedObject.name>S3VL1_8</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S3VL1_10">
+        <cim:IdentifiedObject.name>S3VL1_10</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S3VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S4VL1_0">
+        <cim:IdentifiedObject.name>S4VL1_0</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S4VL1_2">
+        <cim:IdentifiedObject.name>S4VL1_2</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S4VL1_4">
+        <cim:IdentifiedObject.name>S4VL1_4</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="_S4VL1_6">
+        <cim:IdentifiedObject.name>S4VL1_6</cim:IdentifiedObject.name>
+        <cim:TopologicalNode.ConnectivityNodeContainer rdf:resource="#_S4VL1"/>
+        <cim:TopologicalNode.BaseVoltage rdf:resource="#_400_BV"/>
+    </cim:TopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S1VL2_5_TN_DCTN">
+        <cim:IdentifiedObject.name>HVDC11</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S1VL2_5_TN_DCTN_1G">
+        <cim:IdentifiedObject.name>HVDC11G</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S2VL1_4_TN_DCTN">
+        <cim:IdentifiedObject.name>HVDC12</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S2VL1_4_TN_DCTN_2G">
+        <cim:IdentifiedObject.name>HVDC12G</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S1VL2_21_TN_DCTN">
+        <cim:IdentifiedObject.name>HVDC21</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S1VL2_21_TN_DCTN_1G">
+        <cim:IdentifiedObject.name>HVDC21G</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S3VL1_10_TN_DCTN">
+        <cim:IdentifiedObject.name>HVDC22</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:DCTopologicalNode rdf:ID="_S3VL1_10_TN_DCTN_2G">
+        <cim:IdentifiedObject.name>HVDC22G</cim:IdentifiedObject.name>
+    </cim:DCTopologicalNode>
+    <cim:Terminal rdf:about="#_LINE_S3S4_ACLS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_8"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LINE_S3S4_ACLS_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_6"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_BS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LCC2_DCCS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_10"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LCC1_DCCS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_21"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_TWT_PT_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_TWT_PT_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_3"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_BS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_SVC_SVC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_BS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GH2_SM_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_9"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GH1_SM_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_7"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_BS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GH3_SM_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_11"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_BS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GTH2_SM_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_6"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_GTH1_SM_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD1_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD3_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_15"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD2_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_13"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD5_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD4_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_17"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LD6_EC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_SHUNT_SC_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_19"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_BS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_VSC1_DCCS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_5"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_VSC2_DCCS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LINE_S2S3_ACLS_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_6"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_LINE_S2S3_ACLS_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_LD1_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_LD1_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_TWT_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_TWT_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_TWT_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_TWT_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_3"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_VSC1_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_VSC1_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_5"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH1_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH1_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_7"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH2_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH2_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_9"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH3_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_GH3_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_11"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD2_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD2_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_13"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD3_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD3_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_15"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD4_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LD4_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_17"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_SHUNT_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_SHUNT_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_19"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LCC1_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_LCC1_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_21"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_COUPLER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_COUPLER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_GTH1_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_GTH1_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_VSC2_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_VSC2_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_LINES2S3_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_LINES2S3_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_6"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES2S3_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES2S3_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LD5_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LD5_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_GTH2_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_GTH2_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_6"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES3S4_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LINES3S4_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_8"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LINES3S4_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LINES3S4_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_6"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LCC2_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_LCC2_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_10"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LD6_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_LD6_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_2"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_SVC_BREAKER_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_SVC_BREAKER_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_4"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_LD1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL1_BBS_TWT_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_TWT_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_TWT_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_VSC1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_VSC1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_GH3_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_GH3_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD3_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LD4_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD3_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LD4_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_SHUNT_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_SHUNT_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_LCC1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_LCC1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS1_COUPLER_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S1VL2_BBS2_COUPLER_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S1VL2_1"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_GTH1_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_VSC2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S2VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S2VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES2S3_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LD5_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_GTH2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LINES3S4_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S3VL1_BBS_LCC2_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S3VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_LD6_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_1">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:Terminal rdf:about="#_S4VL1_BBS_SVC_DISCONNECTOR_SW_T_2">
+        <cim:Terminal.TopologicalNode rdf:resource="#_S4VL1_0"/>
+    </cim:Terminal>
+    <cim:DCNode rdf:about="#_HVDC1_DCLS_DCNODE_1">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S1VL2_5_TN_DCTN"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_T_1">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_5_TN_DCTN"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC1_DCCS_ACDCCDCT_1">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_5_TN_DCTN"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC1_DCLS_DCNODE_1G">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S1VL2_5_TN_DCTN_1G"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_DCT_1G">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_5_TN_DCTN_1G"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC1_DCCS_ACDCCDCT_2">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_5_TN_DCTN_1G"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC1_DCLS_DCNODE_2">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S2VL1_4_TN_DCTN"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_T_2">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S2VL1_4_TN_DCTN"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC2_DCCS_ACDCCDCT_1">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S2VL1_4_TN_DCTN"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC1_DCLS_DCNODE_2G">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S2VL1_4_TN_DCTN_2G"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC1_DCLS_DCT_2G">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S2VL1_4_TN_DCTN_2G"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_VSC2_DCCS_ACDCCDCT_2">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S2VL1_4_TN_DCTN_2G"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC2_DCLS_DCNODE_1">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S1VL2_21_TN_DCTN"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_T_1">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_21_TN_DCTN"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC1_DCCS_ACDCCDCT_1">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_21_TN_DCTN"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC2_DCLS_DCNODE_1G">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S1VL2_21_TN_DCTN_1G"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_DCT_1G">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_21_TN_DCTN_1G"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC1_DCCS_ACDCCDCT_2">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S1VL2_21_TN_DCTN_1G"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC2_DCLS_DCNODE_2">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S3VL1_10_TN_DCTN"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_T_2">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S3VL1_10_TN_DCTN"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC2_DCCS_ACDCCDCT_1">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S3VL1_10_TN_DCTN"/>
+    </cim:ACDCConverterDCTerminal>
+    <cim:DCNode rdf:about="#_HVDC2_DCLS_DCNODE_2G">
+        <cim:DCNode.DCTopologicalNode rdf:resource="#_S3VL1_10_TN_DCTN_2G"/>
+    </cim:DCNode>
+    <cim:DCTerminal rdf:about="#_HVDC2_DCLS_DCT_2G">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S3VL1_10_TN_DCTN_2G"/>
+    </cim:DCTerminal>
+    <cim:ACDCConverterDCTerminal rdf:about="#_LCC2_DCCS_ACDCCDCT_2">
+        <cim:DCBaseTerminal.DCTopologicalNode rdf:resource="#_S3VL1_10_TN_DCTN_2G"/>
+    </cim:ACDCConverterDCTerminal>
+</rdf:RDF>

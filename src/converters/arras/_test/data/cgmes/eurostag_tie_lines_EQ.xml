@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:entsoe="http://entsoe.eu/CIM/SchemaExtension/3/1#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cim="http://iec.ch/TC57/2013/CIM-schema-cim16#" xmlns:md="http://iec.ch/TC57/61970-552/ModelDescription/1#">
+    <md:FullModel rdf:about="urn:uuid:sim1_N_EQUIPMENT_2013-01-15T17:45:00Z_1_1D__FM">
+        <md:Model.scenarioTime>2013-01-15T17:45:00Z</md:Model.scenarioTime>
+        <md:Model.created>2026-12-13T15:41:11Z</md:Model.created>
+        <md:Model.description>EQ Model</md:Model.description>
+        <md:Model.version>1</md:Model.version>
+        <md:Model.profile>http://entsoe.eu/CIM/EquipmentCore/3/1</md:Model.profile>
+        <md:Model.modelingAuthoritySet>powsybl.org</md:Model.modelingAuthoritySet>
+    </md:FullModel>
+    <cim:Terminal rdf:ID="_LOAD_EC_T_1">
+        <cim:IdentifiedObject.name>LOAD</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_LOAD"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NGEN_NHV1_PT_T_1">
+        <cim:IdentifiedObject.name>NGEN_NHV1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NGEN_NHV1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NGEN_NHV1_PT_T_2">
+        <cim:IdentifiedObject.name>NGEN_NHV1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NGEN_NHV1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_XNODE1_NHV2_ACLS_T">
+        <cim:IdentifiedObject.name>XNODE1_NHV2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_XNODE1_NHV2"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_XNODE1_NHV2_ACLS_BT">
+        <cim:IdentifiedObject.name>XNODE1_NHV2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_XNODE1_NHV2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV2_NLOAD_PT_T_1">
+        <cim:IdentifiedObject.name>NHV2_NLOAD</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV2_NLOAD"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV2_NLOAD_PT_T_2">
+        <cim:IdentifiedObject.name>NHV2_NLOAD</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV2_NLOAD"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV1_XNODE2_ACLS_EI_T">
+        <cim:IdentifiedObject.name>NHV1_XNODE2_ACLS_EI</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV1_XNODE2_ACLS_EI"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV1_XNODE1_ACLS_EI_T">
+        <cim:IdentifiedObject.name>NHV1_XNODE1_ACLS_EI</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV1_XNODE1_ACLS_EI"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_XNODE1_NHV2_ACLS_EI_T">
+        <cim:IdentifiedObject.name>XNODE1_NHV2_ACLS_EI</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_XNODE1_NHV2_ACLS_EI"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_GEN_SM_T_1">
+        <cim:IdentifiedObject.name>GEN</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_GEN"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV1_XNODE2_ACLS_T">
+        <cim:IdentifiedObject.name>NHV1_XNODE2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV1_XNODE2"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV1_XNODE2_ACLS_BT">
+        <cim:IdentifiedObject.name>NHV1_XNODE2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV1_XNODE2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV1_XNODE1_ACLS_T">
+        <cim:IdentifiedObject.name>NHV1_XNODE1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV1_XNODE1"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_NHV1_XNODE1_ACLS_BT">
+        <cim:IdentifiedObject.name>NHV1_XNODE1</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_NHV1_XNODE1"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_XNODE2_NHV2_ACLS_T">
+        <cim:IdentifiedObject.name>XNODE2_NHV2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_XNODE2_NHV2"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_XNODE2_NHV2_ACLS_BT">
+        <cim:IdentifiedObject.name>XNODE2_NHV2</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_XNODE2_NHV2"/>
+        <cim:ACDCTerminal.sequenceNumber>2</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="_XNODE2_NHV2_ACLS_EI_T">
+        <cim:IdentifiedObject.name>XNODE2_NHV2_ACLS_EI</cim:IdentifiedObject.name>
+        <cim:Terminal.ConductingEquipment rdf:resource="#_XNODE2_NHV2_ACLS_EI"/>
+        <cim:ACDCTerminal.sequenceNumber>1</cim:ACDCTerminal.sequenceNumber>
+    </cim:Terminal>
+    <cim:GeographicalRegion rdf:ID="_FR_GR">
+        <cim:IdentifiedObject.name>FR</cim:IdentifiedObject.name>
+    </cim:GeographicalRegion>
+    <cim:GeographicalRegion rdf:ID="_NHV1_XNODE1_ACLS_FICT_GR">
+        <cim:IdentifiedObject.name>fictGR_NHV1_XNODE1</cim:IdentifiedObject.name>
+    </cim:GeographicalRegion>
+    <cim:GeographicalRegion rdf:ID="_NHV1_XNODE2_ACLS_FICT_GR">
+        <cim:IdentifiedObject.name>fictGR_NHV1_XNODE2</cim:IdentifiedObject.name>
+    </cim:GeographicalRegion>
+    <cim:SubGeographicalRegion rdf:ID="_NHV1_XNODE2_ACLS_FICT_SGR">
+        <cim:IdentifiedObject.name>fictSGR_NHV1_XNODE2</cim:IdentifiedObject.name>
+        <cim:SubGeographicalRegion.Region rdf:resource="#_NHV1_XNODE2_ACLS_FICT_GR"/>
+    </cim:SubGeographicalRegion>
+    <cim:SubGeographicalRegion rdf:ID="_B_SGR">
+        <cim:IdentifiedObject.name>B</cim:IdentifiedObject.name>
+        <cim:SubGeographicalRegion.Region rdf:resource="#_FR_GR"/>
+    </cim:SubGeographicalRegion>
+    <cim:SubGeographicalRegion rdf:ID="_A_SGR">
+        <cim:IdentifiedObject.name>A</cim:IdentifiedObject.name>
+        <cim:SubGeographicalRegion.Region rdf:resource="#_FR_GR"/>
+    </cim:SubGeographicalRegion>
+    <cim:SubGeographicalRegion rdf:ID="_NHV1_XNODE1_ACLS_FICT_SGR">
+        <cim:IdentifiedObject.name>fictSGR_NHV1_XNODE1</cim:IdentifiedObject.name>
+        <cim:SubGeographicalRegion.Region rdf:resource="#_NHV1_XNODE1_ACLS_FICT_GR"/>
+    </cim:SubGeographicalRegion>
+    <cim:Substation rdf:ID="_NHV1_XNODE1_ACLS_FICT_S">
+        <cim:IdentifiedObject.name>fictS_NHV1_XNODE1</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_NHV1_XNODE1_ACLS_FICT_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_NHV1_XNODE2_ACLS_FICT_S">
+        <cim:IdentifiedObject.name>fictS_NHV1_XNODE2</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_NHV1_XNODE2_ACLS_FICT_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_P1">
+        <cim:IdentifiedObject.name>P1</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_A_SGR"/>
+    </cim:Substation>
+    <cim:Substation rdf:ID="_P2">
+        <cim:IdentifiedObject.name>P2</cim:IdentifiedObject.name>
+        <cim:Substation.Region rdf:resource="#_B_SGR"/>
+    </cim:Substation>
+    <cim:BaseVoltage rdf:ID="_150_BV">
+        <cim:IdentifiedObject.name>150</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>150</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:BaseVoltage rdf:ID="_24_BV">
+        <cim:IdentifiedObject.name>24</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>24</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:BaseVoltage rdf:ID="_380_BV">
+        <cim:IdentifiedObject.name>380</cim:IdentifiedObject.name>
+        <cim:BaseVoltage.nominalVoltage>380</cim:BaseVoltage.nominalVoltage>
+    </cim:BaseVoltage>
+    <cim:VoltageLevel rdf:ID="_VLGEN">
+        <cim:IdentifiedObject.name>VLGEN</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_P1"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_24_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VLHV1">
+        <cim:IdentifiedObject.name>VLHV1</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_P1"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VLHV2">
+        <cim:IdentifiedObject.name>VLHV2</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_P2"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_VLLOAD">
+        <cim:IdentifiedObject.name>VLLOAD</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_P2"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_150_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_NHV1_XNODE1_ACLS_FICT_VL">
+        <cim:IdentifiedObject.name>NHV1_XNODE1_VL</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_NHV1_XNODE1_ACLS_FICT_S"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:VoltageLevel>
+    <cim:VoltageLevel rdf:ID="_NHV1_XNODE2_ACLS_FICT_VL">
+        <cim:IdentifiedObject.name>NHV1_XNODE2_VL</cim:IdentifiedObject.name>
+        <cim:VoltageLevel.Substation rdf:resource="#_NHV1_XNODE2_ACLS_FICT_S"/>
+        <cim:VoltageLevel.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:VoltageLevel>
+    <cim:EnergyConsumer rdf:ID="_LOAD">
+        <cim:IdentifiedObject.name>LOAD</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VLLOAD"/>
+    </cim:EnergyConsumer>
+    <cim:EquivalentInjection rdf:ID="_NHV1_XNODE1_ACLS_EI">
+        <cim:IdentifiedObject.name>NHV1_XNODE1_EI</cim:IdentifiedObject.name>
+        <cim:EquivalentInjection.regulationCapability>false</cim:EquivalentInjection.regulationCapability>
+        <cim:EquivalentInjection.minP>0</cim:EquivalentInjection.minP>
+        <cim:EquivalentInjection.maxP>0</cim:EquivalentInjection.maxP>
+        <cim:EquivalentInjection.minQ>0</cim:EquivalentInjection.minQ>
+        <cim:EquivalentInjection.maxQ>0</cim:EquivalentInjection.maxQ>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:EquivalentInjection>
+    <cim:EquivalentInjection rdf:ID="_XNODE1_NHV2_ACLS_EI">
+        <cim:IdentifiedObject.name>XNODE1_NHV2_EI</cim:IdentifiedObject.name>
+        <cim:EquivalentInjection.regulationCapability>false</cim:EquivalentInjection.regulationCapability>
+        <cim:EquivalentInjection.minP>0</cim:EquivalentInjection.minP>
+        <cim:EquivalentInjection.maxP>0</cim:EquivalentInjection.maxP>
+        <cim:EquivalentInjection.minQ>0</cim:EquivalentInjection.minQ>
+        <cim:EquivalentInjection.maxQ>0</cim:EquivalentInjection.maxQ>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:EquivalentInjection>
+    <cim:EquivalentInjection rdf:ID="_NHV1_XNODE2_ACLS_EI">
+        <cim:IdentifiedObject.name>NHV1_XNODE2_EI</cim:IdentifiedObject.name>
+        <cim:EquivalentInjection.regulationCapability>false</cim:EquivalentInjection.regulationCapability>
+        <cim:EquivalentInjection.minP>0</cim:EquivalentInjection.minP>
+        <cim:EquivalentInjection.maxP>0</cim:EquivalentInjection.maxP>
+        <cim:EquivalentInjection.minQ>0</cim:EquivalentInjection.minQ>
+        <cim:EquivalentInjection.maxQ>0</cim:EquivalentInjection.maxQ>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:EquivalentInjection>
+    <cim:EquivalentInjection rdf:ID="_XNODE2_NHV2_ACLS_EI">
+        <cim:IdentifiedObject.name>XNODE2_NHV2_EI</cim:IdentifiedObject.name>
+        <cim:EquivalentInjection.regulationCapability>false</cim:EquivalentInjection.regulationCapability>
+        <cim:EquivalentInjection.minP>0</cim:EquivalentInjection.minP>
+        <cim:EquivalentInjection.maxP>0</cim:EquivalentInjection.maxP>
+        <cim:EquivalentInjection.minQ>0</cim:EquivalentInjection.minQ>
+        <cim:EquivalentInjection.maxQ>0</cim:EquivalentInjection.maxQ>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:EquivalentInjection>
+    <cim:RegulatingControl rdf:ID="_GEN_RC">
+        <cim:IdentifiedObject.name>RC_GEN</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.Terminal rdf:resource="#_GEN_SM_T_1"/>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+    </cim:RegulatingControl>
+    <cim:SynchronousMachine rdf:ID="_GEN">
+        <cim:IdentifiedObject.name>GEN</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_VLGEN"/>
+        <cim:RotatingMachine.GeneratingUnit rdf:resource="#_GEN_GU"/>
+        <cim:RegulatingCondEq.RegulatingControl rdf:resource="#_GEN_RC"/>
+        <cim:SynchronousMachine.minQ>-9999.99</cim:SynchronousMachine.minQ>
+        <cim:SynchronousMachine.maxQ>9999.99</cim:SynchronousMachine.maxQ>
+        <cim:RotatingMachine.ratedS>9999.99</cim:RotatingMachine.ratedS>
+        <cim:SynchronousMachine.type rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#SynchronousMachineKind.generatorOrMotor"/>
+    </cim:SynchronousMachine>
+    <cim:GeneratingUnit rdf:ID="_GEN_GU">
+        <cim:IdentifiedObject.name>GU_GEN</cim:IdentifiedObject.name>
+        <cim:GeneratingUnit.minOperatingP>-9999.99</cim:GeneratingUnit.minOperatingP>
+        <cim:GeneratingUnit.maxOperatingP>4999</cim:GeneratingUnit.maxOperatingP>
+        <cim:GeneratingUnit.initialP>607</cim:GeneratingUnit.initialP>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_P1"/>
+    </cim:GeneratingUnit>
+    <cim:ACLineSegment rdf:ID="_NHV1_XNODE1">
+        <cim:IdentifiedObject.name>NHV1_XNODE1</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>1.5</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>20</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.000193</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_XNODE1_NHV2">
+        <cim:IdentifiedObject.name>XNODE1_NHV2</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>1.5</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>13</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.000193</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_NHV1_XNODE2">
+        <cim:IdentifiedObject.name>NHV1_XNODE2</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>1.5</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>20</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.000193</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:ACLineSegment>
+    <cim:ACLineSegment rdf:ID="_XNODE2_NHV2">
+        <cim:IdentifiedObject.name>XNODE2_NHV2</cim:IdentifiedObject.name>
+        <cim:ACLineSegment.r>1.5</cim:ACLineSegment.r>
+        <cim:ACLineSegment.x>13</cim:ACLineSegment.x>
+        <cim:ACLineSegment.bch>0.000193</cim:ACLineSegment.bch>
+        <cim:ConductingEquipment.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:ACLineSegment>
+    <cim:PowerTransformer rdf:ID="_NGEN_NHV1">
+        <cim:IdentifiedObject.name>NGEN_NHV1</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_P1"/>
+    </cim:PowerTransformer>
+    <cim:PowerTransformerEnd rdf:ID="_NGEN_NHV1_TW1">
+        <cim:IdentifiedObject.name>NGEN_NHV1_1</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>1</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0.00095970461538</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0.03997617419346</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>24</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_NGEN_NHV1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_NGEN_NHV1_PT_T_1"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_24_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformerEnd rdf:ID="_NGEN_NHV1_TW2">
+        <cim:IdentifiedObject.name>NGEN_NHV1_2</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>2</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>400</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_NGEN_NHV1"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_NGEN_NHV1_PT_T_2"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformer rdf:ID="_NHV2_NLOAD">
+        <cim:IdentifiedObject.name>NHV2_NLOAD</cim:IdentifiedObject.name>
+        <cim:Equipment.EquipmentContainer rdf:resource="#_P2"/>
+    </cim:PowerTransformer>
+    <cim:PowerTransformerEnd rdf:ID="_NHV2_NLOAD_TW1">
+        <cim:IdentifiedObject.name>NHV2_NLOAD_1</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>1</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0.3028360839609</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>25.95561202128157</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>400</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_NHV2_NLOAD"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_NHV2_NLOAD_PT_T_1"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_380_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:PowerTransformerEnd rdf:ID="_NHV2_NLOAD_TW2">
+        <cim:IdentifiedObject.name>NHV2_NLOAD_2</cim:IdentifiedObject.name>
+        <cim:TransformerEnd.endNumber>2</cim:TransformerEnd.endNumber>
+        <cim:PowerTransformerEnd.r>0</cim:PowerTransformerEnd.r>
+        <cim:PowerTransformerEnd.x>0</cim:PowerTransformerEnd.x>
+        <cim:PowerTransformerEnd.g>0</cim:PowerTransformerEnd.g>
+        <cim:PowerTransformerEnd.b>0</cim:PowerTransformerEnd.b>
+        <cim:PowerTransformerEnd.ratedS>100</cim:PowerTransformerEnd.ratedS>
+        <cim:PowerTransformerEnd.ratedU>158</cim:PowerTransformerEnd.ratedU>
+        <cim:PowerTransformerEnd.PowerTransformer rdf:resource="#_NHV2_NLOAD"/>
+        <cim:TransformerEnd.Terminal rdf:resource="#_NHV2_NLOAD_PT_T_2"/>
+        <cim:TransformerEnd.BaseVoltage rdf:resource="#_150_BV"/>
+    </cim:PowerTransformerEnd>
+    <cim:TapChangerControl rdf:ID="_NHV2_NLOAD_RTC_1_RC">
+        <cim:IdentifiedObject.name>NHV2_NLOAD_RTC_RC</cim:IdentifiedObject.name>
+        <cim:RegulatingControl.mode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#RegulatingControlModeKind.voltage"/>
+        <cim:RegulatingControl.Terminal rdf:resource="#_NHV2_NLOAD_PT_T_2"/>
+    </cim:TapChangerControl>
+    <cim:RatioTapChanger rdf:ID="_NHV2_NLOAD_PT_RTC_1">
+        <cim:IdentifiedObject.name>NHV2_NLOAD_RTC</cim:IdentifiedObject.name>
+        <cim:RatioTapChanger.TransformerEnd rdf:resource="#_NHV2_NLOAD_TW1"/>
+        <cim:RatioTapChanger.stepVoltageIncrement>-15.3350426290975</cim:RatioTapChanger.stepVoltageIncrement>
+        <cim:TapChanger.lowStep>0</cim:TapChanger.lowStep>
+        <cim:TapChanger.highStep>2</cim:TapChanger.highStep>
+        <cim:TapChanger.normalStep>1</cim:TapChanger.normalStep>
+        <cim:TapChanger.neutralStep>1</cim:TapChanger.neutralStep>
+        <cim:TapChanger.neutralU>400</cim:TapChanger.neutralU>
+        <cim:TapChanger.ltcFlag>true</cim:TapChanger.ltcFlag>
+        <cim:RatioTapChanger.tculControlMode rdf:resource="http://iec.ch/TC57/2013/CIM-schema-cim16#TransformerControlMode.volt"/>
+        <cim:RatioTapChanger.RatioTapChangerTable rdf:resource="#_NHV2_NLOAD_PT_1_RTC_T"/>
+        <cim:TapChanger.TapChangerControl rdf:resource="#_NHV2_NLOAD_RTC_1_RC"/>
+    </cim:RatioTapChanger>
+    <cim:RatioTapChangerTable rdf:ID="_NHV2_NLOAD_PT_1_RTC_T">
+        <cim:IdentifiedObject.name>NHV2_NLOAD_TABLE</cim:IdentifiedObject.name>
+    </cim:RatioTapChangerTable>
+    <cim:RatioTapChangerTablePoint rdf:ID="_NHV2_NLOAD_PT_1_0_RTCS">
+        <cim:TapChangerTablePoint.r>0</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>0</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>0</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>1.17568676406014</cim:TapChangerTablePoint.ratio>
+        <cim:RatioTapChangerTablePoint.RatioTapChangerTable rdf:resource="#_NHV2_NLOAD_PT_1_RTC_T"/>
+    </cim:RatioTapChangerTablePoint>
+    <cim:RatioTapChangerTablePoint rdf:ID="_NHV2_NLOAD_PT_1_1_RTCS">
+        <cim:TapChangerTablePoint.r>0</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>0</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>1</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>0.99933377748168</cim:TapChangerTablePoint.ratio>
+        <cim:RatioTapChangerTablePoint.RatioTapChangerTable rdf:resource="#_NHV2_NLOAD_PT_1_RTC_T"/>
+    </cim:RatioTapChangerTablePoint>
+    <cim:RatioTapChangerTablePoint rdf:ID="_NHV2_NLOAD_PT_1_2_RTCS">
+        <cim:TapChangerTablePoint.r>0</cim:TapChangerTablePoint.r>
+        <cim:TapChangerTablePoint.x>0</cim:TapChangerTablePoint.x>
+        <cim:TapChangerTablePoint.g>0</cim:TapChangerTablePoint.g>
+        <cim:TapChangerTablePoint.b>0</cim:TapChangerTablePoint.b>
+        <cim:TapChangerTablePoint.step>2</cim:TapChangerTablePoint.step>
+        <cim:TapChangerTablePoint.ratio>0.86898591147819</cim:TapChangerTablePoint.ratio>
+        <cim:RatioTapChangerTablePoint.RatioTapChangerTable rdf:resource="#_NHV2_NLOAD_PT_1_RTC_T"/>
+    </cim:RatioTapChangerTablePoint>
+</rdf:RDF>
