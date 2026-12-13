@@ -682,7 +682,10 @@ class _Converter: # pylint: disable=too-many-instance-attributes
             self.note("disconnected branch(es) not added")
             return
         rated0 = _or(_num(tr, "ratedU0"), _num(tr, "ratedU1"))
-        star = self._new_bus({"id": tr["id"], "nominalV": rated0})
+        # the star bus starts at the angle of the first connected winding's
+        # bus, which matters for networks of large angles
+        start = next((self.buses[b - 1][8] for b in ends if b is not None), 0.0)
+        star = self._new_bus({"id": tr["id"], "nominalV": rated0}, angle=start)
         for n, bus in enumerate(ends, 1):
             leg = tr.get(f"leg{n}", tr)
             suffix = "" if f"leg{n}" in tr else str(n)
