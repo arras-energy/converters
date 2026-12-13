@@ -54,9 +54,9 @@ def test_errors(tmp_path):
     with pytest.raises(ModelError, match="format 'xyz' is not supported"):
         ca.read(Model(), "a.glm", format="xyz")
 
-@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.powsybl, ca.dynawo, ca.cim, ca.cyme, ca.synergee, ca.dew])
+@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.cyme, ca.synergee, ca.dew])
 def test_docstring_examples(module, monkeypatch, request):
-    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.powsybl, ca.dynawo, ca.cim):
+    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim):
         request.getfixturevalue("pypower")
     if module in (ca.cyme, ca.synergee, ca.dew):
         request.getfixturevalue("powerflow")
