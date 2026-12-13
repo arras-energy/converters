@@ -1,0 +1,68 @@
+Project:                Converter tests                   ETAP                              Page:            1
+                                                          19.0.1C
+Location:               Test                                                                Date:            12-13-2026
+Filename:               TEST-LF                           Study Case: LF                    Config.:         Normal
+
+Bus Input Data
+                                                                                                                              Load
+Bus                                                                                         Initial Voltage                   Constant kVA                      Constant Z                        Constant I                        Generic
+ID                      Type             Nom. kV          Base kV          Sub-sys          %Mag.            Ang.             MW               Mvar             MW               Mvar             MW               Mvar             MW               Mvar
+Utility Bus             SWNG             13.8             13.8             1                100.0            0.0
+Main 4.16               Load             4.16             4.16             1                100.0            0.0              2.0              1.2
+MCC-1                   Load             4.16             4.16             1                100.0            0.0                                                0.5              0.3
+MCC-1A                  Load             4.16             4.16             1                100.0            0.0              0.3              0.1
+Gen Bus                 Gen.             4.16             4.16             1                100.0            0.0
+LV Panel                Load             0.48             0.48             1                100.0            0.0              0.4              0.25                                               0.05             0.02
+Total Number of Buses: 6                                                                                                      2.7              1.55             0.5              0.3              0.05             0.02             0                0
+
+                        Generation Bus                                                      Voltage                           Generation                                         Mvar Limits
+ID                      kV               Type             Sub-sys          %Mag.            Angle            MW               Mvar             %PF              Max              Min
+Utility Bus             13.8             Swing            1                100.0            0.0
+Gen Bus                 4.16             Voltage Control  1                101.0                             1.0                                                1.5              -1.5
+
+Project:                Converter tests                   ETAP                              Page:            1
+                                                          19.0.1C
+Location:               Test                                                                Date:            12-13-2026
+Filename:               TEST-LF                           Study Case: LF                    Config.:         Normal
+
+2-Winding Transformer Input Data
+Transformer                              Rating                                                                               Z Variation                                        % Tap Setting                     Adjusted         Phase Shift
+ID                      Phase            MVA              Prim. kV         Sec. kV          %Z               X/R              + 5%             - 5%             % Tol.           Prim.            Sec.             %Z               Type             Angle
+T1                      3-Phase          10.0             13.8             4.16             6.5              12.0             0                0                0                2.5              0.0              6.5              Std Pos. Seq.    0.0
+T2                      3-Phase          1.5              4.16             0.48             5.75             6.0              0                0                0                0.0              0.0              5.75             Std Pos. Seq.    30.0
+
+Project:                Converter tests                   ETAP                              Page:            1
+                                                          19.0.1C
+Location:               Test                                                                Date:            12-13-2026
+Filename:               TEST-LF                           Study Case: LF                    Config.:         Normal
+
+Branch Connections
+CKT/Branch                               Connected Bus ID                  % Impedance, Pos. Seq., 100 MVA Base
+ID                      Type             From Bus         To Bus           R                X                Z                Y
+T1                      2W XFMR          Utility Bus      Main 4.16        5.4              64.78            65.0
+T2                      2W XFMR          LV Panel         MCC-1            63.02            378.12           383.33
+C1                      Cable            Main 4.16        MCC-1            2.1              1.3              2.47             0.0004
+C2                      Cable            Main 4.16        Gen Bus          1.5              1.0              1.8              0.0002
+CB-T                    Tie Breakr       MCC-1            MCC-1A
+
+Project:                Converter tests                   ETAP                              Page:            1
+                                                          19.0.1C
+Location:               Test                                                                Date:            12-13-2026
+Filename:               TEST-LF                           Study Case: LF                    Config.:         Normal
+
+LOAD FLOW REPORT
+Bus                                      Voltage                           Generation                        Load                              Load Flow
+ID                      kV               % Mag.           Ang.             MW               Mvar             MW               Mvar             ID               MW               Mvar             Amp              %PF              %Tap
+Utility Bus             13.8             100.0            0.0              0                0                0                0
+                                                                                                                                               (flows)          0.0              0.0              0.0              0.0
+Main 4.16               4.16             100.913          -1.0             0                0                0                0
+                                                                                                                                               (flows)          0.0              0.0              0.0              0.0
+MCC-1                   4.16             100.878          -1.0             0                0                0                0
+                                                                                                                                               (flows)          0.0              0.0              0.0              0.0
+MCC-1A                  4.16             100.878          -1.0             0                0                0                0
+                                                                                                                                               (flows)          0.0              0.0              0.0              0.0
+Gen Bus                 4.16             101.0            -1.1             0                0                0                0
+                                                                                                                                               (flows)          0.0              0.0              0.0              0.0
+LV Panel                0.48             99.556           -31.9            0                0                0                0
+                                                                                                                                               (flows)          0.0              0.0              0.0              0.0
+* Indicates a voltage regulated bus
