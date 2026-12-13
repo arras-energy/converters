@@ -90,11 +90,24 @@ class Feeder: # pylint: disable=too-many-instance-attributes
     #
     # elements
     #
-    def source(self, node:str, v_ll:float, angle:float=0.0, nominal_ll:float|None=None):
+    def source(self, node:str, v_ll:float, angle:float=0.0, nominal_ll:float|None=None,
+            z1:complex|None=None, z0:complex|None=None):
         """A swing node at a line to line voltage (V) and angle (deg), with
-        a nominal line to line voltage (default: `v_ll`)"""
-        self.swing[self.node(node)] = (v_ll / math.sqrt(3), angle)
-        self.base[self.node(node)] = (nominal_ll or v_ll) / math.sqrt(3)
+        a nominal line to line voltage (default: `v_ll`)
+
+        With a source impedance (`z1`, `z0`: positive and zero sequence,
+        Ohm), the swing node is `NODE_source` behind a line of that
+        impedance (`overhead_line_NODE_source`, 1 m long) to `node`.
+        """
+        # pylint: disable=too-many-arguments,too-many-positional-arguments
+        swing = node
+        if z1 is not None and (z1 or z0):
+            swing = f"{node}_source"
+            z0 = z1 if z0 is None else z0
+            z = [[(2 * z1 + z0) / 3 if i == j else (z0 - z1) / 3 for j in range(3)] for i in range(3)]
+            self.line(f"{node}_source", swing, node, "ABC", 1.0, z)
+        self.swing[self.node(swing)] = (v_ll / math.sqrt(3), angle)
+        self.base[self.node(swing)] = (nominal_ll or v_ll) / math.sqrt(3)
 
     def nominal(self, node:str, v_ln:float):
         """Give a node its nominal line to neutral voltage (V), when the
@@ -290,6 +303,11 @@ class Feeder: # pylint: disable=too-many-instance-attributes
                         nominal[other] = nominal[node] * ratio
                         nxt.append(other)
             queue = nxt
+        reached = set(nominal)
+        dropped = [c for c in self.children if c["parent"] not in reached]
+        if dropped:
+            self.note("load(s) and capacitor(s) at nodes without a path to a source not converted", len(dropped))
+            self.children = [c for c in self.children if c["parent"] in reached]
         for node, v in self.base.items():
             nominal.setdefault(node, v)
         names = sorted({*graph, *(c["parent"] for c in self.children), *self.swing}, key=lambda x: (x not in nominal, x))
