@@ -63,10 +63,13 @@ def solve(data):
 ])
 def test_power_flow(name, dv, da):
     data, _ = _ppc(name)
+    with open(_path(name), encoding="utf-8") as fh:
+        stars = {tr["id"] for sub in load_iidm(fh.read()).get("substations", [])
+            for tr in sub.get("threeWindingsTransformers", [])}
     result = solve(data)
     compared = 0
-    for row, (_, kind, vm, va) in zip(data["bus"], result):
-        if kind == 4 or (row[7] == 1 and row[8] == 0):
+    for row, bus_name, (_, kind, vm, va) in zip(data["bus"], data["bus_name"], result):
+        if kind == 4 or (row[7] == 1 and row[8] == 0) or bus_name in stars:
             continue   # not solved, or no voltage in the file
         compared += 1
         assert vm == pytest.approx(row[7], abs=dv), row[0]

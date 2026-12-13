@@ -29,6 +29,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | SynerGEE (Synergi Electric) model database and warehouse | `.mdb` | `converters.arras.synergee` | ✔ | |
 | EDD DEW/ISM model, with its equipment database (`.xlsx`) | `.dew` | `converters.arras.dew` | ✔ | |
 | OpenDSS script | `.dss` | `converters.arras.opendss` | ✔ | |
+| DIgSILENT PowerFactory DGS export | `.dgs` | `converters.arras.powerfactory` | ✔ | |
 
     from arras.model import Model
     import converters.arras as ca
