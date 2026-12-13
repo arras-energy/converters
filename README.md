@@ -66,7 +66,7 @@ from git: install it as `.github/workflows/validate-arras.yaml` does.
 
 ## GridLAB-D converters
 
-The following converters are available for Arras Energy.
+The following converters are available for Arras Energy when using `gridlabd`.
 
 | From format | To format | Input type | Output Type | Description   
 | ----------- | --------- | ---------- | ----------- | -----------
