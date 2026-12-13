@@ -5,7 +5,7 @@ Run from the repository root:
     pip install -e ".[test]"
     pip install --no-deps "arras @ git+https://github.com/arras-energy/arras" \
         "arras-pypower @ git+https://github.com/arras-energy/arras-pypower" \
-        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, MATPOWER, pandapower, and IIDM tests; arras-powerflow: CYME, SynerGEE, and DEW tests
+        "arras-powerflow @ git+https://github.com/arras-energy/arras-powerflow"   # arras-pypower: RAW, EPC, AUX, PY, MATPOWER, pandapower, IIDM, and Dynawo tests; arras-powerflow: CYME, SynerGEE, and DEW tests
     pip install flask numpy scipy pandas "pypower8 @ git+https://github.com/eudoxys/pypower8"   # their other requirements
     pytest src/converters/arras/_test
 
@@ -27,6 +27,7 @@ of every module in the module registry.
 | File | Checks |
 | ---- | ------ |
 | `conftest.py` | Fixtures: no module installs, empty class registry, `pypower` skip |
+| `test_dynawo.py` | `converters.arras.dynawo`: two Dynawo IEEE 14-bus cases (`data/dynawo/`): job selection, notes on dynamic models and parameters, the network read as `converters.arras.powsybl` reads it, a network split by node-breaker voltage levels, a power flow that holds the generator set points (with `pypower8`), the `.jobs` format, errors |
 | `test_glm.py` | `converters.arras.glm`: macros, nested objects, `modify`, schedules, includes, round trip, same output as `arras.model.Model.write_glm()`, errors naming file and line, GLM that gridlabd loads and `arras` objects cannot hold as written (anonymous `CLASS:` headers, names with whitespace, `CLASS:ID` references through the load index, reused ids, decimal integers; #14) |
 | `test_gldjson.py` | `converters.arras.gldjson`: JSON sections, `FSO_MINIMAL`, round trip from a file, text, and dict, same output as `Model.to_json()` and `Model.write_json()`, errors |
 | `test_ppcase.py` | `converters.arras.ppcase` and `_pypower`: IEEE 14-bus case, round trip of every table (with `gencost` and `dcline`) through PY and GLM, bus numbers filled from references, the case file is never run, errors |
