@@ -15,7 +15,7 @@ Syntax
     m = Model()
     ca.read(m, FILE, [format])          # the extension of FILE gives the format
     ca.write(m, FILE, [format])         # returns the text written
-    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, dgs
+    ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, dgs, etap
     ca.FORMAT.write(m, [FILE])
 
 Arguments
@@ -47,6 +47,7 @@ Formats
 | `cgmes` | `.zip` | `converters.arras.cim` | ✔ | — | CIM network: an archive of CGMES profiles (or distribution CIM files) |
 | `dss` | `.dss` | `converters.arras.opendss` | ✔ | — | OpenDSS script (with the files it redirects to), as `module powerflow` objects |
 | `dgs` | `.dgs` | `converters.arras.powerfactory` | ✔ | — | DIgSILENT PowerFactory DGS export, as `module pypower` objects |
+| `etap` | `.xlsx` | `converters.arras.etap` | ✔ | — | ETAP load flow report (Excel, CSV, or text export), as `module pypower` objects |
 | `mdb` | `.mdb` | `converters.arras.cyme` | ✔ | — | CYME (CYMDIST) network database, as `module powerflow` objects |
 | `synergee` | `.mdb` | `converters.arras.synergee` | ✔ | — | SynerGEE (Synergi Electric) model database and its equipment warehouse, as `module powerflow` objects |
 | `dew` | `.dew` | `converters.arras.dew` | ✔ | — | EDD DEW/ISM model file with its equipment database (`.xlsx`), as `module powerflow` objects |
@@ -106,6 +107,10 @@ What is not promised
 - PowerFactory DGS files are converted as PowSyBl converts them to IIDM,
   with the T model of transformers: HVDC, SVCs, motors, towers, and
   characteristics are not converted (`converters.arras.powerfactory`).
+- ETAP networks are read from the input data pages of a load flow report
+  exported to Excel or text (not from DataX spreadsheets or project
+  databases); constant current loads become constant power loads
+  (`converters.arras.etap`).
 - MATPOWER case files are parsed, not run: only literal assignments are
   read (`converters.arras.matpower`).
 - IIDM networks are read from XML or JSON (not binary IIDM) without
@@ -152,6 +157,7 @@ flowchart LR
     DEW[".dew + .xlsx (DEW)"] --> dew[converters.arras.dew] --> M
     DSS[".dss (OpenDSS)"] --> opendss[converters.arras.opendss] --> M
     DGS[".dgs (PowerFactory)"] --> powerfactory[converters.arras.powerfactory] --> P
+    ETAP[".xlsx .csv .txt (ETAP report)"] --> etap[converters.arras.etap] --> P
 ```
 
 Examples
@@ -179,7 +185,7 @@ import os
 from arras.model import Model, ModelError
 import arras.urls
 
-from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, powerfactory
+from converters.arras import glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, powerfactory, etap
 
 FORMATS = {
     "glm": {"extension": ".glm", "module": glm, "read": glm.read, "write": glm.write},
@@ -202,12 +208,13 @@ FORMATS = {
     "dew": {"extension": ".dew", "module": dew, "read": dew.read, "write": None},
     "dss": {"extension": ".dss", "module": opendss, "read": opendss.read, "write": None},
     "dgs": {"extension": ".dgs", "module": powerfactory, "read": powerfactory.read, "write": None},
+    "etap": {"extension": ".xlsx", "module": etap, "read": etap.read, "write": None},
 }
 """Formats: file extension, module, and the `read` and `write` functions
 (`None` when the format cannot be written); `format_of()` takes the first
 format with an extension"""
 
-__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "pgm", "powsybl", "dynawo", "cim", "cyme", "synergee", "dew", "opendss", "powerfactory", "ModelError"]
+__all__ = ["FORMATS", "format_of", "read", "write", "glm", "gldjson", "psse", "pslf", "powerworld", "ppcase", "matpower", "pandapower", "pgm", "powsybl", "dynawo", "cim", "cyme", "synergee", "dew", "opendss", "powerfactory", "etap", "ModelError"]
 
 def format_of(file:str) -> str:
     """The format of a file name or URL, from its extension
@@ -294,7 +301,7 @@ def write(model:Model, file:str, format:str|None=None) -> str: # pylint: disable
     ----------
     - `arras.model.ModelError`: the format is not supported or cannot be
       written (`raw`, `epc`, `aux`, `pandapower`, `pgm`, `xiidm`, `iidm`, `jiidm`,
-      `dynawo`, `cim`, `cgmes`, `mdb`, `synergee`, `dew`, `dss`, `dgs`)
+      `dynawo`, `cim`, `cgmes`, `mdb`, `synergee`, `dew`, `dss`, `dgs`, `etap`)
     """
     fmt, spec = _spec(file, format)
     if spec["write"] is None:
