@@ -23,12 +23,14 @@ def test_format_of():
     assert ca.format_of("grid.xiidm") == "xiidm"
     assert ca.format_of("IEEE14.jobs") == "dynawo"
     assert ca.format_of("grid.DGS") == "dgs"
+    assert ca.format_of("LF.xlsx") == "etap"
+    assert ca.format_of("forecast.csv") == "openstef"
     assert ca.format_of("case_EQ.xml") == "cim"
     assert ca.format_of("feeder.mdb") == "mdb"
     assert ca.format_of("feeder.dew") == "dew"
     assert ca.format_of("https://example.com/path/model.glm?raw=true") == "glm"
-    with pytest.raises(ModelError, match="file type '.csv' is not supported"):
-        ca.format_of("data.csv")
+    with pytest.raises(ModelError, match="file type '.tsv' is not supported"):
+        ca.format_of("data.tsv")
 
 def test_read_write(tmp_path):
     m = Model()
@@ -55,10 +57,12 @@ def test_errors(tmp_path):
     with pytest.raises(ModelError, match="format 'xyz' is not supported"):
         ca.read(Model(), "a.glm", format="xyz")
 
-@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.cyme, ca.synergee, ca.dew, ca.opendss, ca.powerfactory])
+@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.cyme, ca.synergee, ca.dew, ca.opendss, ca.powerfactory, ca.etap, ca.openstef])
 def test_docstring_examples(module, monkeypatch, request):
-    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.powerfactory):
+    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.powerfactory, ca.etap, ca.openstef):
         request.getfixturevalue("pypower")
+    if module is ca.openstef:
+        request.getfixturevalue("tape")
     if module in (ca.cyme, ca.synergee, ca.dew, ca.opendss):
         request.getfixturevalue("powerflow")
     monkeypatch.chdir(ROOT)

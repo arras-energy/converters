@@ -5,7 +5,9 @@ distribution of a module that no installed package provides
 (`Model.module_installer` is `None` during each test). Tests of the RAW, EPC,
 AUX, PY, and pandapower converters need `module pypower` (the `arras-pypower`
 distribution), and those of the CYME converter `module powerflow` (the
-`arras-powerflow` distribution); they are skipped when it is not installed.
+`arras-powerflow` distribution), and those of the OpenSTEF converter
+`module tape` (the `arras-tape` distribution); they are skipped when it is
+not installed.
 
 Every test starts with an empty class registry (`arras.oclass.Class.reset()`)
 and no loaded modules (`arras.module.Module.reset()`): a module stays in
@@ -45,6 +47,12 @@ def powerflow():
     """Skip a test when no installed package provides `module powerflow`"""
     if module_entry_point("powerflow") is None:
         pytest.skip("module powerflow (arras-powerflow) is not installed")
+
+@pytest.fixture
+def tape():
+    """Skip a test when no installed package provides `module tape`"""
+    if module_entry_point("tape") is None:
+        pytest.skip("module tape (arras-tape) is not installed")
 
 def data(name:str) -> str:
     """Path of a test data file"""
