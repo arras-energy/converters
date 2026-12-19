@@ -48,8 +48,10 @@ def test_read_write(tmp_path):
     assert list(n.objects) == ["a"]
 
 def test_errors(tmp_path):
-    with pytest.raises(ModelError, match="cannot be written"):
+    with pytest.raises(ModelError, match="no pypower.bus objects"):
         ca.write(Model(), str(tmp_path / "a.raw"))
+    with pytest.raises(ModelError, match="no pypower.bus objects"):
+        ca.write(Model(), str(tmp_path / "a.ecf"))
     with pytest.raises(ModelError, match="format 'epc' cannot be written"):
         ca.write(Model(), str(tmp_path / "a.epc"))
     with pytest.raises(ModelError, match="format 'aux' cannot be written"):
@@ -57,9 +59,9 @@ def test_errors(tmp_path):
     with pytest.raises(ModelError, match="format 'xyz' is not supported"):
         ca.read(Model(), "a.glm", format="xyz")
 
-@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.cyme, ca.synergee, ca.dew, ca.opendss, ca.powerfactory, ca.etap, ca.openstef])
+@pytest.mark.parametrize("module", [ca, ca.glm, ca.gldjson, ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.cyme, ca.synergee, ca.dew, ca.opendss, ca.powerfactory, ca.etap, ca.openstef, ca.hypersim])
 def test_docstring_examples(module, monkeypatch, request):
-    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.powerfactory, ca.etap, ca.openstef):
+    if module in (ca.ppcase, ca.matpower, ca.psse, ca.pslf, ca.powerworld, ca.pandapower, ca.pgm, ca.powsybl, ca.dynawo, ca.cim, ca.powerfactory, ca.etap, ca.openstef, ca.hypersim):
         request.getfixturevalue("pypower")
     if module is ca.openstef:
         request.getfixturevalue("tape")
