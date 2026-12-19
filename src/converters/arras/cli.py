@@ -4,7 +4,7 @@
 Syntax
 ------
 
-    convert -i|--input INPUT -o|--output OUTPUT [-f|--from FORMAT] [-t|--to FORMAT] [-v|--verbose] [-d|--debug] [-w|--warning]
+    arras-convert -i|--input INPUT -o|--output OUTPUT [-f|--from FORMAT] [-t|--to FORMAT] [-v|--verbose] [-d|--debug] [-w|--warning]
 
 Arguments
 ---------
@@ -24,7 +24,7 @@ Arguments
 Description
 -----------
 
-`convert` reads `INPUT` into a new `arras.model.Model` with
+`arras-convert` reads `INPUT` into a new `arras.model.Model` with
 `converters.arras.read()` and writes it to `OUTPUT` with
 `converters.arras.write()`. The formats are expected to be chosen as
 follows:
@@ -36,22 +36,22 @@ follows:
    output format is the one that has the extension of `OUTPUT` and can be
    written, when there is exactly one.
 3. When more than one format has the extension (input `.json`: `json`,
-   `pandapower`, `pgm`; input `.mdb`: `mdb`, `synergee`), `convert` stops
+   `pandapower`, `pgm`; input `.mdb`: `mdb`, `synergee`), `arras-convert` stops
    with an error naming them, and `-f` (input) or `-t` (output) is
-   required. Unlike `converters.arras.read()`, `convert` does not look
+   required. Unlike `converters.arras.read()`, `arras-convert` does not look
    into the file to choose.
 4. An extension that no format has, a format that is not a key of
    `FORMATS`, and an output format that cannot be written are errors.
 
-On an error `convert` prints one line, `ERROR [convert]: MESSAGE`, to
+On an error `arras-convert` prints one line, `ERROR [arras-convert]: MESSAGE`, to
 stderr and returns exit code 1 (2 for usage errors, from `argparse`).
 
 Examples
 --------
 
-    convert -i case14.py -o case14.glm
-    convert -i network.json -f pandapower -o network.glm
-    convert -i feeder.mdb -f synergee -o feeder.json
+    arras-convert -i case14.py -o case14.glm
+    arras-convert -i network.json -f pandapower -o network.glm
+    arras-convert -i feeder.mdb -f synergee -o feeder.json
 
 The second and third commands need `-f`: `.json` and `.mdb` are the
 extensions of more than one format.
@@ -118,7 +118,7 @@ def main(argv:list[str]|None=None) -> int:
     -------
     - `int`: exit code (0 on success)
     """
-    parser = argparse.ArgumentParser(prog="convert",
+    parser = argparse.ArgumentParser(prog="arras-convert",
         description="Convert a model file from one format to another",
         epilog="See https://arras-energy.github.io/converters/converters/arras.html for the formats.")
     parser.add_argument("-i","--input",required=True,help="input file (or URL of a GLM or JSON file)")
@@ -144,13 +144,13 @@ def main(argv:list[str]|None=None) -> int:
         notes = ca.read(model, args.input, source)
         if args.verbose:
             for note in notes or []:
-                print(f"NOTE [convert]: {note}", file=sys.stderr)
+                print(f"NOTE [arras-convert]: {note}", file=sys.stderr)
         ca.write(model, args.output, target)
         return 0
     except Exception as err: # pylint: disable=broad-exception-caught
         if args.debug:
             raise
-        print(f"ERROR [convert]: {err}", file=sys.stderr)
+        print(f"ERROR [arras-convert]: {err}", file=sys.stderr)
         return 1
 
 if __name__ == "__main__":

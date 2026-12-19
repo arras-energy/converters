@@ -20,9 +20,9 @@ Syntax
 
 From the shell (`converters.arras.cli`):
 
-    convert -i|--input INPUT -o|--output OUTPUT [-f|--from FORMAT] [-t|--to FORMAT]
+    arras-convert -i|--input INPUT -o|--output OUTPUT [-f|--from FORMAT] [-t|--to FORMAT]
 
-`convert` chooses each format from the extension when exactly one format
+`arras-convert` chooses each format from the extension when exactly one format
 that can read the input (or write the output) has it; when more than one
 has it (input `.json` and `.mdb`), `-f` or `-t` is required.
 

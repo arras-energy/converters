@@ -39,17 +39,16 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
     ca.read(m, "case14.py")        # the extension gives the format
     ca.write(m, "case14.glm")
 
-From the shell, the `convert` command does the same:
+From the shell, the `arras-convert` command does the same:
 
-    convert -i case14.py -o case14.glm
-    convert -i network.json -f pandapower -o network.glm
+    arras-convert -i case14.py -o case14.glm
+    arras-convert -i network.json -f pandapower -o network.glm
 
 Each format comes from the extension of the file when only one format
 reads (for `-i|--input`) or writes (for `-o|--output`) files with that
 extension. Otherwise `-f|--from` or `-t|--to` gives it: input `.json`
 (`json`, `pandapower`, `pgm`) and `.mdb` (`mdb`, `synergee`) files need
-`-f`. `convert --help` lists the options; ImageMagick 6 also installs a
-`convert` command, and the one found first on `PATH` runs.
+`-f`. `arras-convert --help` lists the options.
 
 RAW, EPC, AUX, PY, MATPOWER, pandapower, power-grid-model, IIDM, Dynawo, and CGMES files become `module pypower` objects, which need the
 [`arras-pypower`](https://github.com/arras-energy/arras-pypower)

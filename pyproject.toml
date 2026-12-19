@@ -36,8 +36,8 @@ arras = ["arras @ git+https://github.com/arras-energy/arras"]
 test = ["pytest"]
 
 [project.scripts]
-# converters.arras command line interface: convert -i INPUT -o OUTPUT [-f FORMAT] [-t FORMAT]
-convert = "converters.arras.cli:main"
+# converters.arras command line interface: arras-convert -i INPUT -o OUTPUT [-f FORMAT] [-t FORMAT]
+arras-convert = "converters.arras.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/arras-energy/converters"

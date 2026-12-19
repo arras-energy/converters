@@ -1,4 +1,4 @@
-"""Tests of `converters.arras.cli` (the `convert` command)"""
+"""Tests of `converters.arras.cli` (the `arras-convert` command)"""
 
 import os
 import subprocess
@@ -98,14 +98,14 @@ def test_convert_ambiguous_input_needs_from(tmp_path, capsys):
     out = str(tmp_path / "case14.glm")
     assert main(["-i", data("case14_pandapower.json"), "-o", out]) == 1
     err = capsys.readouterr().err
-    assert err.startswith("ERROR [convert]: ")
+    assert err.startswith("ERROR [arras-convert]: ")
     assert "-f|--from" in err and err.count("\n") == 1
     assert not os.path.exists(out)
 
 def test_convert_pandapower(pypower, tmp_path, capsys): # pylint: disable=unused-argument,redefined-outer-name
     out = str(tmp_path / "case14.glm")
     assert main(["-i", data("case14_pandapower.json"), "-f", "pandapower", "-o", out, "-v"]) == 0
-    assert "NOTE [convert]: pandapower version" in capsys.readouterr().err
+    assert "NOTE [arras-convert]: pandapower version" in capsys.readouterr().err
     m = Model()
     ca.read(m, out)
     assert m.get_object("pp_bus_14") is not None
@@ -121,7 +121,7 @@ def test_convert_errors(glm_file, tmp_path, capsys):
     assert main(["-i", glm_file, "-o", str(tmp_path / "meter.raw")]) == 1
     assert "-t|--to" in capsys.readouterr().err
     assert main(["-i", str(tmp_path / "missing.glm"), "-o", str(tmp_path / "x.glm")]) == 1
-    assert capsys.readouterr().err.startswith("ERROR [convert]: ")
+    assert capsys.readouterr().err.startswith("ERROR [arras-convert]: ")
     with pytest.raises(SystemExit) as exc:
         main(["-o", str(tmp_path / "x.glm")])
     assert exc.value.code == 2
