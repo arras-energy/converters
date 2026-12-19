@@ -18,6 +18,14 @@ Syntax
     ca.FORMAT.read(m, SOURCE)           # one format: glm, gldjson, psse, pslf, powerworld, ppcase, matpower, pandapower, pgm, powsybl, dynawo, cim, cyme, synergee, dew, opendss, dgs, etap, openstef, hypersim
     ca.FORMAT.write(m, [FILE])
 
+From the shell (`converters.arras.cli`):
+
+    arras-convert -i|--input INPUT -o|--output OUTPUT [-f|--from FORMAT] [-t|--to FORMAT]
+
+`arras-convert` chooses each format from the extension when exactly one format
+that can read the input (or write the output) has it; when more than one
+has it (input `.json` and `.mdb`), `-f` or `-t` is required.
+
 Arguments
 ---------
 - `m`: the model (`arras.model.Model`)
