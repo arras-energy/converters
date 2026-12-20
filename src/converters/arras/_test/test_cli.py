@@ -18,6 +18,11 @@ def data(name:str) -> str:
 
 GLM = "class meter { double power[kW]; } object meter { name m1; power 2 kW; }"
 
+def _read_only_extension() -> str:
+    """An extension that formats read but no format writes"""
+    writable = {spec["extension"] for spec in ca.FORMATS.values() if spec["write"] is not None}
+    return sorted({spec["extension"] for spec in ca.FORMATS.values()} - writable)[0]
+
 @pytest.fixture
 def glm_file(tmp_path):
     """A small GLM file"""
@@ -61,7 +66,7 @@ def test_choose_unknown_extension():
     with pytest.raises(ModelError, match="-f|--from"):
         choose_format("model.xyz", None, "read")
     with pytest.raises(ModelError, match="-t|--to"):
-        choose_format("model.raw", None, "write")
+        choose_format(f"model{_read_only_extension()}", None, "write")
     with pytest.raises(ModelError, match="-t|--to"):
         choose_format("model", None, "write")
 
@@ -118,7 +123,7 @@ def test_convert_py_to_matpower(pypower, tmp_path, capsys): # pylint: disable=un
         assert "mpc.bus" in fh.read()
 
 def test_convert_errors(glm_file, tmp_path, capsys):
-    assert main(["-i", glm_file, "-o", str(tmp_path / "meter.raw")]) == 1
+    assert main(["-i", glm_file, "-o", str(tmp_path / f"meter{_read_only_extension()}")]) == 1
     assert "-t|--to" in capsys.readouterr().err
     assert main(["-i", str(tmp_path / "missing.glm"), "-o", str(tmp_path / "x.glm")]) == 1
     assert capsys.readouterr().err.startswith("ERROR [arras-convert]: ")
