@@ -48,8 +48,12 @@ What is not promised
 - `write()` writes only the `module pypower` objects `bus`, `gen`,
   `branch`, `gencost`, and `dcline`; other objects of the model are left
   out.
-- `dcline` objects hold `Sfrom = Pf + j Pt` and `Sto = Qf + j Qt`, as
-  `arras-pypower`'s editor and `gridlabd convert -t pypower` write them.
+- `dcline` objects hold `Sfrom = PF + j QF` and `Sto = PT + j QT` (MVA
+  into the line at its 'from' end and out of it at its 'to' end), as the
+  `pypower.dcline` class documents and `arras-pypower` solves them (#46).
+  GLM files written with gridlabd's column order (`Sfrom = Pf + j Pt`,
+  `Sto = Qf + j Qt`: `gridlabd convert -t pypower`, and Arras PyPower and
+  these converters before #46) are read with their flows swapped.
 
 Examples
 --------
