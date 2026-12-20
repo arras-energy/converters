@@ -148,10 +148,11 @@ def from_ppc(model:Model, data:dict) -> list[str]: # pylint: disable=too-many-br
         values = _values("dcline", row)
         for key in ("Pf", "Pt", "Qf", "Qt"):
             values.pop(key)
-        # Sfrom = Pf + j Pt and Sto = Qf + j Qt, as arras-pypower's editor
-        # and `gridlabd convert -t pypower` write them
-        values["Sfrom"] = f"{_complex(row[3], row[4])} MVA"
-        values["Sto"] = f"{_complex(row[5], row[6])} MVA"
+        # Sfrom = PF + j QF and Sto = PT + j QT, the MVA at each end, as the
+        # pypower.dcline class documents and arras-pypower solves them (#46);
+        # gridlabd's column order (Sfrom = Pf + j Pt) is not used
+        values["Sfrom"] = f"{_complex(row[3], row[5])} MVA"
+        values["Sto"] = f"{_complex(row[4], row[6])} MVA"
         objects.append({"class": "pypower.dcline", "name": f"{PREFIX}_dcline_{n+1}",
             "from": _bus(row[0]), "to": _bus(row[1]),
             **{DCLINE_GLM.get(key, key): value for key, value in values.items()}})
@@ -263,8 +264,8 @@ def to_ppc(model:Model) -> dict: # pylint: disable=too-many-branches,too-many-lo
                     row.append(0.0)
                 else:
                     row.append(_value(model, "dcline", name, DCLINE_GLM.get(column, column), column))
-            pf, pt = _complex_value(model.get_property(name, "Sfrom"))
-            qf, qt = _complex_value(model.get_property(name, "Sto"))
+            pf, qf = _complex_value(model.get_property(name, "Sfrom"))
+            pt, qt = _complex_value(model.get_property(name, "Sto"))
             row[3:7] = [pf, pt, qf, qt]
             data["dcline"].append(_ends(model, name, row))
     return data

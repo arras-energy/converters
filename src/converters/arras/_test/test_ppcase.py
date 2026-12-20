@@ -85,7 +85,9 @@ def test_round_trip_all_tables():
     assert m.get_property("pp_gen_2", "status") == "OUT_OF_SERVICE"
     assert m.get_property("pp_branch_2", "status") == "OUT"
     assert m.get_property("pp_gencost_2", "costs") == "0,0,100,2000"
-    assert m.get_property("pp_dcline_1", "Sfrom") == "10+9.8j MVA"
+    # Sfrom = PF + j QF, Sto = PT + j QT (#46)
+    assert m.get_property("pp_dcline_1", "Sfrom") == "10+0j MVA"
+    assert m.get_property("pp_dcline_1", "Sto") == "9.8+0j MVA"
     before = _pypower.parse_py(CASE, "case3")
     after = _pypower.parse_py(ppcase.write(m), "case")
     for table in ("bus", "gen", "branch", "gencost", "dcline"):
@@ -128,3 +130,28 @@ def test_errors(tmp_path):
         ppcase.write(Model())
     with pytest.raises(ModelError, match="has no 'bus'"):
         _pypower.from_ppc(Model(), {"baseMVA": 100, "gen": [], "branch": []})
+
+@pytest.mark.usefixtures("pypower")
+def test_dcline_flows(tmp_path, monkeypatch):
+    """A converted DC line carries its flow in an arras power flow: `Sfrom`
+    and `Sto` are the MVA at each end, which the dcline class keeps (#46);
+    with gridlabd's order (`Sto = Qf + j Qt`) it carried nothing"""
+    from arras.runner import Runner # pylint: disable=import-outside-toplevel
+    with open(os.path.join(DATA, "case14.py"), encoding="utf-8") as fh:
+        text = fh.read()
+    text = text.replace("    return ppc", "    ppc[\"dcline\"] = array([\n"
+        "        [4, 5, 1, 20, 19.6, 0, 0, 1.01, 1.01, 0, 50, 0, 0, 0, 0, 0, 0.02],\n"
+        "    ])\n\n    return ppc")
+    path = tmp_path / "dc14.py"
+    path.write_text(text, encoding="utf-8")
+    monkeypatch.chdir(tmp_path)
+    m = Model()
+    ppcase.read(m, str(path))
+    assert m.get_property("pp_dcline_1", "Sfrom") == "20+0j MVA"
+    assert m.get_property("pp_dcline_1", "Sto") == "19.6+0j MVA"
+    m.globals.set("pypower::stop_on_failure", "TRUE")
+    runner = Runner(model=m)
+    assert runner.returncode == 0, runner.stderr
+    flow = complex(m.get_property("pp_dcline_1", "flow_from").split()[0].replace("i", "j"))
+    assert flow.real == pytest.approx(20.0)
+    assert ppcase.write(m).count("[4, 5, 1, 20, 19.6, 0, 0,") == 1
