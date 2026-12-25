@@ -15,7 +15,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | ------ | --------- | ------ | :--: | :---: |
 | Arras Energy GLM | `.glm` | `converters.arras.glm` | ✔ | ✔ |
 | gridlabd JSON | `.json` | `converters.arras.gldjson` | ✔ | ✔ |
-| PSS/E RAW (revisions 23–35) | `.raw` | `converters.arras.psse` | ✔ | |
+| PSS/E RAW (read: revisions 23–35; write: 32, 34, 35) | `.raw` | `converters.arras.psse` | ✔ | ✔ |
 | GE PSLF EPC | `.epc` | `converters.arras.pslf` | ✔ | |
 | PowerWorld auxiliary file | `.aux` | `converters.arras.powerworld` | ✔ | |
 | PYPOWER case | `.py` | `converters.arras.ppcase` | ✔ | ✔ |
@@ -32,6 +32,7 @@ Documentation: https://arras-energy.github.io/converters/converters/arras.html
 | DIgSILENT PowerFactory DGS export | `.dgs` | `converters.arras.powerfactory` | ✔ | |
 | ETAP load flow report (Excel, CSV, or text export) | `.xlsx` | `converters.arras.etap` | ✔ | |
 | OpenSTEF load forecast (as a load player) | `.csv` | `converters.arras.openstef` | ✔ | |
+| OPAL-RT HYPERSIM design, through scripts run with HYPERSIM's Python API (read: its device extract; write: a PSS/E case and its import script) | `.ecf` | `converters.arras.hypersim` | ✔ | ✔ |
 
     from arras.model import Model
     import converters.arras as ca

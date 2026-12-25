@@ -1,0 +1,1500 @@
+{
+ "format": "converters.arras.hypersim",
+ "version": 1,
+ "design": "case14.ecf",
+ "hypersim": "written by make_hypersim.py, not by HYPERSIM",
+ "frequency": 60.0,
+ "devices": [
+  {
+   "name": "PI1",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS1",
+    "net_2": "BUS2"
+   },
+   "parameters": {
+    "length": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.202606272,0.067535424",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.001640852576514,0.000546950858838",
+     "H/km"
+    ],
+    "Cseq": [
+     "8.038128e-09,1.6076257e-08",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI2",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1(a,b,c)": "BUS1",
+    "net_2(a,b,c)": "BUS5"
+   },
+   "parameters": {
+    "length": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Matrix",
+     "label": "Type"
+    },
+    "R": [
+     "0.31380624,0.125522496,0.125522496,0.125522496,0.31380624,0.125522496,0.125522496,0.125522496,0.31380624",
+     "Ohm/km"
+    ],
+    "L": [
+     "0.003436198511499,0.001374479404599,0.001374479404599,0.001374479404599,0.003436198511499,0.001374479404599,0.001374479404599,0.001374479404599,0.003436198511499",
+     "H/km"
+    ],
+    "C": [
+     "1.2483457e-08,-2.496691e-09,-2.496691e-09,-2.496691e-09,1.2483457e-08,-2.496691e-09,-2.496691e-09,-2.496691e-09,1.2483457e-08",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI3",
+   "type": "Constant Param, 3-ph",
+   "pins": {
+    "net_1": "BUS2",
+    "net_2": "BUS3"
+   },
+   "parameters": {
+    "length": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "R": [
+     "0.491252256,0.163750752,0.163750752",
+     "Ohm/km"
+    ],
+    "L": [
+     "0.005489937207579,0.001829979069193,0.001829979069193",
+     "H/km"
+    ],
+    "C": [
+     "6.667993e-09,1.3335986e-08,1.3335986e-08",
+     "F/km"
+    ],
+    "transp": {
+     "value": "Yes",
+     "label": "Continuously transposed line"
+    }
+   }
+  },
+  {
+   "name": "PI4",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS2",
+    "net_2": "BUS4"
+   },
+   "parameters": {
+    "length": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.607505184,0.202501728",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "4.889557652373391,1.62985255079113",
+     "mH/km"
+    ],
+    "Cseq": [
+     "0.005176067555407,0.010352135110814",
+     "uF/km"
+    ]
+   }
+  },
+  {
+   "name": "PI5",
+   "pins": {
+    "net_1": "BUS2",
+    "net_2": "BUS5"
+   },
+   "parameters": {
+    "length": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.59537808,0.19845936",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.0048218936286,0.0016072978762",
+     "H/km"
+    ],
+    "Cseq": [
+     "5.26741e-09,1.053482e-08",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI6",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS3",
+    "net_2": "BUS4"
+   },
+   "parameters": {
+    "p1": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "p2": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "p3": {
+     "value": "60",
+     "unit": "Hz",
+     "label": "Base frequency"
+    },
+    "p4": {
+     "value": "0.700549344,0.233516448,0.233516448",
+     "unit": "Ohm/km",
+     "label": "Resistance - R"
+    },
+    "p5": {
+     "value": "0.004742859830339,0.00158095327678,0.00158095327678",
+     "unit": "H/km",
+     "label": "Inductance - L"
+    },
+    "p6": {
+     "value": "1.948637e-09,3.897274e-09,3.897274e-09",
+     "unit": "F/km",
+     "label": "Capacitance - C"
+    }
+   }
+  },
+  {
+   "name": "PI7",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS4",
+    "net_2": "BUS5"
+   },
+   "parameters": {
+    "length": {
+     "value": "50.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.13956624,0.04652208",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.001167759033243,0.000389253011081",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI8",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS6",
+    "net_2": "BUS11"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.62059932,0.20686644",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.003447329489909,0.00114910982997",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI9",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS6",
+    "net_2": "BUS12"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.80309394,0.26769798",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.004433692090566,0.001477897363522",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI10",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS6",
+    "net_2": "BUS13"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.4322241,0.1440747",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.002257836162144,0.000752612054048",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI11",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS7",
+    "net_2": "BUS8"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.0,0.0",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.003053027097272,0.001017675699091",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI12",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS7",
+    "net_2": "BUS9"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.0,0.0",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.001906690383031,0.00063556346101",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI13",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS9",
+    "net_2": "BUS10"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.20784654,0.06928218",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.001464551744079,0.000488183914693",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI14",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS9",
+    "net_2": "BUS14"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.83053674,0.27684558",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.004686218941586,0.001562072980529",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI15",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS10",
+    "net_2": "BUS11"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "0.5361147,0.1787049",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.003328952112251,0.001109650704084",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI16",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS12",
+    "net_2": "BUS13"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "1.44349128,0.48116376",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.003464314823745,0.001154771607915",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "PI17",
+   "type": "PI Section, 3-ph",
+   "pins": {
+    "net_1": "BUS13",
+    "net_2": "BUS14"
+   },
+   "parameters": {
+    "length": {
+     "value": "5.0",
+     "unit": "km",
+     "label": "Line Length"
+    },
+    "vBase": {
+     "value": "19.05255888325765",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "fBase": [
+     "60",
+     "Hz"
+    ],
+    "pBase": [
+     "100",
+     "MVA"
+    ],
+    "Type": {
+     "value": "Sequence",
+     "label": "Type"
+    },
+    "Rseq": [
+     "1.11685662,0.37228554",
+     "Ohm/km"
+    ],
+    "Lseq": [
+     "0.006031873348808,0.002010624449603",
+     "H/km"
+    ],
+    "Cseq": [
+     "0.0,0.0",
+     "F/km"
+    ]
+   }
+  },
+  {
+   "name": "TR1",
+   "type": "2 Winding 3 Phase Linear Transformer",
+   "pins": {
+    "Net_1": "BUS4",
+    "Net_2": "BUS7",
+    "Net_N1": "GND"
+   },
+   "parameters": {
+    "ConnexPrim": {
+     "value": "Y ground",
+     "label": "Primary connection"
+    },
+    "ConnexSec": {
+     "value": "Delta lag",
+     "label": "Secondary connection"
+    },
+    "pBase": {
+     "value": "100",
+     "unit": "MVA",
+     "label": "Base power (total)"
+    },
+    "fBase": {
+     "value": "60",
+     "unit": "Hz",
+     "label": "Base frequency"
+    },
+    "V1": {
+     "value": "129.096",
+     "unit": "kV",
+     "label": "Primary winding - Voltage (rmsLL)"
+    },
+    "V2": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Secondary winding - Voltage (rmsLL)"
+    },
+    "R1": {
+     "value": "0",
+     "unit": "Ohm",
+     "label": "Primary winding - R1"
+    },
+    "L1": {
+     "value": "0",
+     "unit": "H",
+     "label": "Primary winding - L1"
+    },
+    "R2": {
+     "value": "0.0",
+     "unit": "Ohm",
+     "label": "Secondary winding - R2"
+    },
+    "L2": {
+     "value": "0.0060407704284369534",
+     "unit": "H",
+     "label": "Secondary winding - L2"
+    },
+    "Rm": {
+     "value": "1e6",
+     "unit": "Ohm",
+     "label": "Rm"
+    },
+    "Lm": {
+     "value": "1e4",
+     "unit": "H",
+     "label": "Lm"
+    }
+   }
+  },
+  {
+   "name": "TR2",
+   "type": "2 Winding 3 Phase Linear Transformer",
+   "pins": {
+    "Net_1": "BUS4",
+    "Net_2": "BUS9",
+    "Net_N1": "GND"
+   },
+   "parameters": {
+    "ConnexPrim": {
+     "value": "Y ground",
+     "label": "Primary connection"
+    },
+    "ConnexSec": {
+     "value": "Y ground",
+     "label": "Secondary connection"
+    },
+    "pBase": {
+     "value": "100",
+     "unit": "MVA",
+     "label": "Base power (total)"
+    },
+    "fBase": {
+     "value": "60",
+     "unit": "Hz",
+     "label": "Base frequency"
+    },
+    "V1": {
+     "value": "127.908",
+     "unit": "kV",
+     "label": "Primary winding - Voltage (rmsLL)"
+    },
+    "V2": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Secondary winding - Voltage (rmsLL)"
+    },
+    "R1": {
+     "value": "0",
+     "unit": "Ohm",
+     "label": "Primary winding - R1"
+    },
+    "L1": {
+     "value": "0",
+     "unit": "H",
+     "label": "Primary winding - L1"
+    },
+    "R2": {
+     "value": "0.0",
+     "unit": "Ohm",
+     "label": "Secondary winding - R2"
+    },
+    "L2": {
+     "value": "0.01606616151916634",
+     "unit": "H",
+     "label": "Secondary winding - L2"
+    }
+   }
+  },
+  {
+   "name": "TR3",
+   "type": "2 Winding 3 Phase Linear Transformer",
+   "pins": {
+    "Net_1": "BUS5",
+    "Net_2": "BUS6",
+    "Net_N1": "GND"
+   },
+   "parameters": {
+    "ConnexPrim": {
+     "value": "Y ground",
+     "label": "Primary connection"
+    },
+    "ConnexSec": {
+     "value": "Y ground",
+     "label": "Secondary connection"
+    },
+    "pBase": {
+     "value": "100",
+     "unit": "MVA",
+     "label": "Base power (total)"
+    },
+    "fBase": {
+     "value": "60",
+     "unit": "Hz",
+     "label": "Base frequency"
+    },
+    "V1": {
+     "value": "123.024",
+     "unit": "kV",
+     "label": "Primary winding - Voltage (rmsLL)"
+    },
+    "V2": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Secondary winding - Voltage (rmsLL)"
+    },
+    "R1": {
+     "value": "0",
+     "unit": "Ohm",
+     "label": "Primary winding - R1"
+    },
+    "L1": {
+     "value": "0",
+     "unit": "H",
+     "label": "Primary winding - L1"
+    },
+    "R2": {
+     "value": "0.0",
+     "unit": "Ohm",
+     "label": "Secondary winding - R2"
+    },
+    "L2": {
+     "value": "0.007280006519580534",
+     "unit": "H",
+     "label": "Secondary winding - L2"
+    }
+   }
+  },
+  {
+   "name": "PQ2",
+   "type": "PQ Load with Load-Flow",
+   "pins": {
+    "net_1": "BUS2"
+   },
+   "parameters": {
+    "a1": {
+     "value": "21700.0",
+     "unit": "kW",
+     "label": "Active power (P)"
+    },
+    "a2": {
+     "value": "12.7",
+     "unit": "Mvar",
+     "label": "Reactive power (Q)"
+    },
+    "a3": {
+     "value": "132.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "a4": {
+     "value": "0",
+     "label": "Np"
+    },
+    "a5": {
+     "value": "0",
+     "label": "Nq"
+    }
+   }
+  },
+  {
+   "name": "LOAD3",
+   "type": "Dynamic Load",
+   "pins": {
+    "Net_1": "BUS3"
+   },
+   "parameters": {
+    "P0": [
+     "94.2",
+     "MW"
+    ],
+    "Q0": [
+     "19.0",
+     "Mvar"
+    ],
+    "U0": "1",
+    "np": "1",
+    "nq": "2",
+    "vBase": [
+     "132.0",
+     "kV"
+    ]
+   }
+  },
+  {
+   "name": "PQ4",
+   "type": "PQ Load with Load-Flow",
+   "pins": {
+    "net_1": "BUS4"
+   },
+   "parameters": {
+    "a1": {
+     "value": "47800.0",
+     "unit": "kW",
+     "label": "Active power (P)"
+    },
+    "a2": {
+     "value": "-3.9",
+     "unit": "Mvar",
+     "label": "Reactive power (Q)"
+    },
+    "a3": {
+     "value": "132.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "a4": {
+     "value": "0",
+     "label": "Np"
+    },
+    "a5": {
+     "value": "0",
+     "label": "Nq"
+    }
+   }
+  },
+  {
+   "name": "LOAD5",
+   "type": "Dynamic Load",
+   "pins": {
+    "Net_1": "BUS5"
+   },
+   "parameters": {
+    "P0": [
+     "7.6",
+     "MW"
+    ],
+    "Q0": [
+     "1.6",
+     "Mvar"
+    ],
+    "U0": "1",
+    "np": "1",
+    "nq": "2",
+    "vBase": [
+     "132.0",
+     "kV"
+    ]
+   }
+  },
+  {
+   "name": "PQ6",
+   "type": "PQ Load with Load-Flow",
+   "pins": {
+    "net_1": "BUS6"
+   },
+   "parameters": {
+    "a1": {
+     "value": "11200.0",
+     "unit": "kW",
+     "label": "Active power (P)"
+    },
+    "a2": {
+     "value": "7.5",
+     "unit": "Mvar",
+     "label": "Reactive power (Q)"
+    },
+    "a3": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "a4": {
+     "value": "0",
+     "label": "Np"
+    },
+    "a5": {
+     "value": "0",
+     "label": "Nq"
+    }
+   }
+  },
+  {
+   "name": "LOAD9",
+   "type": "Dynamic Load",
+   "pins": {
+    "Net_1": "BUS9"
+   },
+   "parameters": {
+    "P0": [
+     "29.5",
+     "MW"
+    ],
+    "Q0": [
+     "16.6",
+     "Mvar"
+    ],
+    "U0": "1",
+    "np": "1",
+    "nq": "2",
+    "vBase": [
+     "33.0",
+     "kV"
+    ]
+   }
+  },
+  {
+   "name": "CAP9",
+   "type": "C grounded",
+   "pins": {
+    "net_1": "BUS9"
+   },
+   "parameters": {
+    "C": [
+     "4.628013343657808e-05",
+     "F"
+    ]
+   }
+  },
+  {
+   "name": "PQ10",
+   "type": "PQ Load with Load-Flow",
+   "pins": {
+    "net_1": "BUS10"
+   },
+   "parameters": {
+    "a1": {
+     "value": "9000.0",
+     "unit": "kW",
+     "label": "Active power (P)"
+    },
+    "a2": {
+     "value": "5.8",
+     "unit": "Mvar",
+     "label": "Reactive power (Q)"
+    },
+    "a3": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "a4": {
+     "value": "0",
+     "label": "Np"
+    },
+    "a5": {
+     "value": "0",
+     "label": "Nq"
+    }
+   }
+  },
+  {
+   "name": "LOAD11",
+   "type": "Dynamic Load",
+   "pins": {
+    "Net_1": "BUS11"
+   },
+   "parameters": {
+    "P0": [
+     "3.5",
+     "MW"
+    ],
+    "Q0": [
+     "1.8",
+     "Mvar"
+    ],
+    "U0": "1",
+    "np": "1",
+    "nq": "2",
+    "vBase": [
+     "33.0",
+     "kV"
+    ]
+   }
+  },
+  {
+   "name": "PQ12",
+   "type": "PQ Load with Load-Flow",
+   "pins": {
+    "net_1": "BUS12"
+   },
+   "parameters": {
+    "a1": {
+     "value": "6100.0",
+     "unit": "kW",
+     "label": "Active power (P)"
+    },
+    "a2": {
+     "value": "1.6",
+     "unit": "Mvar",
+     "label": "Reactive power (Q)"
+    },
+    "a3": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "a4": {
+     "value": "0",
+     "label": "Np"
+    },
+    "a5": {
+     "value": "0",
+     "label": "Nq"
+    }
+   }
+  },
+  {
+   "name": "LOAD13",
+   "type": "Dynamic Load",
+   "pins": {
+    "Net_1": "BUS13"
+   },
+   "parameters": {
+    "P0": [
+     "13.5",
+     "MW"
+    ],
+    "Q0": [
+     "5.8",
+     "Mvar"
+    ],
+    "U0": "1",
+    "np": "1",
+    "nq": "2",
+    "vBase": [
+     "33.0",
+     "kV"
+    ]
+   }
+  },
+  {
+   "name": "PQ14",
+   "type": "PQ Load with Load-Flow",
+   "pins": {
+    "net_1": "BUS14"
+   },
+   "parameters": {
+    "a1": {
+     "value": "14900.0",
+     "unit": "kW",
+     "label": "Active power (P)"
+    },
+    "a2": {
+     "value": "5.0",
+     "unit": "Mvar",
+     "label": "Reactive power (Q)"
+    },
+    "a3": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "a4": {
+     "value": "0",
+     "label": "Np"
+    },
+    "a5": {
+     "value": "0",
+     "label": "Nq"
+    }
+   }
+  },
+  {
+   "name": "SRC1",
+   "type": "AC V Source",
+   "pins": {
+    "Net_1": "BUS1",
+    "Net_2": "GND"
+   },
+   "parameters": {
+    "Sbase": {
+     "value": "100",
+     "unit": "MVA",
+     "label": "Base Power (total)"
+    },
+    "vBase": {
+     "value": "76.2102355330306",
+     "unit": "kV",
+     "label": "Base voltage (rmsLN)"
+    },
+    "Ampl": {
+     "value": "1.06,1.06,1.06",
+     "unit": "pu",
+     "label": "Amplitude (peak)"
+    },
+    "Angle": {
+     "value": "0,-120,120",
+     "unit": "deg",
+     "label": "Angle"
+    },
+    "LFtype": {
+     "value": "Swing",
+     "label": "Type"
+    },
+    "LFvoltage": {
+     "value": "1.06",
+     "unit": "pu",
+     "label": "Voltage"
+    },
+    "LFangle": {
+     "value": "0",
+     "unit": "deg",
+     "label": "Angle"
+    },
+    "LFP": {
+     "value": "232.4",
+     "unit": "MW",
+     "label": "P"
+    },
+    "LFQ": {
+     "value": "0",
+     "unit": "Mvar",
+     "label": "Q"
+    }
+   }
+  },
+  {
+   "name": "SM2",
+   "type": "Synchronous Machine (pu Standard)",
+   "pins": {
+    "net_1": "BUS2"
+   },
+   "parameters": {
+    "Sbase": {
+     "value": "100.0",
+     "unit": "MVA",
+     "label": "Base power"
+    },
+    "vBase": {
+     "value": "132.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "LFtype": {
+     "value": "PV",
+     "label": "Type"
+    },
+    "LFvoltage": {
+     "value": "1.045",
+     "unit": "pu",
+     "label": "Voltage"
+    },
+    "LFP": {
+     "value": "40.0",
+     "unit": "MW",
+     "label": "P"
+    },
+    "LFQmin": {
+     "value": "-40.0",
+     "unit": "Mvar",
+     "label": "Q minimum limit"
+    },
+    "LFQmax": {
+     "value": "50.0",
+     "unit": "Mvar",
+     "label": "Q maximum limit"
+    }
+   }
+  },
+  {
+   "name": "EQ3",
+   "type": "Load Flow Equivalent",
+   "pins": {
+    "Net_1": "BUS3"
+   },
+   "parameters": {
+    "Type": {
+     "value": "PV",
+     "label": "Type"
+    },
+    "Voltage": {
+     "value": "1.01",
+     "unit": "pu",
+     "label": "Voltage"
+    },
+    "Angle": {
+     "value": "0",
+     "unit": "deg",
+     "label": "Angle"
+    },
+    "Qmin": {
+     "value": "0.0",
+     "label": "Qmin"
+    },
+    "Qmax": {
+     "value": "40000000.0",
+     "label": "Qmax"
+    },
+    "P": {
+     "value": "0.0",
+     "label": "P"
+    },
+    "Q": {
+     "value": "0",
+     "label": "Q"
+    }
+   }
+  },
+  {
+   "name": "SM6",
+   "type": "Synchronous Machine (pu Standard)",
+   "pins": {
+    "net_1": "BUS6"
+   },
+   "parameters": {
+    "Sbase": {
+     "value": "100.0",
+     "unit": "MVA",
+     "label": "Base power"
+    },
+    "vBase": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "LFtype": {
+     "value": "PV",
+     "label": "Type"
+    },
+    "LFvoltage": {
+     "value": "1.07",
+     "unit": "pu",
+     "label": "Voltage"
+    },
+    "LFP": {
+     "value": "0.0",
+     "unit": "MW",
+     "label": "P"
+    },
+    "LFQmin": {
+     "value": "-6.0",
+     "unit": "Mvar",
+     "label": "Q minimum limit"
+    },
+    "LFQmax": {
+     "value": "24.0",
+     "unit": "Mvar",
+     "label": "Q maximum limit"
+    }
+   }
+  },
+  {
+   "name": "SM8",
+   "type": "Synchronous Machine (pu Standard)",
+   "pins": {
+    "net_1": "BUS8"
+   },
+   "parameters": {
+    "Sbase": {
+     "value": "100.0",
+     "unit": "MVA",
+     "label": "Base power"
+    },
+    "vBase": {
+     "value": "33.0",
+     "unit": "kV",
+     "label": "Base voltage"
+    },
+    "LFtype": {
+     "value": "PV",
+     "label": "Type"
+    },
+    "LFvoltage": {
+     "value": "1.09",
+     "unit": "pu",
+     "label": "Voltage"
+    },
+    "LFP": {
+     "value": "0.0",
+     "unit": "MW",
+     "label": "P"
+    },
+    "LFQmin": {
+     "value": "-6.0",
+     "unit": "Mvar",
+     "label": "Q minimum limit"
+    },
+    "LFQmax": {
+     "value": "24.0",
+     "unit": "Mvar",
+     "label": "Q maximum limit"
+    }
+   }
+  },
+  {
+   "name": "POW1",
+   "type": "Point-On-Wave",
+   "pins": {},
+   "parameters": {}
+  },
+  {
+   "name": "FLT1",
+   "type": "Fault",
+   "pins": {
+    "net_1": "BUS4"
+   },
+   "parameters": {}
+  }
+ ]
+}
